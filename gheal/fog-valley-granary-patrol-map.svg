@@ -13,6 +13,7 @@
 <path d="M809 158Q850 157 869 180L867 433Q850 461 805 463" fill="url(#gravel)" stroke="#806d4f" stroke-width="3" stroke-dasharray="8 7"/>
 <text x="874" y="320" fill="#43341b" font-size="29" writing-mode="tb" font-family="serif" letter-spacing="9">後巷</text>
 <!-- main warehouse silhouette -->
+<text x="148" y="155" fill="#43341b" font-size="27" font-family="serif">糧倉</text>
 <path d="M88 172L800 168L803 416L86 421Z" fill="#edddb9" stroke="#43341b" stroke-width="6" stroke-linejoin="round"/>
 <rect x="99" y="182" width="485" height="225" fill="url(#hatch)"/>
 <!-- sacks: orderly rows -->
