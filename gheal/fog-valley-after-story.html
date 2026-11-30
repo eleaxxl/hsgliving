@@ -119,8 +119,8 @@ let reason=d.reason?$("reasonText").value.trim():"";
 if(d.reason&&!reason){setNotice("請寫下簡短原因，再按送出。");$("reasonText").focus();return}
 answers[key]={choice,reason};go(pageIndex+1)}
 const KEEPSAKE_QUOTE="「若要寬恕他人，最輕易的方式之一就是正視對方，並選擇不因為你在對方身上所看到的而定自己的罪。」";
-const KEEPSAKE_SOURCE="— 療癒罪咎，第二篇，罪咎的惡性循環";
-function closingText(){return "如果到了那裡才發現，這場火沒有一個縱火犯——\\n你會鬆一口氣，還是有一點失望？"}
+const KEEPSAKE_SOURCE="--療癒罪咎，第二篇，罪咎的惡性循環";
+function closingText(){return "如果到了那裡才發現，這場火沒有一個縱火犯——\n你會鬆一口氣，還是有一點失望？"}
 function cardHTML(){return '<p class="eyebrow">一張可以帶走的卡片</p><div class="keepsake" id="keepsake" role="img" aria-label="'+esc(KEEPSAKE_QUOTE+' '+KEEPSAKE_SOURCE)+'"><span class="keepsake-corner tl"></span><span class="keepsake-corner br"></span><div class="keepsake-inner"><div class="keepsake-glyph" aria-hidden="true">❧</div><p class="keepsake-quote">'+esc(KEEPSAKE_QUOTE)+'</p><div class="keepsake-rule"></div><p class="keepsake-source">'+esc(KEEPSAKE_SOURCE)+'</p></div></div><p class="small keepsake-download">收藏這段文字，留給未來某一天的自己。</p><div class="nav">'+button("下載留念卡 PNG","downloadCard()")+button("下載完整作答","downloadAll()","btn ghost")+'</div><p class="notice" id="notice"></p>'}
 function markdown(cardOnly){const lines=["# 那一天，你藏了什麼","", "暱稱："+nickname,"","霧谷紀事｜第一集課後練習",""];
 if(cardOnly){lines.push(KEEPSAKE_QUOTE,"",KEEPSAKE_SOURCE,"");}
