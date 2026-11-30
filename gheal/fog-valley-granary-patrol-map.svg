@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" role="img" aria-labelledby="title desc">
+<title id="title">糧倉巡查圖</title><desc id="desc">糧倉正門朝向倉前空地，中央是麥袋區，右端的防火門通往帳房，側門連接後巷；井在倉前空地東角，石子路對面是守衛室。</desc>
+<defs>
+<filter id="paper"><feTurbulence baseFrequency=".026" numOctaves="3" seed="13" result="noise"/><feColorMatrix in="noise" type="saturate" values="0" result="grey"/><feBlend in="SourceGraphic" in2="grey" mode="multiply"/></filter>
+<pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-2 12L12 -2" stroke="#9e8c63" stroke-width="1" opacity=".22"/></pattern>
+<pattern id="gravel" width="41" height="35" patternUnits="userSpaceOnUse"><path d="M5 10l6-2 5 4-7 2M29 24l5-3 7 3-6 3" fill="none" stroke="#746147" opacity=".38" stroke-width="1.8"/></pattern>
+</defs>
+<rect width="960" height="660" fill="#d7b98e"/><rect x="17" y="17" width="926" height="626" rx="8" fill="#e2cb9f" stroke="#705a38" stroke-width="4"/>
+<path d="M34 49Q48 17 68 34M887 26q46 16 26 50M35 602q26 24 51 13M905 612q22-35 8-53" fill="none" stroke="#776443" stroke-width="9" opacity=".22"/>
+<text x="480" y="83" font-size="38" font-family="serif" font-weight="bold" letter-spacing="8" text-anchor="middle" fill="#43341b">糧倉巡查圖</text>
+<g transform="translate(840 94)" stroke="#43341b" fill="none" stroke-width="3"><path d="M0 51V0M-10 17L0 0l10 17"/><text x="0" y="-12" font-size="24" text-anchor="middle" fill="#43341b" stroke="none" font-family="serif">北</text></g>
+<!-- rear alley, clear on warehouse right end -->
+<path d="M809 158Q850 157 869 180L867 433Q850 461 805 463" fill="url(#gravel)" stroke="#806d4f" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="874" y="320" fill="#43341b" font-size="29" writing-mode="tb" font-family="serif" letter-spacing="9">後巷</text>
+<!-- main warehouse silhouette -->
+<path d="M88 172L800 168L803 416L86 421Z" fill="#edddb9" stroke="#43341b" stroke-width="6" stroke-linejoin="round"/>
+<rect x="99" y="182" width="485" height="225" fill="url(#hatch)"/>
+<!-- sacks: orderly rows -->
+<g stroke="#8a7653" stroke-width="2.1" fill="#cbbb94" opacity=".8">
+<rect x="119" y="204" width="43" height="26" rx="5"/><rect x="182" y="204" width="43" height="26" rx="5"/><rect x="245" y="204" width="43" height="26" rx="5"/><rect x="308" y="204" width="43" height="26" rx="5"/><rect x="371" y="204" width="43" height="26" rx="5"/><rect x="434" y="204" width="43" height="26" rx="5"/><rect x="497" y="204" width="43" height="26" rx="5"/>
+<rect x="119" y="253" width="43" height="26" rx="5"/><rect x="182" y="253" width="43" height="26" rx="5"/><rect x="245" y="253" width="43" height="26" rx="5"/><rect x="308" y="253" width="43" height="26" rx="5"/><rect x="371" y="253" width="43" height="26" rx="5"/><rect x="434" y="253" width="43" height="26" rx="5"/><rect x="497" y="253" width="43" height="26" rx="5"/>
+<rect x="119" y="302" width="43" height="26" rx="5"/><rect x="182" y="302" width="43" height="26" rx="5"/><rect x="245" y="302" width="43" height="26" rx="5"/><rect x="308" y="302" width="43" height="26" rx="5"/><rect x="371" y="302" width="43" height="26" rx="5"/><rect x="434" y="302" width="43" height="26" rx="5"/><rect x="497" y="302" width="43" height="26" rx="5"/>
+<rect x="119" y="351" width="43" height="26" rx="5"/><rect x="182" y="351" width="43" height="26" rx="5"/><rect x="245" y="351" width="43" height="26" rx="5"/><rect x="308" y="351" width="43" height="26" rx="5"/><rect x="371" y="351" width="43" height="26" rx="5"/><rect x="434" y="351" width="43" height="26" rx="5"/><rect x="497" y="351" width="43" height="26" rx="5"/>
+</g>
+<rect x="266" y="273" width="156" height="48" rx="4" fill="#e2cb9f" opacity=".94"/>
+<text x="344" y="306" font-family="serif" font-weight="bold" text-anchor="middle" font-size="35" fill="#43341b">麥袋</text>
+<!-- compartment wall and fire door -->
+<path d="M596 170L596 267M596 325L596 418" stroke="#43341b" stroke-width="11"/>
+<rect x="583" y="266" width="26" height="61" fill="#a28c37" stroke="#43341b" stroke-width="3"/>
+<text x="593" y="240" font-family="serif" font-size="26" fill="#43341b" text-anchor="middle">防火門</text>
+<!-- office on far side adjacent side door -->
+<rect x="615" y="186" width="166" height="209" fill="#d7b98e" opacity=".7" stroke="#8c7857" stroke-width="2"/>
+<path d="M636 348H762V380H636Z" fill="none" stroke="#655236" stroke-width="3"/>
+<path d="M655 315h50v-46h-50z M725 235h33v27h-33z" fill="none" stroke="#7b694d" stroke-width="3"/>
+<text x="701" y="305" font-family="serif" font-size="37" font-weight="bold" text-anchor="middle" fill="#43341b">帳房</text>
+<!-- side door facing rear alley -->
+<rect x="788" y="278" width="20" height="65" fill="#e2cb9f"/><path d="M792 278Q827 290 830 328" fill="none" stroke="#665035" stroke-width="3"/>
+<text x="752" y="443" font-size="26" font-family="serif" fill="#43341b">側門</text>
+<!-- front door at bottom of sack area -->
+<rect x="257" y="409" width="91" height="18" fill="#e2cb9f"/><path d="M263 413L263 455M341 414L341 455" stroke="#5d5035" stroke-width="3"/><path d="M264 454Q315 450 340 414" fill="none" stroke="#766144" stroke-dasharray="5 7" stroke-width="2"/>
+<text x="303" y="479" font-family="serif" text-anchor="middle" font-size="27" fill="#43341b">正門</text>
+<!-- forecourt and well east corner -->
+<path d="M82 458Q395 453 790 460L810 530Q460 542 76 530Z" fill="none" stroke="#8e7954" stroke-width="3" stroke-dasharray="13 9"/>
+<text x="434" y="519" font-family="serif" text-anchor="middle" font-size="32" fill="#43341b">倉前空地</text>
+<g transform="translate(719 492)" stroke="#59452e" fill="none"><ellipse cx="0" cy="0" rx="27" ry="18" stroke-width="4"/><path d="M-27 -1V-28M27 -1V-28M-31 -28H31M-5 -31v-17M0 -49l7 9-7 10-7-10z" stroke-width="3"/></g>
+<text x="764" y="500" font-family="serif" font-size="28" fill="#43341b">井</text>
+<!-- gravel road horizontal -->
+<path d="M64 549Q468 541 897 551L896 583Q489 576 64 585Z" fill="url(#gravel)" stroke="#8b7855" stroke-width="2"/>
+<text x="182" y="576" font-family="serif" font-size="25" fill="#43341b">石子路</text>
+<!-- guard house across road -->
+<path d="M398 604L555 603L561 641L392 641Z" fill="#cfb586" stroke="#493b26" stroke-width="4"/>
+<path d="M386 604L478 576L568 603Z" fill="#a28c37" stroke="#493b26" stroke-width="4"/>
+<rect x="468" y="613" width="28" height="28" fill="#e8d5af" stroke="#493b26" stroke-width="2"/>
+<text x="476" y="632" font-family="serif" font-size="25" text-anchor="middle" fill="#43341b" font-weight="bold">守衛室</text>
+</svg>
