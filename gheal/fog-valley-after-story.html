@@ -53,6 +53,10 @@ button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-vi
 .keepsake-corner.br{bottom:33px;right:33px;border-bottom:1px solid;border-right:1px solid}
 .keepsake-download{text-align:center}
 @media(max-width:550px){.keepsake{padding:37px}.keepsake:before{inset:12px}.keepsake:after{inset:18px}.keepsake-corner.tl{top:25px;left:25px}.keepsake-corner.br{bottom:25px;right:25px}.keepsake-quote{font-size:18px;line-height:2}.keepsake-source{font-size:11px}.keepsake-glyph{margin-bottom:18px}}
+
+.story-review{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin:28px 0 4px;padding:16px 0;border-top:1px solid var(--line)}
+.review-link{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--sage);border:1px solid #aebbac;background:#eef1e8;padding:9px 18px;min-height:44px;font:600 14px/1.5 "Noto Sans TC",sans-serif}
+.review-link:hover,.review-link:focus-visible{background:#e2e9dd;border-color:var(--sage)}
 </style></head><body>
 <div class="shell">
 <header class="top"><span>不只讀書的讀書會 ／ 療癒罪咎</span><span>霧谷紀事 · 第一集之後</span></header>
@@ -98,6 +102,7 @@ output+='<div class="options" role="group" aria-label="'+esc(title)+'">';
 d.options.forEach((x,i)=>{output+='<button class="option'+(d.multi?" multi":"")+'" data-index="'+i+'" type="button" onclick="toggle(\''+key+'\','+i+')" aria-pressed="false"><span class="symbol" aria-hidden="true"></span><span>'+esc(x)+'</span></button>'});output+='</div>';
 if(d.other)output+='<div id="otherWrap" hidden><label class="textlabel" for="otherText">請寫下你的看法</label><textarea class="field" id="otherText" rows="2"></textarea></div>';
 if(d.reason)output+='<label class="textlabel" for="reasonText">為什麼？</label><textarea class="field" id="reasonText" rows="3" placeholder="簡單寫幾句就可以……"></textarea>';
+if(key[0]==="A")output+='<div class="story-review"><a class="review-link" href="./fog-valley-episode-1-final-v3-illustrated.html" target="_blank" rel="noopener noreferrer" aria-label="重回故事：在新分頁開啟霧谷紀事第一集">重回故事 <span aria-hidden="true">↗</span></a><span class="small">在新分頁開啟《霧谷紀事》第一集，這裡的作答不會離開。</span></div>';
 return output+nav()}
 function renderMeditation(which){const first=which==="med1",done=medDone[which];let html='<div class="meditation"><p class="eyebrow">靜心 · '+(first?"一":"二")+'</p><div class="ring" id="ring"><span></span></div><h2>'+(first?"回到霧谷那一天":"安靜片刻")+'</h2><p id="medText">'+(first?"回到霧谷那一天。火光、雨、人群讓出的那條路、鎮長手裡那把鑰匙。讓那個畫面停在眼前，看看此刻心裡升起的是什麼。":"輕輕閉上眼睛。安靜地呼吸。")+'</p>';
 if(first&&!done){html+='<p class="small">選擇靜心時間（預設 45 秒）</p><div class="chips" id="chips"></div><label class="small">自訂秒數 <input id="custom" type="number" class="custom" step="1" placeholder="秒" inputmode="numeric" aria-label="自訂靜心秒數"></label><p class="small">結束會響起磬音，畫面不顯示倒數。</p>'}
