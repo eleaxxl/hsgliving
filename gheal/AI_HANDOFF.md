@@ -1,3 +1,5 @@
+> **2026-12-09｜V4 重製最新交接**：先讀 [FOG_VALLEY_HANDOFF.md](FOG_VALLEY_HANDOFF.md) 最上方 V4 快照，含定稿三圖、糧倉新格局、第二集兩條路、美術圖集規格、聲音待辦與 [第一集 RPG 試作](fog-valley-episode-1-v4-preview.html)。V3 保留，圖檔尚待傳入、Pages 未驗證。
+
 > **2026-12-01｜《霧谷紀事》第二集開始前，Claude／ChatGPT 必讀**：請先閱讀 [FOG_VALLEY_HANDOFF.md](FOG_VALLEY_HANDOFF.md) 最上方的「2026-12-01｜第二集交接正式快照」。它已收錄第一集 58 個節點、11 道新情境提問、44 選項、開場任務說明、赭紅提問樣式、糧倉格局與因果真相、正式遊戲位置、最新**寬版文案編輯＋路線通讀**編劇器 [fog-valley-story-map-wide-reader-v3.html](fog-valley-story-map-wide-reader-v3.html)、既有改版與第二集寫作約束。**舊窄版 `fog-valley-story-map.html` 不是 Elea 要用的編輯器。新版寬版 HTML 已在 GitHub，但使用者開啟 Pages 連結回報 404，公開部署尚未排除；不可誤稱網站已完成驗收。** Elea 將由 Claude 接續第二集編劇，請以該檔為權威交接，先核對 GitHub 最新遊戲檔與使用者新決定。GitHub 來源：[第一集遊戲](fog-valley-episode-1-final-v3-illustrated.html)／[寬版編劇器](fog-valley-story-map-wide-reader-v3.html)。
 
 > **2026-11-30 更新：** 霧谷糧倉格局、巡查圖與後續待修五處，見 [FOG_VALLEY_HANDOFF.md](FOG_VALLEY_HANDOFF.md) 最上方兩節（「2026-11-30 夜｜待辦」優先）。
