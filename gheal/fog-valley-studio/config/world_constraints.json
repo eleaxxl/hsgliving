@@ -672,10 +672,11 @@
   "time_constraints": [
     {
       "id": "T0",
-      "event": "nine o'clock bell; doctor enters guardroom",
+      "event": "nine o'clock bell; doctor enters guardroom shortly after",
       "time": "21:00",
       "type": "text_fact",
-      "status": "approved"
+      "status": "text_fact",
+      "bell_interpretation_status": "approved"
     },
     {
       "id": "T1",
@@ -868,6 +869,18 @@
       "status": "provisional_validation",
       "test": "Measure side-door to keeper-house indoor receiver separation; model small yard or low wall, report wall/obstacles and distances. 15–20m or barrier is a provisional research proxy, not proof of inaudibility; acoustic result remains unverified without appropriate test.",
       "method": "geometry_and_acoustic_plausibility_not_ray_cast_proof"
+    },
+    {
+      "id": "V11",
+      "from": "laundry lane women at rear alley or lane entrance",
+      "to": "person dragged from granary side door",
+      "require": "visible silhouette without identifying rescuer at night",
+      "source_node_ids": [
+        "mill"
+      ],
+      "source": "research §5",
+      "status": "provisional_validation",
+      "required_test": false
     },
     {
       "id": "V12",
