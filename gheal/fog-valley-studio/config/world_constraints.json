@@ -1,0 +1,1240 @@
+{
+  "meta": {
+    "title": "霧谷紀事｜Codex world constraints v1.0",
+    "author": "Claude research / ChatGPT consolidation / Elea decisions",
+    "date": "2026-12-14",
+    "status": "approved_topology_and_five_decisions_geometry_provisional",
+    "units": "m",
+    "axes": "X+ east, Y+ north, Z+ up",
+    "origin": "center of grain_yard (倉前空地)",
+    "source_doc": "FOG_VALLEY_SPATIAL_RESEARCH_CLAUDE_20261214.md",
+    "source_script": "gheal/fog-valley-episode-1-v5.html N JSON (58 nodes)",
+    "rule": "Q1–Q5 approved; all numerical dimensions, path distances, inferred times and coordinates provisional; story facts retain their provenance. No automatic edits to maps or narrative. Q8 text revision pending Elea's latest instruction.",
+    "base_map": {
+      "file": "霧谷鎮_城鎮地圖.png",
+      "location": "Google Drive 霧谷紀事/05｜地圖圖集",
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "d6b168f4b5aa61ee5c2a6d59b6809257ecfea356c951309f94e47337b2d57c56",
+      "use": "topology only; not to scale; ignore red arrows (obsolete viewpoint marks)",
+      "status": "approved",
+      "scaling": "topology only; preserve relative placement and connectivity; core architectural scale approximately 120 x 100 m (provisional); stretch outer residential quarters toward east gate and west mill; no uniform image scaling",
+      "red_arrows": "obsolete camera markings, not routes"
+    },
+    "version": "1.0.0",
+    "source_blobs": {
+      "FOG_VALLEY_HANDOFF.md": "75d959f6dc50b8c625c18f3d4ccebde97b52d113",
+      "FOG_VALLEY_SPATIAL_RESEARCH_CLAUDE_20261214.md": "d71f14f176eb0701bfc16e286767866a45e5ec6f",
+      "world_constraints.proposal.json": "c614eb6be7b2aa0d643aa892a27d546b1654f2a0",
+      "GPT_INSTRUCTION_20261214_空間定案.md": "ea99456fb9bbf28ae283780febe09e261f6e5467"
+    },
+    "dimension_status": "provisional",
+    "second_episode_scope": "reference only; do not construct episode 2 geography from this draft",
+    "narrative_edit_permission": "none; Q8 pending user decision"
+  },
+  "locations": [
+    {
+      "id": "grain_yard",
+      "name": "倉前空地",
+      "provisional_size_xy": [
+        [
+          24,
+          32
+        ],
+        [
+          14,
+          20
+        ]
+      ],
+      "provisional_center": [
+        0,
+        0
+      ],
+      "approved_center": null,
+      "source_node_ids": [
+        "fire",
+        "mayor_work",
+        "end_fact"
+      ],
+      "status": "provisional",
+      "topology_status": "approved",
+      "coordinate_note": "Seed from proposal only; not surveyed or approved, validate against topology and actual paths."
+    },
+    {
+      "id": "well",
+      "name": "井",
+      "relation": "east corner of grain_yard, nearer stone_road",
+      "provisional_center": [
+        11,
+        6
+      ],
+      "provisional_diameter": [
+        1.2,
+        1.6
+      ],
+      "features": [
+        "stone curb",
+        "windlass",
+        "lantern on windlass at night"
+      ],
+      "source_node_ids": [
+        "guard_eli",
+        "guard_help",
+        "well"
+      ],
+      "status": "provisional",
+      "topology_status": "approved",
+      "coordinate_note": "Seed from proposal only; not surveyed or approved, validate against topology and actual paths."
+    },
+    {
+      "id": "west_eaves",
+      "name": "屋簷（私談處）",
+      "relation": "west edge of grain_yard",
+      "provisional_center": [
+        -13,
+        0
+      ],
+      "provisional_depth": [
+        3,
+        4
+      ],
+      "source_node_ids": [
+        "mayor",
+        "mayor_private",
+        "fire_fight"
+      ],
+      "status": "provisional",
+      "topology_status": "approved",
+      "coordinate_note": "Seed from proposal only; not surveyed or approved, validate against topology and actual paths."
+    },
+    {
+      "id": "stone_road",
+      "name": "石子路",
+      "relation": "east-west, north of grain_yard",
+      "provisional_width": [
+        4,
+        6
+      ],
+      "provisional_centerline_y": 12.5,
+      "source_node_ids": [
+        "mayor_private",
+        "guard_inspect",
+        "guard_eli"
+      ],
+      "status": "provisional",
+      "topology_status": "approved",
+      "coordinate_note": "Seed from proposal only; not surveyed or approved, validate against topology and actual paths."
+    },
+    {
+      "id": "granary",
+      "name": "糧倉",
+      "relation": "south of grain_yard; long axis east-west",
+      "provisional_size_xy": [
+        [
+          24,
+          36
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "provisional_eave_height": [
+        4,
+        5
+      ],
+      "provisional_bbox": {
+        "x": [
+          -15,
+          15
+        ],
+        "y": [
+          -20,
+          -8
+        ]
+      },
+      "zones": {
+        "grain_hall": "west part (麥袋區)",
+        "counting_room": "east end (帳房), depth 4-6"
+      },
+      "source_node_ids": [
+        "granary",
+        "granary_oil",
+        "keeper"
+      ],
+      "status": "provisional",
+      "topology_status": "approved",
+      "coordinate_note": "Seed from proposal only; not surveyed or approved, validate against topology and actual paths."
+    },
+    {
+      "id": "granary_main_door",
+      "name": "糧倉正門",
+      "relation": "north wall, opens to grain_yard, into grain_hall",
+      "provisional_center": [
+        -5,
+        -8
+      ],
+      "provisional_width": [
+        2.5,
+        3.5
+      ],
+      "status": "provisional",
+      "topology_status": "approved",
+      "coordinate_note": "Seed from proposal only; not surveyed or approved, validate against topology and actual paths."
+    },
+    {
+      "id": "firebreak_door",
+      "name": "防火門",
+      "relation": "north-south partition between grain_hall and counting_room; latch on counting_room side; nail feet broken",
+      "provisional_width": [
+        1.2,
+        1.6
+      ],
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "granary_side_door",
+      "name": "糧倉側門",
+      "relation": "southeast, opens south to rear_alley, directly into counting_room",
+      "provisional_center": [
+        13,
+        -20
+      ],
+      "provisional_width": [
+        0.9,
+        1.1
+      ],
+      "status": "provisional",
+      "topology_status": "approved",
+      "coordinate_note": "Seed from proposal only; not surveyed or approved, validate against topology and actual paths."
+    },
+    {
+      "id": "rear_alley",
+      "name": "後巷",
+      "relation": "south of granary, east-west",
+      "provisional_width": [
+        2,
+        3
+      ],
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "guardroom",
+      "name": "守衛室",
+      "relation": "north side of stone_road, opposite east part of grain_yard; south-facing door and window",
+      "provisional_size_xy": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "provisional_center": [
+        9,
+        19
+      ],
+      "interior": [
+        "one table",
+        "one bench",
+        "oil lamp",
+        "five brass hooks on left wall",
+        "corner cabinet",
+        "patrol map on wall",
+        "guard logbook"
+      ],
+      "source_node_ids": [
+        "guardroom",
+        "guard_inspect",
+        "guard_report"
+      ],
+      "status": "provisional",
+      "topology_status": "approved",
+      "coordinate_note": "Seed from proposal only; not surveyed or approved, validate against topology and actual paths."
+    },
+    {
+      "id": "council_hall",
+      "name": "議事廳",
+      "relation": "under/joined to bell_tower; north of stone_road; west of guardroom; door can see granary roof across the street",
+      "provisional_size_xy": [
+        [
+          12,
+          16
+        ],
+        [
+          18,
+          24
+        ]
+      ],
+      "source_node_ids": [
+        "hall",
+        "departure"
+      ],
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "bell_tower",
+      "name": "鐘樓",
+      "relation": "joined to council_hall",
+      "provisional_height": [
+        12,
+        18
+      ],
+      "status": "provisional",
+      "night_ringer": "exists offstage; not modelled as a character",
+      "topology_status": "approved",
+      "night_ringer_status": "approved"
+    },
+    {
+      "id": "mayor_house",
+      "name": "鎮長家",
+      "relation": "behind (north of) bell_tower",
+      "provisional_distance_from_tower": [
+        30,
+        60
+      ],
+      "source_node_ids": [
+        "end_defy"
+      ],
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "clinic",
+      "name": "診療所",
+      "relation": "behind (north of) guardroom, fronting a lane; delivery point cannot see granary fire",
+      "provisional_walk_to_grain_yard": [
+        80,
+        150
+      ],
+      "source_node_ids": [
+        "fire",
+        "hall_medicine",
+        "mira_care"
+      ],
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "keeper_house",
+      "name": "老倉丁家（米拉同住）",
+      "relation": "east of granary",
+      "constraint": "Provide small yard or low wall separating home from side door; research acoustic spacing suggestion 15–20 m or barrier, provisional; do not claim acoustics verified by ray cast.",
+      "status": "provisional",
+      "note": "map draws it right beside side door; model a small yard or low wall between them",
+      "topology_status": "approved",
+      "constraint_status": "provisional"
+    },
+    {
+      "id": "allen_house",
+      "name": "艾倫家",
+      "relation": "south side of rear_alley",
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "laundry_lane",
+      "name": "晾衣竿巷",
+      "relation": "from west of grain_yard westward to mill",
+      "provisional_width": [
+        2,
+        3
+      ],
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "mill",
+      "name": "磨坊",
+      "relation": "west of town on west creek; water wheel; stone steps with eaves",
+      "status": "provisional",
+      "note": "farthest from granary side door on final map",
+      "topology_status": "approved"
+    },
+    {
+      "id": "east_gate",
+      "name": "鎮東門",
+      "relation": "east end of stone_road",
+      "provisional_walk_from_guardroom": [
+        300,
+        350
+      ],
+      "status": "provisional",
+      "night_bar": false,
+      "note": "illustration draws it too close; stretch east quarter",
+      "topology_status": "approved",
+      "night_bar_status": "approved"
+    },
+    {
+      "id": "medicine_shed",
+      "name": "門外藥棚",
+      "relation": "just outside east_gate",
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "north_gate",
+      "name": "北門",
+      "relation": "north wall; road to north slope",
+      "status": "provisional",
+      "night_bar": false,
+      "topology_status": "approved",
+      "night_bar_status": "approved"
+    },
+    {
+      "id": "bridgekeeper_house",
+      "name": "守橋人家",
+      "relation": "near north_gate, west side",
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "west_creek",
+      "name": "西溪",
+      "relation": "flows north to south along west side of town",
+      "status": "provisional",
+      "topology_status": "approved",
+      "open_question": "link to creek_mouth unresolved"
+    },
+    {
+      "id": "south_road",
+      "name": "南路",
+      "relation": "leaves town southward from rear_alley area; to south village; blocked",
+      "status": "provisional",
+      "topology_status": "approved"
+    },
+    {
+      "id": "core_cluster",
+      "name": "核心區",
+      "members": [
+        "grain_yard",
+        "granary",
+        "well",
+        "west_eaves",
+        "guardroom",
+        "council_hall",
+        "bell_tower",
+        "clinic"
+      ],
+      "provisional_extent_xy": [
+        120,
+        100
+      ],
+      "note": "keep architectural scale; stretch outer quarters instead of scaling the illustration uniformly",
+      "status": "provisional",
+      "topology_status": "approved"
+    }
+  ],
+  "connections": [
+    {
+      "from": "guardroom",
+      "to": "well",
+      "provisional_distance": [
+        20,
+        30
+      ],
+      "note": "across stone_road",
+      "status": "provisional",
+      "measurement": "south window observer to well figure sightline, V1; separately record walk distance"
+    },
+    {
+      "from": "guardroom",
+      "to": "east_gate",
+      "provisional_distance": [
+        300,
+        350
+      ],
+      "via": "stone_road",
+      "status": "provisional",
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation",
+      "research_range": [
+        250,
+        350
+      ],
+      "note": "Section 8 broad 250–350 m; latest explicit Codex target 300–350 m takes precedence for test; not an approved dimension."
+    },
+    {
+      "from": "granary_side_door",
+      "to": "guardroom",
+      "provisional_distance": [
+        90,
+        150
+      ],
+      "via": "rear_alley, around granary east or west side, stone_road",
+      "status": "provisional",
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+    },
+    {
+      "from": "granary_side_door",
+      "to": "mill",
+      "provisional_distance": [
+        350,
+        450
+      ],
+      "via": "rear_alley west, laundry_lane",
+      "note": "revised from 200-300 m per final map",
+      "status": "provisional",
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+    },
+    {
+      "from": "clinic",
+      "to": "grain_yard",
+      "provisional_distance": [
+        80,
+        150
+      ],
+      "status": "provisional",
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+    },
+    {
+      "from": "mayor_house",
+      "to": "granary_side_door",
+      "provisional_distance": [
+        120,
+        250
+      ],
+      "status": "provisional",
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+    },
+    {
+      "from": "west_eaves",
+      "to": "crowd_edge",
+      "provisional_distance": [
+        6,
+        8
+      ],
+      "note": "「離人群十步」",
+      "status": "provisional",
+      "measurement": "separation from conversation to crowd edge"
+    },
+    {
+      "from": "north_gate",
+      "to": "north_bridge",
+      "provisional_walk_hours_normal": [
+        2,
+        3
+      ],
+      "provisional_distance": [
+        6000,
+        10000
+      ],
+      "status": "provisional",
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+    }
+  ],
+  "routes": [
+    {
+      "id": "R_guard_11min",
+      "actor": "guard",
+      "path": [
+        "guardroom",
+        "stone_road",
+        "east_gate",
+        "medicine_shed",
+        "east_gate",
+        "stone_road",
+        "clinic"
+      ],
+      "total_minutes": 11,
+      "provisional_speed_mps": [
+        1.6,
+        2.5
+      ],
+      "provisional_dwell_minutes": {
+        "gate": [
+          0,
+          0
+        ],
+        "shed": [
+          1.5,
+          3.5
+        ],
+        "handover": [
+          0.3,
+          0.5
+        ]
+      },
+      "constraint": "must not see counting_room fire on return",
+      "source_node_ids": [
+        "opening",
+        "fire"
+      ],
+      "status": "provisional",
+      "total_minutes_status": "text_fact",
+      "gate_dwell_status": "approved",
+      "required_test": true,
+      "test_notes": "Measure every leg including gate-to-shed and return to clinic; elapsed seconds = sum actual traversable segment length / assumed speed + search and handover dwell; target 660s, no gate dwell. Report low/mid/high and difference, no artificial delay."
+    },
+    {
+      "id": "R_mira_entry",
+      "actor": "mira",
+      "path": [
+        "keeper_house",
+        "grain_yard",
+        "granary_main_door",
+        "grain_hall",
+        "firebreak_door",
+        "counting_room",
+        "granary_side_door"
+      ],
+      "recommended_window": [
+        "21:02",
+        "21:07"
+      ],
+      "note": "enter after guard leaves at ~21:01 to avoid guardroom window line of sight",
+      "source_node_ids": [
+        "mill"
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "R_allen_rescue",
+      "actor": "allen",
+      "path": [
+        "rear_alley",
+        "stone_road",
+        "guardroom",
+        "rear_alley",
+        "granary_side_door",
+        "counting_room",
+        "rear_alley",
+        "laundry_lane",
+        "mill",
+        "well"
+      ],
+      "reading_B_window": [
+        "21:05",
+        "21:23"
+      ],
+      "note": "right hand burned at rescue",
+      "source_node_ids": [
+        "well",
+        "eli_question",
+        "guardroom"
+      ],
+      "status": "provisional",
+      "segments": {
+        "to_guardroom_and_back": "21:06-21:09",
+        "side_door_to_mill_supporting_mira": "21:09-21:16, 350-450 m",
+        "alarm_heard_on_the_way": "around 21:11–21:12 (research §3.3 gives approximate times; actual alarm equals delivery at departure+11min)",
+        "alone_back_to_well": "21:19-21:23"
+      },
+      "reading_status": "approved",
+      "required_test": true,
+      "test_notes": "Side door to guardroom one-way 90–150m; test both outward and return paths independently, key pickup and rescue dwell separately. Side door to mill 350–450m supporting Mira; mill to well alone; report time windows and ordering, no automatic fixes."
+    },
+    {
+      "id": "R_mayor_key",
+      "actor": "mayor",
+      "path": [
+        "mayor_house",
+        "granary_side_door",
+        "granary side / timber rack",
+        "grain_yard"
+      ],
+      "window": [
+        "21:12",
+        "21:15"
+      ],
+      "source_node_ids": [
+        "fire"
+      ],
+      "status": "provisional",
+      "required_test": true,
+      "test_notes": "Measure house to side door, then side door via timber rack to yard; check key available after rescue, key retrieved before guard reaches yard; provisional house-to-side-door 120–250m from proposal, not §8 approved size."
+    },
+    {
+      "id": "R_bridgekeeper",
+      "actor": "bridgekeeper",
+      "path": [
+        "north_bridge",
+        "north_slope",
+        "north_gate",
+        "council_hall"
+      ],
+      "window": [
+        "before dawn Day1",
+        "Day1 morning"
+      ],
+      "source_node_ids": [
+        "hall"
+      ],
+      "status": "provisional"
+    }
+  ],
+  "time_constraints": [
+    {
+      "id": "T0",
+      "event": "nine o'clock bell; doctor enters guardroom",
+      "time": "21:00",
+      "type": "text_fact",
+      "status": "approved"
+    },
+    {
+      "id": "T1",
+      "event": "guard leaves guardroom",
+      "time_window": [
+        "21:00",
+        "21:02"
+      ],
+      "type": "inference",
+      "status": "provisional"
+    },
+    {
+      "id": "T2",
+      "event": "ignition in counting_room",
+      "time_window": [
+        "21:03",
+        "21:06"
+      ],
+      "type": "inference",
+      "status": "provisional"
+    },
+    {
+      "id": "T3",
+      "event": "fire alarm, three quick strikes",
+      "time": "guard departure + 11 min, simultaneous medicine handover; approximately 21:12",
+      "type": "text_fact_plus_inference",
+      "status": "provisional",
+      "duration_seconds": 660,
+      "duration_status": "text_fact",
+      "provisional_clock_window": [
+        "21:10",
+        "21:12"
+      ],
+      "note": "§3.3 estimates roof breakthrough/fire alarm 21:10–21:12; 21:11 on rescue route is approximate. Use relative 660s constraint, not independent exact clock times."
+    },
+    {
+      "id": "T4",
+      "event": "mayor pulls key from side door",
+      "before": "T5",
+      "type": "text_fact_order",
+      "status": "text_fact"
+    },
+    {
+      "id": "T5",
+      "event": "guard arrives at grain_yard",
+      "time_window": [
+        "21:14",
+        "21:15"
+      ],
+      "requires": [
+        "roof burning",
+        "bucket line formed",
+        "mayor holding key with keeper"
+      ],
+      "type": "inference",
+      "status": "provisional",
+      "note": "§3.3 preferred window supersedes broader proposal 21:14–21:16; provisional."
+    },
+    {
+      "id": "T6",
+      "event": "fire suppressed",
+      "time": "near dawn Day1",
+      "type": "text_fact",
+      "status": "text_fact"
+    },
+    {
+      "id": "D",
+      "event": "day mapping",
+      "value": {
+        "Night0": "fire",
+        "Day1": "granary, mill, council hall, four night endings",
+        "Day2": "depart north gate at dawn (episode 2 day 1)",
+        "Day3": "cart freed at noon, fords creek_mouth, quarry_path, reaches slope top after dark; 'three days ago'"
+      },
+      "type": "inference_consistent_with_text",
+      "status": "provisional"
+    }
+  ],
+  "visibility_constraints": [
+    {
+      "id": "V1",
+      "from": "guardroom south window",
+      "to": "well (standing figure under lantern)",
+      "require": "visible_and_recognizable_back",
+      "source_node_ids": [
+        "guard_inspect"
+      ],
+      "required_test": true,
+      "status": "provisional_validation",
+      "max_distance_m": 30,
+      "distance_status": "provisional",
+      "test": "Ray cast from realistic south-window observer to standing back/upper body under lantern; include frame, well canopy, railing and crowd proxy; inspect render for recognizability, no full-body visibility required."
+    },
+    {
+      "id": "V2",
+      "from": "guardroom interior",
+      "to": "shouts at well",
+      "require": "audible",
+      "source_node_ids": [
+        "guardroom",
+        "guard_report"
+      ],
+      "required_test": false,
+      "status": "provisional_validation"
+    },
+    {
+      "id": "V3",
+      "from": "clinic delivery point",
+      "to": "counting_room fire",
+      "require": "not_visible",
+      "source": "setting",
+      "required_test": true,
+      "status": "provisional_validation",
+      "test": "From indoor delivery point to counting room / fire sample points; show actual occluding building and report any visible points."
+    },
+    {
+      "id": "V4",
+      "from": "clinic",
+      "to": "bell_tower alarm",
+      "require": "audible",
+      "source_node_ids": [
+        "opening"
+      ],
+      "required_test": false,
+      "status": "provisional_validation"
+    },
+    {
+      "id": "V5",
+      "from": "west_eaves",
+      "to": "crowd and fire",
+      "require": "visible",
+      "source_node_ids": [
+        "mayor"
+      ],
+      "required_test": false,
+      "status": "provisional_validation"
+    },
+    {
+      "id": "V6",
+      "from": "crowd",
+      "to": "west_eaves conversation",
+      "require": "not_intelligible",
+      "source_node_ids": [
+        "mayor"
+      ],
+      "required_test": false,
+      "status": "provisional_validation"
+    },
+    {
+      "id": "V7",
+      "from": "west_eaves",
+      "to": "guardroom door lamp",
+      "require": "visible",
+      "source_node_ids": [
+        "mayor_private"
+      ],
+      "required_test": false,
+      "status": "provisional_validation"
+    },
+    {
+      "id": "V8",
+      "from": "council_hall door",
+      "to": "granary roof",
+      "require": "visible",
+      "source_node_ids": [
+        "departure"
+      ],
+      "required_test": true,
+      "status": "provisional_validation",
+      "test": "From council hall door to damaged granary roof, multi-point rays and render."
+    },
+    {
+      "id": "V9",
+      "from": "rear_alley near side door",
+      "to": "knocking on side door",
+      "require": "audible within 10-15 m in heavy rain",
+      "source_node_ids": [
+        "well"
+      ],
+      "required_test": false,
+      "status": "provisional_validation"
+    },
+    {
+      "id": "V10",
+      "from": "keeper_house interior",
+      "to": "knocking on side door",
+      "require": "not_audible",
+      "source": "Elea 2026-12-09",
+      "required_test": true,
+      "status": "provisional_validation",
+      "test": "Measure side-door to keeper-house indoor receiver separation; model small yard or low wall, report wall/obstacles and distances. 15–20m or barrier is a provisional research proxy, not proof of inaudibility; acoustic result remains unverified without appropriate test.",
+      "method": "geometry_and_acoustic_plausibility_not_ray_cast_proof"
+    },
+    {
+      "id": "V12",
+      "from": "stone_road (guard return)",
+      "to": "counting_room fire",
+      "require": "not_visible_before_alarm",
+      "source": "inference",
+      "required_test": true,
+      "status": "provisional_validation",
+      "test": "Sample actual guard return route before alarm at eye height, target internal counting-room fire, log first visible point and distance/time. Distinguish interior fire from later roof fire; no fake occlusion."
+    },
+    {
+      "id": "V13",
+      "from": "bell_tower top",
+      "to": "granary roof east end",
+      "require": "visible",
+      "source": "inference",
+      "required_test": true,
+      "status": "provisional_validation",
+      "test": "From bell tower top to east counting-room roof, sample rays; no bell-ringer character model."
+    },
+    {
+      "id": "V14",
+      "from": "guardroom window",
+      "to": "granary_main_door",
+      "require": "visible_in_daylight; weak at night",
+      "source": "inference",
+      "required_test": false,
+      "status": "provisional_validation"
+    }
+  ],
+  "dimensions_ranges": {
+    "granary": {
+      "length": [
+        24,
+        36
+      ],
+      "width": [
+        10,
+        14
+      ],
+      "eave_height": [
+        4,
+        5
+      ]
+    },
+    "counting_room_depth": [
+      4,
+      6
+    ],
+    "grain_yard": {
+      "ew": [
+        24,
+        32
+      ],
+      "ns": [
+        14,
+        20
+      ]
+    },
+    "stone_road_width": [
+      4,
+      6
+    ],
+    "rear_alley_width": [
+      2,
+      3
+    ],
+    "guardroom": {
+      "w": [
+        3,
+        4
+      ],
+      "d": [
+        4,
+        5
+      ]
+    },
+    "council_hall": {
+      "w": [
+        12,
+        16
+      ],
+      "d": [
+        18,
+        24
+      ]
+    },
+    "bell_tower_height": [
+      12,
+      18
+    ],
+    "town_width_ew": [
+      650,
+      850
+    ],
+    "core_cluster": [
+      120,
+      100
+    ],
+    "side_door_to_mill": [
+      350,
+      450
+    ],
+    "firebreak_door_width": [
+      1.2,
+      1.6
+    ],
+    "granary_side_door_width": [
+      0.9,
+      1.1
+    ],
+    "well_diameter": [
+      1.2,
+      1.6
+    ],
+    "west_eaves_depth": [
+      3,
+      4
+    ],
+    "guardroom_to_well": [
+      20,
+      30
+    ],
+    "mayor_house_to_bell_tower": [
+      30,
+      60
+    ],
+    "clinic_to_grain_yard": [
+      80,
+      150
+    ],
+    "guardroom_to_east_gate_research": [
+      250,
+      350
+    ],
+    "guardroom_to_east_gate_test": [
+      300,
+      350
+    ],
+    "granary_side_door_to_guardroom": [
+      90,
+      150
+    ],
+    "laundry_lane_width": [
+      2,
+      3
+    ]
+  },
+  "episode2_geography": {
+    "route": [
+      "north_gate",
+      "north_slope",
+      "dead_fir_grove",
+      "leaning_signpost_fork",
+      {
+        "river_path": "near, flooded, collapsed shoulder",
+        "quarry_path": "dry, +half day"
+      },
+      "creek_mouth (paths rejoin; small bridge washed out that night; fallen tree crossing)",
+      "woodcutter_shed",
+      "north_bridge head (flooded deck, not broken)",
+      "fir forest track (cart stuck)",
+      "stone_creek_village beyond bridge"
+    ],
+    "status": "reference_only_pending_draft_finalization",
+    "correction_20261214": "earlier claim that quarry_path avoids creek_mouth was wrong: both paths rejoin at creek_mouth on the town side before the crossing",
+    "approved_cart_return": [
+      "north_bridge fir track",
+      "woodcutter_shed",
+      "creek_mouth (bridge gone; mountain creek recedes fast; cart fords Day3 afternoon)",
+      "quarry_path (river_path shoulder collapsed, impassable for heavy cart)",
+      "leaning_signpost_fork",
+      "dead_fir_grove",
+      "north_gate"
+    ],
+    "water": {
+      "creek_mouth": "small mountain creek, rises and falls fast",
+      "north_bridge": "larger river, 7-8 days to recede (賀維)",
+      "link_to_west_creek": "open"
+    },
+    "arrival": "Day3 after dark, crowd with lanterns from north gate down the slope",
+    "approved_cart_return_status": "approved",
+    "note": "Q2 only: corrected route accepted; do not use unpublished episode 2 draft as authority for reconstructing regional geography."
+  },
+  "open_questions": [
+    {
+      "id": "Q6",
+      "q": "溪口與北橋的水系關係？",
+      "impact": "episode 2",
+      "status": "pending"
+    },
+    {
+      "id": "Q7",
+      "q": "守橋人為何沒看見貨車轉進杉林？",
+      "impact": "episode 2 plausibility",
+      "status": "pending"
+    },
+    {
+      "id": "Q8",
+      "q": "finish 門閂文字是否改為推開北門",
+      "status": "pending_elea",
+      "impact": "No narrative edit until explicit decision"
+    }
+  ],
+  "decisions_elea_20261214": [
+    {
+      "id": "Q1",
+      "decision": "「鐘一響」＝九點報時鐘（reading B）",
+      "effect": "rescue happens before fire alarm; use reading-B timeline",
+      "status": "approved"
+    },
+    {
+      "id": "Q2",
+      "decision": "cart returns via quarry_path",
+      "effect": "see episode2_geography.approved_cart_return (still passes creek_mouth by fording)",
+      "status": "approved"
+    },
+    {
+      "id": "Q3",
+      "decision": "base map = 霧谷鎮_城鎮地圖.png (sha256 d6b168f4…)",
+      "effect": "topology locked to this map; distances from dimensions_ranges",
+      "status": "approved"
+    },
+    {
+      "id": "Q4",
+      "decision": "no night gate bars; gates are not described",
+      "effect": "11-minute route has zero gate dwell",
+      "status": "approved"
+    },
+    {
+      "id": "Q5",
+      "decision": "a night bell-ringer exists but never appears in text; only the bell is heard",
+      "effect": "no character model; keep V13 as a geometry check",
+      "status": "approved"
+    },
+    {
+      "id": "Q8",
+      "decision": "finish 改為「守橋人站在門邊，替你們推開北門。門軸吱呀一聲」；守橋人只守橋，不守城門",
+      "effect": "Do not edit any episode 1 text or V5.1; gate geometry follows approved Q4 independently. Source files report prior edits to fulltext/editor files; do not revert or propagate them.",
+      "status": "pending_elea",
+      "source_conflict": "Latest user instruction supersedes source document instruction to change finish."
+    }
+  ],
+  "dimensions_ranges_status": {
+    "granary": "provisional",
+    "counting_room_depth": "provisional",
+    "grain_yard": "provisional",
+    "stone_road_width": "provisional",
+    "rear_alley_width": "provisional",
+    "guardroom": "provisional",
+    "council_hall": "provisional",
+    "bell_tower_height": "provisional",
+    "town_width_ew": "provisional",
+    "core_cluster": "provisional",
+    "side_door_to_mill": "provisional",
+    "firebreak_door_width": "provisional",
+    "granary_side_door_width": "provisional",
+    "well_diameter": "provisional",
+    "west_eaves_depth": "provisional",
+    "guardroom_to_well": "provisional",
+    "mayor_house_to_bell_tower": "provisional",
+    "clinic_to_grain_yard": "provisional",
+    "guardroom_to_east_gate_research": "provisional",
+    "guardroom_to_east_gate_test": "provisional",
+    "granary_side_door_to_guardroom": "provisional",
+    "laundry_lane_width": "provisional"
+  },
+  "reading_B_timeline": {
+    "status": "provisional",
+    "interpretation_status": "approved",
+    "source": "research §3.3",
+    "events": [
+      {
+        "window": "21:00",
+        "event": "nine o'clock bell; Allen nearby",
+        "status": "provisional"
+      },
+      {
+        "window": "21:01",
+        "event": "guard leaves",
+        "status": "provisional"
+      },
+      {
+        "window": "21:02–21:04",
+        "event": "Mira enters through north main door",
+        "status": "provisional"
+      },
+      {
+        "window": "21:03–21:06",
+        "event": "ignition in counting room",
+        "status": "provisional"
+      },
+      {
+        "window": "21:05–21:07",
+        "event": "Mira knocks; Allen hears",
+        "status": "provisional"
+      },
+      {
+        "window": "21:06–21:07",
+        "event": "Allen retrieves second-hook key",
+        "status": "provisional"
+      },
+      {
+        "window": "21:07–21:09",
+        "event": "Allen opens side door, rescues Mira, leaves key",
+        "status": "provisional"
+      },
+      {
+        "window": "21:09–21:16",
+        "event": "Allen supports Mira to mill, hears alarm en route",
+        "status": "provisional"
+      },
+      {
+        "window": "21:10–21:12",
+        "event": "roof breakthrough and three-strike alarm",
+        "status": "provisional"
+      },
+      {
+        "window": "21:12",
+        "event": "guard delivers medicine; exact relative endpoint +660s",
+        "status": "provisional"
+      },
+      {
+        "window": "21:12–21:14",
+        "event": "mayor reaches side door and retrieves key; keeper joins",
+        "status": "provisional"
+      },
+      {
+        "window": "21:13–21:15",
+        "event": "crowd and bucket line form",
+        "status": "provisional"
+      },
+      {
+        "window": "21:14–21:15",
+        "event": "guard reaches yard after key retrieval",
+        "status": "provisional"
+      },
+      {
+        "window": "21:19–21:23",
+        "event": "Allen returns alone to well",
+        "status": "provisional"
+      }
+    ],
+    "hard_order": [
+      "nine_o_clock_bell < rescue < fire_alarm",
+      "guard_departure + 660s = medicine_delivery = fire_alarm",
+      "rescue leaves key < mayor retrieves key < guard arrives yard"
+    ],
+    "note": "Clock windows are research estimates, not all simultaneously proven. Report incompatibility rather than adjust story."
+  },
+  "validation_protocol": {
+    "required_route_ids": [
+      "R_guard_11min",
+      "R_allen_rescue",
+      "R_mayor_key"
+    ],
+    "required_visibility_ids": [
+      "V1",
+      "V3",
+      "V8",
+      "V10",
+      "V12",
+      "V13"
+    ],
+    "geometry_status": "provisional",
+    "failure_policy": "Report measured value, provisional target/range, signed deviation in m or s, evidence and blockers; do not change source map or text, move approved topology, or silently adjust assumptions to pass.",
+    "results_status": "not_run"
+  }
+}
