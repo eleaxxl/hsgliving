@@ -885,11 +885,6 @@
       "id": "Q7",
       "q": "守橋人為何沒看見貨車轉進杉林？",
       "impact": "episode 2 plausibility"
-    },
-    {
-      "id": "Q8",
-      "q": "第一集 finish「守橋人替你們把門閂拉開」：保留，或改「推開北門」以符合不設上閂？",
-      "impact": "text only; Elea decides; not for AI to edit"
     }
   ],
   "decisions_elea_20261214": [
@@ -917,6 +912,11 @@
       "id": "Q5",
       "decision": "a night bell-ringer exists but never appears in text; only the bell is heard",
       "effect": "no character model; keep V13 as a geometry check"
+    },
+    {
+      "id": "Q8",
+      "decision": "finish 改為「守橋人站在門邊，替你們推開北門。門軸吱呀一聲」；守橋人只守橋，不守城門",
+      "effect": "north gate has no gatekeeper; no bar"
     }
   ]
 }
