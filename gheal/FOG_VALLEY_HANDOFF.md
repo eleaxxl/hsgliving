@@ -1,3 +1,5 @@
+> **2026-12-13｜正式備份位置**：Elea 指定 Google Drive「靈性工作／霧谷紀事」 https://drive.google.com/drive/folders/114LTPswdVqQ6BbyGrwXSLDnNIBNZkgtO 為本專案永久備份根目錄。所有定案原圖、角色 JSON、服裝、美術手冊、場景、地圖、道具、聲音與授權、小說、交接及歷史版本均依 00–09 子資料夾保存；GitHub 保留遊戲部署素材與程式版本，更新前備份舊版。2026-12-13 Drive 已接受人物圖集 ZIP（https://drive.google.com/file/d/1x6GT7tJaZq2LFDAl3glUtVAOpBWI-_Wx/view）、ART_BIBLE.md、characters.json 上傳；定稿地圖及場景圖的舊附件未能轉成上傳引用，仍待補傳，不得宣稱全數備份。每次定案後應核對 Drive 檔案及備忘錄，勿另建根目錄或要求使用者自行下載。
+
 # 《霧谷紀事》｜跨 AI Agent 編劇與技術交接備忘錄
 
 ## ★ 2026-12-09｜人物肖像圖集 V1.0 定案（優先於舊角色設定）
