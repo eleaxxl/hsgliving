@@ -1,15 +1,15 @@
 {
   "meta": {
-    "title": "霧谷紀事｜Codex world constraints v1.0",
+    "title": "霧谷紀事｜Codex world constraints v1.1",
     "author": "Claude research / ChatGPT consolidation / Elea decisions",
     "date": "2026-12-14",
-    "status": "approved_topology_and_five_decisions_geometry_provisional",
+    "status": "approved_topology_and_narrative_review_geometry_provisional",
     "units": "m",
     "axes": "X+ east, Y+ north, Z+ up",
     "origin": "center of grain_yard (倉前空地)",
     "source_doc": "FOG_VALLEY_SPATIAL_RESEARCH_CLAUDE_20261214.md",
     "source_script": "gheal/fog-valley-episode-1-v5.html N JSON (58 nodes)",
-    "rule": "Q1–Q5 approved; all numerical dimensions, path distances, inferred times and coordinates provisional; story facts retain their provenance. No automatic edits to maps or narrative. Q8 text revision pending Elea's latest instruction.",
+    "rule": "Original Q1–Q5 unchanged; five core-v002 narrative review decisions approved; all actual numerical geometry and estimated clock times remain provisional. Acceptance ranges are approved test criteria, not approved dimensions. No automatic map or narrative edits.",
     "base_map": {
       "file": "霧谷鎮_城鎮地圖.png",
       "location": "Google Drive 霧谷紀事/05｜地圖圖集",
@@ -23,7 +23,7 @@
       "scaling": "topology only; preserve relative placement and connectivity; core architectural scale approximately 120 x 100 m (provisional); stretch outer residential quarters toward east gate and west mill; no uniform image scaling",
       "red_arrows": "obsolete camera markings, not routes"
     },
-    "version": "1.0.0",
+    "version": "1.1.0",
     "source_blobs": {
       "FOG_VALLEY_HANDOFF.md": "75d959f6dc50b8c625c18f3d4ccebde97b52d113",
       "FOG_VALLEY_SPATIAL_RESEARCH_CLAUDE_20261214.md": "d71f14f176eb0701bfc16e286767866a45e5ec6f",
@@ -32,7 +32,16 @@
     },
     "dimension_status": "provisional",
     "second_episode_scope": "reference only; do not construct episode 2 geography from this draft",
-    "narrative_edit_permission": "none; Q8 pending user decision"
+    "narrative_edit_permission": "Only the explicitly authorized finish sentence in V5.1, applied separately; otherwise frozen.",
+    "revision": {
+      "previous_version": "1.0.0",
+      "previous_blob": "43aff1bf172f532b9a2e3f184daa8fda1eafe473",
+      "source_review_blob": "b429461a5f17ee06fd92c90ba9cc91dc81f4caee",
+      "source_report": "https://docs.google.com/document/d/13SVNl3brOqoPTQfa3QR5pnnI85VcbzPj/edit",
+      "date": "2026-12-14",
+      "target_model": "core-v003",
+      "geometry_baseline": "core-v002"
+    }
   },
   "locations": [
     {
@@ -464,12 +473,15 @@
       "from": "granary_side_door",
       "to": "guardroom",
       "provisional_distance": [
-        90,
-        150
+        60,
+        120
       ],
-      "via": "rear_alley, around granary east or west side, stone_road",
+      "via": "rear_alley east → east side lane → stone_road → guardroom",
       "status": "provisional",
-      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation",
+      "acceptance_status": "approved",
+      "baseline_v002_m": 72.1,
+      "note": "East default both directions; west 114.70 m alternative, not required; do not block it."
     },
     {
       "from": "granary_side_door",
@@ -501,7 +513,9 @@
         250
       ],
       "status": "provisional",
-      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation",
+      "via": "bell tower/council hall north-south lane south → cross stone road → west edge of yard → rear alley east → side door",
+      "note": "West outbound approved; 120–250 m remains provisional; remeasure, do not use prior east route 127 m as current result."
     },
     {
       "from": "west_eaves",
@@ -598,20 +612,21 @@
       "id": "R_allen_rescue",
       "actor": "allen",
       "path": [
-        "rear_alley",
+        "granary_side_door",
+        "rear_alley east",
+        "east side lane north",
         "stone_road",
         "guardroom",
+        "stone_road",
+        "east side lane south",
         "rear_alley",
         "granary_side_door",
         "counting_room",
-        "rear_alley",
+        "granary_side_door",
+        "rear_alley west",
         "laundry_lane",
         "mill",
         "well"
-      ],
-      "reading_B_window": [
-        "21:05",
-        "21:23"
       ],
       "note": "right hand burned at rescue",
       "source_node_ids": [
@@ -621,34 +636,55 @@
       ],
       "status": "provisional",
       "segments": {
-        "to_guardroom_and_back": "21:06-21:09",
-        "side_door_to_mill_supporting_mira": "21:09-21:16, 350-450 m",
-        "alarm_heard_on_the_way": "around 21:11–21:12 (research §3.3 gives approximate times; actual alarm equals delivery at departure+11min)",
-        "alone_back_to_well": "21:19-21:23"
+        "to_guardroom_and_back": "east route each way, remeasure; acceptance 60–120 m per leg",
+        "side_door_to_mill_supporting_mira": "350–450 m provisional, measure duration without 7-minute cap",
+        "mill_dwell_seconds": 0,
+        "alone_back_to_well": "immediately after setting Mira down; before guard encounters Allen at well",
+        "alarm_heard_on_the_way": "research expectation, evaluate against actual relative timing"
       },
       "reading_status": "approved",
       "required_test": true,
-      "test_notes": "Side door to guardroom one-way 90–150m; test both outward and return paths independently, key pickup and rescue dwell separately. Side door to mill 350–450m supporting Mira; mill to well alone; report time windows and ordering, no automatic fixes."
+      "test_notes": "Rescue and key left before fire alarm; measure each leg and existing dwell assumptions from v002 unchanged except mill dwell zero. No forced 21:19 departure or 7-minute cap. Check arrival before earliest reachable well scene across branches; if scene time cannot be bounded, report unknown and needed evidence, not pass.",
+      "acceptance": {
+        "status": "approved",
+        "one_way_key_route_m": [
+          60,
+          120
+        ],
+        "mill_dwell_s": 0,
+        "rescue_before_alarm": true,
+        "well_arrival_before": "guard_well_scene"
+      }
     },
     {
       "id": "R_mayor_key",
       "actor": "mayor",
       "path": [
         "mayor_house",
+        "bell tower / council hall north-south lane south",
+        "stone_road crossing",
+        "grain_yard west edge",
+        "rear_alley east",
         "granary_side_door",
         "granary side / timber rack",
         "grain_yard"
-      ],
-      "window": [
-        "21:12",
-        "21:15"
       ],
       "source_node_ids": [
         "fire"
       ],
       "status": "provisional",
       "required_test": true,
-      "test_notes": "Measure house to side door, then side door via timber rack to yard; check key available after rescue, key retrieved before guard reaches yard; provisional house-to-side-door 120–250m from proposal, not §8 approved size."
+      "test_notes": "Depart at alarm, not earlier. Measure west outbound and unchanged v002 return via timber rack. Key available after Allen rescue, retrieved before appearance; appearance 15–90s after guard arrives. Report signed deviation, no added waits or geometry changes. Check outbound avoids guard's clinic east lane.",
+      "acceptance": {
+        "status": "approved",
+        "departure": "fire_alarm",
+        "appearance_after_guard_arrival_s": [
+          15,
+          90
+        ],
+        "key_retrieval_before_appearance": true,
+        "avoid_guard_east_lane": true
+      }
     },
     {
       "id": "R_bridgekeeper",
@@ -706,34 +742,26 @@
       "status": "provisional",
       "duration_seconds": 660,
       "duration_status": "text_fact",
-      "provisional_clock_window": [
-        "21:10",
-        "21:12"
-      ],
-      "note": "§3.3 estimates roof breakthrough/fire alarm 21:10–21:12; 21:11 on rescue route is approximate. Use relative 660s constraint, not independent exact clock times."
+      "note": "Alarm at departure+660s; roof emergence staged per V12b; no independent fixed clock time."
     },
     {
       "id": "T4",
       "event": "mayor pulls key from side door",
-      "before": "T5",
+      "before": "T7",
       "type": "text_fact_order",
-      "status": "text_fact"
+      "status": "text_fact",
+      "after": "Allen leaves key in lock"
     },
     {
       "id": "T5",
       "event": "guard arrives at grain_yard",
-      "time_window": [
-        "21:14",
-        "21:15"
-      ],
       "requires": [
         "roof burning",
-        "bucket line formed",
-        "mayor holding key with keeper"
+        "bucket line formed"
       ],
       "type": "inference",
       "status": "provisional",
-      "note": "§3.3 preferred window supersedes broader proposal 21:14–21:16; provisional."
+      "note": "Measure clinic-to-yard separately after alarm; v002 estimate 21:12:40–21:13:10 illustrative only; mayor need not have key or be present at guard arrival."
     },
     {
       "id": "T6",
@@ -753,6 +781,20 @@
       },
       "type": "inference_consistent_with_text",
       "status": "provisional"
+    },
+    {
+      "id": "T7",
+      "event": "mayor appears behind timber rack holding key after guard arrives",
+      "after": "T5",
+      "delay_seconds": [
+        15,
+        90
+      ],
+      "requires": [
+        "T4 completed"
+      ],
+      "status": "approved",
+      "type": "approved_acceptance_rule"
     }
   ],
   "visibility_constraints": [
@@ -893,6 +935,20 @@
       "test": "Sample actual guard return route before alarm at eye height, target internal counting-room fire, log first visible point and distance/time. Distinguish interior fire from later roof fire; no fake occlusion."
     },
     {
+      "id": "V12b",
+      "from": "guard return on stone road and clinic turn; rear alley observers",
+      "to": "south slope flame and east counting-room ridge flame proxies",
+      "require": "south slope visible from rear alley, not from stone road; ridge emergence after guard northeast passage and clinic turn",
+      "required_test": true,
+      "status": "provisional_validation",
+      "acceptance_status": "approved",
+      "ridge_proxy_height_above_ridge_m": [
+        1,
+        2
+      ],
+      "test": "Use intact pre-alarm roof. Sample actual return polyline at eye height and time each point on same feasible 660s guard schedule. Test south-slope proxy from rear alley and stone road; test ridge proxies at +1m and +2m, record first/last visible segments, coordinates, time, blockers. Identify actual northeast passage and clinic-turn time; compute permitted ridge emergence interval after passage/turn and all remaining visible samples before or at alarm; report margin seconds and distance. If no feasible interval or proxy visibility conflicts, fail/unknown with evidence. No fire growth simulation claims or geometry changes."
+    },
+    {
       "id": "V13",
       "from": "bell_tower top",
       "to": "granary roof east end",
@@ -1022,8 +1078,8 @@
       350
     ],
     "granary_side_door_to_guardroom": [
-      90,
-      150
+      60,
+      120
     ],
     "laundry_lane_width": [
       2,
@@ -1078,12 +1134,6 @@
       "q": "守橋人為何沒看見貨車轉進杉林？",
       "impact": "episode 2 plausibility",
       "status": "pending"
-    },
-    {
-      "id": "Q8",
-      "q": "finish 門閂文字是否改為推開北門",
-      "status": "pending_elea",
-      "impact": "No narrative edit until explicit decision"
     }
   ],
   "decisions_elea_20261214": [
@@ -1120,9 +1170,8 @@
     {
       "id": "Q8",
       "decision": "finish 改為「守橋人站在門邊，替你們推開北門。門軸吱呀一聲」；守橋人只守橋，不守城門",
-      "effect": "Do not edit any episode 1 text or V5.1; gate geometry follows approved Q4 independently. Source files report prior edits to fulltext/editor files; do not revert or propagate them.",
-      "status": "pending_elea",
-      "source_conflict": "Latest user instruction supersedes source document instruction to change finish."
+      "effect": "Authorized exact finish sentence replacement in V5.1 only; all other narrative and UI frozen.",
+      "status": "approved"
     }
   ],
   "dimensions_ranges_status": {
@@ -1152,7 +1201,7 @@
   "reading_B_timeline": {
     "status": "provisional",
     "interpretation_status": "approved",
-    "source": "research §3.3",
+    "source": "Claude narrative review 20261214 §§5,7 supersedes earlier §3.3 where inconsistent",
     "events": [
       {
         "window": "21:00",
@@ -1180,55 +1229,62 @@
         "status": "provisional"
       },
       {
-        "window": "21:06–21:07",
-        "event": "Allen retrieves second-hook key",
-        "status": "provisional"
-      },
-      {
-        "window": "21:07–21:09",
-        "event": "Allen opens side door, rescues Mira, leaves key",
-        "status": "provisional"
-      },
-      {
-        "window": "21:09–21:16",
-        "event": "Allen supports Mira to mill, hears alarm en route",
-        "status": "provisional"
-      },
-      {
-        "window": "21:10–21:12",
-        "event": "roof breakthrough and three-strike alarm",
-        "status": "provisional"
-      },
-      {
         "window": "21:12",
         "event": "guard delivers medicine; exact relative endpoint +660s",
         "status": "provisional"
       },
       {
-        "window": "21:12–21:14",
-        "event": "mayor reaches side door and retrieves key; keeper joins",
-        "status": "provisional"
+        "window": "after knocking, before alarm",
+        "event": "Allen east route retrieves key, rescues Mira and leaves key",
+        "status": "provisional",
+        "note": "Relative ordering/acceptance approved; measured times pending."
       },
       {
-        "window": "21:13–21:15",
-        "event": "crowd and bucket line form",
-        "status": "provisional"
+        "window": "after rescue",
+        "event": "Allen supports Mira to mill, leaves immediately, returns to well before well scene",
+        "status": "provisional",
+        "note": "Relative ordering/acceptance approved; measured times pending."
       },
       {
-        "window": "21:14–21:15",
-        "event": "guard reaches yard after key retrieval",
-        "status": "provisional"
+        "window": "before alarm, relative to guard return",
+        "event": "south slope flame first, ridge emergence after guard turns toward clinic; V12b",
+        "status": "provisional",
+        "note": "Relative ordering/acceptance approved; measured times pending."
       },
       {
-        "window": "21:19–21:23",
-        "event": "Allen returns alone to well",
-        "status": "provisional"
+        "window": "alarm",
+        "event": "mayor departs house via west route",
+        "status": "provisional",
+        "note": "Relative ordering/acceptance approved; measured times pending."
+      },
+      {
+        "window": "by guard arrival",
+        "event": "crowd and bucket line formed; crowd timing not simulated",
+        "status": "provisional",
+        "note": "Relative ordering/acceptance approved; measured times pending."
+      },
+      {
+        "window": "after alarm",
+        "event": "guard reaches yard; actual time measured",
+        "status": "provisional",
+        "note": "Relative ordering/acceptance approved; measured times pending."
+      },
+      {
+        "window": "15–90 s after guard arrival",
+        "event": "mayor appears from timber rack holding retrieved key",
+        "status": "provisional",
+        "note": "Relative ordering/acceptance approved; measured times pending."
       }
     ],
     "hard_order": [
       "nine_o_clock_bell < rescue < fire_alarm",
       "guard_departure + 660s = medicine_delivery = fire_alarm",
-      "rescue leaves key < mayor retrieves key < guard arrives yard"
+      "mayor_departure = fire_alarm",
+      "rescue leaves key < mayor retrieves key < mayor appears",
+      "15s <= mayor appears - guard arrives yard <= 90s",
+      "mill departure = Mira set down",
+      "Allen arrives well < guard well scene",
+      "south slope emergence < ridge emergence; guard northeast passage and clinic turn < ridge emergence <= alarm"
     ],
     "note": "Clock windows are research estimates, not all simultaneously proven. Report incompatibility rather than adjust story."
   },
@@ -1244,10 +1300,43 @@
       "V8",
       "V10",
       "V12",
-      "V13"
+      "V13",
+      "V12b"
     ],
     "geometry_status": "provisional",
-    "failure_policy": "Report measured value, provisional target/range, signed deviation in m or s, evidence and blockers; do not change source map or text, move approved topology, or silently adjust assumptions to pass.",
-    "results_status": "not_run"
-  }
+    "failure_policy": "Report measured value, provisional target/range, signed deviation in m or s, evidence and blockers; do not change source map or text, move approved topology, or silently adjust assumptions to pass. No added waits; core-v002 geometry unchanged, temporary fire proxies only.",
+    "results_status": "not_run_core_v003"
+  },
+  "core_v002_review_decisions": [
+    {
+      "id": "N1",
+      "decision": "Allen east route default; one-way acceptance 60–120 m; v002 measured 72.10 m",
+      "status": "approved",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "N2",
+      "decision": "Mayor departs at fire alarm, appears behind timber rack 15–90 s after guard reaches yard; key retrieved before appearance",
+      "status": "approved",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "N3",
+      "decision": "Allen leaves mill immediately after setting Mira down; no 21:19 departure or 7-minute support cap; returns before guard well scene",
+      "status": "approved",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "N4",
+      "decision": "Mayor outbound west via bell tower lane, west yard edge, rear alley east; original side-door-to-timber-rack return",
+      "status": "approved",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "N5",
+      "decision": "V12b south slope first, ridge crossing only after guard passes northeast corner and turns toward clinic",
+      "status": "approved",
+      "date": "2026-12-14"
+    }
+  ]
 }
