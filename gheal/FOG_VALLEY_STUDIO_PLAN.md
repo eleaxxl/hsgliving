@@ -1,3 +1,5 @@
+> **2026-12-14｜P0 地圖原圖來源補登**：兩個交接指定檔名的 PNG 已從 ChatGPT 工作檔案取出、開圖核對主要方位，原樣上傳 [05｜地圖圖集](https://drive.google.com/drive/folders/1fC0i_qkqhUeeNG_zJo0UNvDZ8jyaAd9w)。城鎮圖 [霧谷鎮_城鎮地圖.png](https://drive.google.com/file/d/1kJq32ZYKEmQswYRpv3VCJUXn3X0YDk99/view) 1448×1086，4007517 bytes，SHA256 d6b168f4b5aa61ee5c2a6d59b6809257ecfea356c951309f94e47337b2d57c56；[復古糧倉平面圖與正門標示.png](https://drive.google.com/file/d/18Udh39d9N6wyY_ZwsC0K8QSO9roalnj5/view) 1916×821，2707620 bytes，SHA256 a00b8c7a380eecef0a14dcefa91720a479740d951c738f3f48a06917dd3ef732。SHA256 為上傳前本機原檔值；生成 ID 未能從 PNG 獨立驗證。城鎮圖與 Elea 12/13 提供的「城鎮地圖：霧谷鎮（詳圖）」截圖不是逐像素相同版本，應由 Elea 確認哪張為最終幾何基準，勿自行混用；平面圖非實際比例，正文門閂損壞不等同門板破壞。下載到 FogValleyStudio/references/maps/ 並核對 hash；未確認城鎮版本前不得鎖定幾何。Mac 本機尚未下載或建模。
+
 # Fog Valley Studio｜3D 美術工作站 V1.0
 日期：2026-12-14
 狀態：規劃完成，尚未在 Mac Studio 安裝或執行。由 Elea 核准後開工。
