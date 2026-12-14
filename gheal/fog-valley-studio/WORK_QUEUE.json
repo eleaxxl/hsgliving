@@ -39,12 +39,13 @@
   "next_task": {
     "task_id": "ART-02",
     "owner": "Codex",
-    "status": "ready",
+    "status": "running",
     "base_model": "ART-01 art-01-core-exteriors-v001.blend",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART_02_SCENE_ILLUSTRATIONS_20261214.md",
     "scope": "S03 and S05 illustration candidates; no game or geometry changes",
-    "stop": "Drive backup and aesthetic review; direct image links required"
+    "stop": "Drive backup and aesthetic review; direct image links required",
+    "started_at": "2026-12-14T14:15:32Z"
   },
   "review_log": [
     {
