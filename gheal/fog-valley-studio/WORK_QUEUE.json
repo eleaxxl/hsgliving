@@ -37,165 +37,21 @@
     "review_status": "closed_by_elea_D1_D5"
   },
   "next_task": {
-    "task_id": "SET-01",
+    "task_id": "ART-03",
     "owner": "Codex",
-    "status": "ready_for_review",
-    "base_model": "ART-01 art-01-core-exteriors-v001.blend; existing CAM-01 workspace and ART-02 shots",
+    "status": "running",
+    "instruction_source": "Elea direct request in Codex 2026-12-15: ART-03 first-episode illustration shot packages",
+    "base_model": "models/episode1-sets-v001.blend; models/viewfinder-episode1-sets-v001.blend",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
-    "instruction_path": "gheal/fog-valley-studio/CODEX_SET_01_EPISODE1_GRAYBOXES_20261215.md",
-    "scope": "Episode 1 missing exterior grayboxes first, council hall interior second, minimum remaining story interiors/state gaps third; compatible new scene file; no platform development or fine art",
-    "stop": "Human visual usability review only. No AI illustration, CAM02, episode2, fine art, novel/V5.1 edits or core-v004.",
-    "started_at": "2026-12-14T16:47:54Z",
-    "completed_at": "2026-12-14T19:44:04.801Z",
-    "reviewers": [
-      "ChatGPT",
-      "Elea"
-    ],
-    "artifacts": {
-      "folder": "https://drive.google.com/drive/folders/1yZrbj5xEFK_9lnM6G7Y7B-nKUKt-s1Fq",
-      "report": "https://docs.google.com/document/d/1JoJAQywQjak8hIYazqUB5xcUv1Ww0AwF/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
-      "receipt": "https://drive.google.com/file/d/1xjTQvUQapZjp_sZWkWcLXKP_2AZkahVh/view?usp=drivesdk",
-      "summary": "https://drive.google.com/file/d/1kmTdbU9hrG4phIz1IoeXoPYHozbG2N1e/view?usp=drivesdk",
-      "catalog": "https://drive.google.com/file/d/1cKM6Csx7OKPCUrYnK3AV8hs3p2Oy42ti/view?usp=drivesdk",
-      "town_overview": "https://drive.google.com/file/d/1vpIpEKorRIcc-tWIhoVgpKpqVVvOSYKn/view?usp=drivesdk",
-      "exteriors_overview": "https://drive.google.com/file/d/1a268qonnaRNEghH9zj8YEh-4CCU2H_Jv/view?usp=drivesdk",
-      "hall_plan": "https://drive.google.com/file/d/1P22wqXE0CPqutXWnbF0Kyo9g7vFJ08ix/view?usp=drivesdk",
-      "hall_views": "https://drive.google.com/file/d/1boI_tMShq8DzCtv_5IfM_fgnh_zgYYG_/view?usp=drivesdk",
-      "other_interiors": "https://drive.google.com/file/d/1wMsZQfyESUz2oI_nfun0B5Tp81GmaVsf/view?usp=drivesdk",
-      "camera_diagrams": "https://drive.google.com/file/d/19h3Ea4KvO0cmwulI4T5AxzKsZlI6sGW6/view?usp=drivesdk",
-      "opening_guide": "https://drive.google.com/file/d/16zl3F4m6--kguvGAmyoN2r7kp6CnV2jq/view?usp=drivesdk",
-      "actual_ui": "https://drive.google.com/file/d/15Ozhy5eaWuRb2Yo0qdpheRkjNnfIXTgY/view?usp=drivesdk",
-      "model": {
-        "url": "https://drive.google.com/file/d/1H_BDeEtTBqfFwV125w11AgIi8cOCtKRk/view?usp=drivesdk",
-        "id": "1H_BDeEtTBqfFwV125w11AgIi8cOCtKRk",
-        "bytes": 26611470,
-        "md5": "4ecb63ae807334ed1e82837b8b0648cf",
-        "sha256": "271f87755c55d2058f6cce4e5a3564d0c99bca3dd59ba8bb86a13b94f862e105"
-      },
-      "workfile": {
-        "url": "https://drive.google.com/file/d/10hyjJno1MbUqxyoHQ_FkdTKCmEJPTkma/view?usp=drivesdk",
-        "id": "10hyjJno1MbUqxyoHQ_FkdTKCmEJPTkma",
-        "bytes": 27023505,
-        "md5": "dd3734c4d34e4f1740eb154fe768c710",
-        "sha256": "4024002209dfc299b3e4a6b2f9dd8fc6d50477d7cb84d06d0f9c58993e5b79e7"
-      },
-      "exterior_milestone": {
-        "url": "https://drive.google.com/file/d/1tVi60pcO-J6lFLsHZL6gG3RgBXEwZ9EL/view?usp=drivesdk",
-        "id": "1tVi60pcO-J6lFLsHZL6gG3RgBXEwZ9EL",
-        "bytes": 20679432,
-        "md5": "780d2ccf33ac964572e3cea83033aaf1",
-        "sha256": "23f4ac33c73ea409ff4bfcf3a3fc842434f09f38aec8eb99bdcef6186e931afb"
-      },
-      "packages": [
-        {
-          "name": "SET-01-episode1-grayboxes-v001-main.zip",
-          "url": "https://drive.google.com/file/d/1vKP1vFDMAdMCbBVNKnJX2S6Hze76AYPY/view?usp=drivesdk",
-          "id": "1vKP1vFDMAdMCbBVNKnJX2S6Hze76AYPY",
-          "bytes": 92406854,
-          "md5": "dfa8a8203c6299aa8e23b740a358f1e9",
-          "sha256": "9aa1e55d28ce23e3d2e11b1769f194834089ac11284a89ec1910615f4d10ab1e"
-        },
-        {
-          "name": "SET-01-viewfinder-validation-v001.zip",
-          "url": "https://drive.google.com/file/d/1suPFbrtVoEpcWWvIkqu0zKthnOeQIZVD/view?usp=drivesdk",
-          "id": "1suPFbrtVoEpcWWvIkqu0zKthnOeQIZVD",
-          "bytes": 29539979,
-          "md5": "c0bb7c3ff164add0973d24802463e640",
-          "sha256": "a01e4695afec2d306f510c4b2996f985bb8e8099ea8d00f0636778db3f525901"
-        },
-        {
-          "name": "SET-01-render-history-v001.zip",
-          "url": "https://drive.google.com/file/d/19w6QxFQV0-PA2P5qgQzzvkkOoGXAOR_G/view?usp=drivesdk",
-          "id": "19w6QxFQV0-PA2P5qgQzzvkkOoGXAOR_G",
-          "bytes": 65965096,
-          "md5": "9c32933b00813b3da66141b21c158fe9",
-          "sha256": "abc048482dbb0107949d773ed41a492e241674c4a2f7ab427362d172ca720cb3"
-        },
-        {
-          "name": "pre-SET-01-backup.zip",
-          "url": "https://drive.google.com/file/d/1USroWP7N2svVHXz9jzductmysjkGbJpK/view?usp=drivesdk",
-          "id": "1USroWP7N2svVHXz9jzductmysjkGbJpK",
-          "bytes": 86423607,
-          "md5": "adb83a492c64359899b6aa42f5d732e7",
-          "sha256": "caa6fb281ecc2d9d119e78aead1bd93d3fa2e05eeaa24ae6b862c5e27d2bdb2a"
-        }
-      ],
-      "clean_hall_views": [
-        {
-          "name": "H01_門口向內.png",
-          "url": "https://drive.google.com/file/d/1_uFzUZN7SqtxN835NrSa2HFZ_G3e8Tff/view?usp=drivesdk"
-        },
-        {
-          "name": "H02_鎮長桌端.png",
-          "url": "https://drive.google.com/file/d/18PbGcCd2kw7PUxBdyNc8s_nEjOVqpu57/view?usp=drivesdk"
-        },
-        {
-          "name": "H03_守橋人桌端.png",
-          "url": "https://drive.google.com/file/d/16zkmoVQI3dryY8arNuGhPY3UR8xn3KnP/view?usp=drivesdk"
-        },
-        {
-          "name": "H04_全廳人群.png",
-          "url": "https://drive.google.com/file/d/1ciIi9AnofLHoOh6TgTlgzJriUa_HZwHT/view?usp=drivesdk"
-        },
-        {
-          "name": "H05_門口向外.png",
-          "url": "https://drive.google.com/file/d/1A2r-DFsqRDAnp1ctZFjY_UbyywR4n9oW/view?usp=drivesdk"
-        }
-      ]
+    "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
+    "started_at": "2026-12-14T21:10:36.030Z",
+    "scope": "Four continuous batches: hall H01-H05 + closed-window/sill check; S06-S08 including night borrowing state; S09-S10 including environment/closeup and story props; S12-S15 with mayor exterior/interior. Real Blender cameras, simple poses/props, clean Workbench 1920x1080, per-shot complete versioned package, grouped boards/index, verified Drive backup. Preserve all original assets.",
+    "prior_task_review_status": {
+      "task_id": "SET-01",
+      "status": "ready_for_review",
+      "note": "Elea directly authorized ART03 while SET01 visual/window review remains pending; not an approval of all SET01 provisional geometry."
     },
-    "results": {
-      "A": "completed graybox exterior additions; independent exterior milestone before hall; 14 exterior views",
-      "B": "completed council interior, long table/chairs, props, six main actor identities and crowd, rolled/open/departure states; plan and five clean16:9 views",
-      "C": "completed minimum guardroom, granary/counting-room clues/borrowing, mayor entrance and clinic entrance state gaps; no unnecessary full interiors",
-      "objects": {
-        "preserved": 1565,
-        "added": 1445,
-        "total": 3010
-      },
-      "view_layers": 15,
-      "source_protection": "75 source files bytes/MD5/SHA256 unchanged; source geometry/transforms/cameras preserved, serialized reload multiset comparison passes",
-      "legacy_cameras": "S01/S03/S05 + Elea85a4433d restored; max matrix error4.12e-8; actual unchanged restorecard tested",
-      "viewfinder": "0.1.1 source unchanged; real reopened working file and original camera-load/numeric-position/export operators pass at mill steps, north gate and hall; PNG+JSON+staging delivered",
-      "backup": "34 payloads plus receipt and final report verified by Drive readback name,bytes,MD5,SHA256,parent; four independent ZIPs cover main assets, validation shots, protected source backup and render history",
-      "human_visual_acceptance": "pending; not approved"
-    },
-    "issues": [
-      {
-        "id": "HALL_WINDOWS",
-        "status": "needs_visual_review_nonblocking",
-        "detail": "Original south windows are blind panels without true apertures. Added closed interior shutters/sitting sills at original positions; no holes, exits or shell changes."
-      },
-      {
-        "id": "MVP_METADATA",
-        "status": "documented_workaround",
-        "detail": "Original exporter hardcodes ART01 base model; delivery copies add set_context and set_entities; staging.blend/full SET model authoritative."
-      },
-      {
-        "id": "MVP_NATIVE_GROUPS",
-        "status": "documented_limit",
-        "detail": "New actor/prop groups editable in native Outliner, not added to unchanged MVP proxy enums. Select view layer manually before loading camera."
-      },
-      {
-        "id": "MVP_FIXED_MAP",
-        "status": "documented_workaround",
-        "detail": "Original camera-map fixed core misses mill/north gate; separate actual camera diagram supplied."
-      },
-      {
-        "id": "UPLOAD_LIMIT",
-        "status": "resolved_by_independent_packages",
-        "detail": "268617475-byte aggregate ZIP rejected by connector100MiB limit, not uploaded. Four smaller complete ZIPs uploaded and verified; original aggregate kept sealed locally."
-      },
-      {
-        "id": "WORKSPACE_SAVE_CRASH",
-        "status": "resolved",
-        "detail": "Blender library workspace serialization crashed; standalone scene reopened; ordinary Save As used for new working file and GUI/export tests passed."
-      }
-    ],
-    "local_open": {
-      "blender": "/Users/elealai/Documents/Codex/Tools/Blender-4.5.17.app",
-      "workfile": "/Volumes/FLBR/FogValleyStudio/models/viewfinder-episode1-sets-v001.blend",
-      "steps": "File > Open workfile; run upper-right embedded startup text with ▶; select native View Layer then SET_ camera and Load. No addon changes or security changes."
-    }
+    "stop": "Human composition review. No AI images, addon changes, fine art, building relocation, research, core-v004, novel/map/V5.1 edits or deployment."
   },
   "review_log": [
     {
