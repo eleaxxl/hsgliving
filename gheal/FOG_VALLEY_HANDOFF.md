@@ -1,3 +1,5 @@
+> **2026-12-14｜Elea 定案：時間與視線研究收尾，進入正式建模**：依 Claude 最後一輪敘事覆核（[研究](fog-valley-studio/research/FOG_VALLEY_FINAL_NARRATIVE_REVIEW_CLAUDE_20261214.md)）。D1 採 (b)：不設南坡明火，後巷的人靠門縫火光、煙、拍門聲近距離察覺；V12b-A「全石子路零可見」退役，保留 V12 室內火光與屋脊時間窗說明。D2 艾倫回井以正文火勢狀態判定，通過。D3 鎮長在守衛之後約兩分鐘內出現即可，15–90 秒改為建議值，98.37 秒通過。D4 V1 辨識、V10 聲學不擋建模。D5 不再加測，不需 core-v004。**Elea 原則：建模是為了插畫，不是做可遊玩的 3D 世界；大部分合理即可，細節留給玩家想像，幾秒鐘差別不影響故事。** 既有測試結果全部保留；小說、V5.1、地圖未改。正式約束待 ChatGPT 依此更新。
+
 > **2026-12-14｜下一步 V12b-D01**：已登記 [南坡火焰診斷任務](fog-valley-studio/CODEX_V12B_DIAGNOSTICS_20261214.md) 至 WORK_QUEUE.json，ready，尚未執行。沿用 core-v003，最多60個合理南坡代理候選，保持正式約束、601原物件、660秒時程與原失敗證據；不改圖文、不加等待。成果直接存 Drive，按協議 v1.1 給 Elea 一段交接訊息。艾倫井邊戲、鎮長極端敏感度、V1/V10仍待審，不因診斷完成而自動定稿。備份分支 backup/fog-valley-pre-v12b-diagnostics-20261214。
 
 > **2026-12-14｜Elea 簡化交接規則（協作協議 v1.1）**：每份後續 Codex 指令必須在末尾明列固定完工回報：白話說明實際完成內容、是否通過／待審／受阻、Elea 需要做什麼，最後附一段可直接複製給 ChatGPT 的任務 ID＋狀態＋讀取 WORK_QUEUE.json 與 Drive 的指令。技術報告、模型、圖及校驗結果由 AI 直接讀取，不要求 Elea 判讀或轉傳檔案；上傳或登記失敗須誠實說明並附可用連結。詳見 [COLLABORATION_PROTOCOL.md v1.1](fog-valley-studio/COLLABORATION_PROTOCOL.md)。同樣適用 Claude。此次只更新協作規則，不改佇列任務、模型、正式約束、正文或遊戲；尚未啟動自動執行器。

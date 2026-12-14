@@ -38,12 +38,12 @@
       "Mayor extreme sensitivity acceptance review"
     ],
     "approval_required": "Do not lock geometry or change story/constraints; no new build authorized by queue alone",
-    "review_status": "claude_narrative_review_done_needs_elea"
+    "review_status": "elea_decided"
   },
   "next_task": {
     "task_id": "V12b-D01",
     "owner": "Codex",
-    "status": "needs_elea",
+    "status": "decided_pending_chatgpt_constraints_update",
     "base_model": "core-v003",
     "instruction_path": "gheal/fog-valley-studio/CODEX_V12B_DIAGNOSTICS_20261214.md",
     "scope": "diagnostic only; up to 60 physically plausible south-slope proxy candidates; no changes to geometry, narrative, constraints or actor timing",
@@ -161,7 +161,7 @@
       "ChatGPT / Claude research remaining eastward visibility; no qualifying candidate within registered grid, not proof all positions impossible.",
       "No geometry/story/constraints/timing changes authorized; original V1/V10, Allen well-scene timing and mayor extreme sensitivity remain pending."
     ],
-    "review_status": "claude_narrative_review_done_needs_elea"
+    "review_status": "elea_decided"
   },
   "review_log": [
     {
@@ -202,33 +202,50 @@
         "base map",
         "models",
         "existing test results"
-      ]
+      ],
+      "elea_decision": "D1=b, D2–D5 approved (2026-12-14)"
     }
   ],
-  "pending_elea_decisions": [
+  "elea_decisions_20261214_final_review": [
     {
       "id": "D1",
       "topic": "V12b south slope acceptance",
       "options": [
         "a: near-segment zero visibility, keep D02-type eave flame",
         "b: no south-slope open flame; rear alley notices by close cues (recommended)"
-      ]
+      ],
+      "decision": "b: no south-slope open flame; rear-alley neighbours notice via door-gap glow, smoke, knocking; V12b-A retired; keep V12 interior and ridge window note",
+      "decided_by": "Elea",
+      "date": "2026-12-14"
     },
     {
       "id": "D2",
-      "topic": "Allen well-scene timing judged by text fire state; pass"
+      "topic": "Allen well-scene timing judged by text fire state; pass",
+      "decision": "approved: Allen well-scene timing judged by text fire state; pass",
+      "decided_by": "Elea",
+      "date": "2026-12-14"
     },
     {
       "id": "D3",
-      "topic": "Mayor 15–90 s advisory; hard rule gap ≤ ~2 min; 98.37 s pass"
+      "topic": "Mayor 15–90 s advisory; hard rule gap ≤ ~2 min; 98.37 s pass",
+      "decision": "approved: mayor appears after guard within ~2 min; 15–90 s advisory; 98.37 s pass",
+      "decided_by": "Elea",
+      "date": "2026-12-14"
     },
     {
       "id": "D4",
-      "topic": "V1/V10 non-blocking"
+      "topic": "V1/V10 non-blocking",
+      "decision": "approved: V1 recognition and V10 acoustics non-blocking",
+      "decided_by": "Elea",
+      "date": "2026-12-14"
     },
     {
       "id": "D5",
-      "topic": "Close timing/visibility research; proceed to formal town modelling"
+      "topic": "Close timing/visibility research; proceed to formal town modelling",
+      "decision": "approved: timing/visibility research closed; proceed to formal town modelling; no further tests",
+      "decided_by": "Elea",
+      "date": "2026-12-14"
     }
-  ]
+  ],
+  "modelling_principle_elea_20261214": "建模是為了插畫，不是開發可遊玩的 3D 世界。只要大部分合理即可，細節留給玩家想像；幾秒鐘的時間差不影響故事，不再追求秒級或幾何零誤差的驗收。"
 }
