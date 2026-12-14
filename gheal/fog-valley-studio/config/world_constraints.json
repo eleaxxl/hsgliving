@@ -1,15 +1,15 @@
 {
   "meta": {
-    "title": "霧谷紀事｜Codex world constraints v1.1",
+    "title": "霧谷紀事｜Codex world constraints v1.2",
     "author": "Claude research / ChatGPT consolidation / Elea decisions",
     "date": "2026-12-14",
-    "status": "approved_topology_and_narrative_review_geometry_provisional",
+    "status": "narrative_review_closed_illustration_modelling",
     "units": "m",
     "axes": "X+ east, Y+ north, Z+ up",
     "origin": "center of grain_yard (倉前空地)",
     "source_doc": "FOG_VALLEY_SPATIAL_RESEARCH_CLAUDE_20261214.md",
     "source_script": "gheal/fog-valley-episode-1-v5.html N JSON (58 nodes)",
-    "rule": "Original Q1–Q5 unchanged; five core-v002 narrative review decisions approved; all actual numerical geometry and estimated clock times remain provisional. Acceptance ranges are approved test criteria, not approved dimensions. No automatic map or narrative edits.",
+    "rule": "Elea D1–D5 supersede conflicting N2/N5 and prior numeric validation rules. Original topology and Q1–Q5 unchanged. Illustration-first, reasonable continuity, no more timing or visibility tests; historical results retained, not retroactively relabelled.",
     "base_map": {
       "file": "霧谷鎮_城鎮地圖.png",
       "location": "Google Drive 霧谷紀事/05｜地圖圖集",
@@ -23,7 +23,7 @@
       "scaling": "topology only; preserve relative placement and connectivity; core architectural scale approximately 120 x 100 m (provisional); stretch outer residential quarters toward east gate and west mill; no uniform image scaling",
       "red_arrows": "obsolete camera markings, not routes"
     },
-    "version": "1.1.0",
+    "version": "1.2.0",
     "source_blobs": {
       "FOG_VALLEY_HANDOFF.md": "75d959f6dc50b8c625c18f3d4ccebde97b52d113",
       "FOG_VALLEY_SPATIAL_RESEARCH_CLAUDE_20261214.md": "d71f14f176eb0701bfc16e286767866a45e5ec6f",
@@ -32,15 +32,15 @@
     },
     "dimension_status": "provisional",
     "second_episode_scope": "reference only; do not construct episode 2 geography from this draft",
-    "narrative_edit_permission": "Only the explicitly authorized finish sentence in V5.1, applied separately; otherwise frozen.",
+    "narrative_edit_permission": "none; existing V5.1 finish patch preserved",
     "revision": {
-      "previous_version": "1.0.0",
-      "previous_blob": "43aff1bf172f532b9a2e3f184daa8fda1eafe473",
-      "source_review_blob": "b429461a5f17ee06fd92c90ba9cc91dc81f4caee",
-      "source_report": "https://docs.google.com/document/d/13SVNl3brOqoPTQfa3QR5pnnI85VcbzPj/edit",
+      "previous_version": "1.1.0",
+      "previous_blob": "5f9af06b9087ab65aa1e1e2b8409a7cfcbcf4dad",
+      "decision_queue_blob": "5d767790f83bf438bab9debdb49c6f9b146923de",
+      "decision_handoff_blob": "e05bc30342613e6a2f8cf29bc3b04eed0fea307a",
       "date": "2026-12-14",
-      "target_model": "core-v003",
-      "geometry_baseline": "core-v002"
+      "geometry_baseline": "core-v003",
+      "target_phase": "illustration art development"
     }
   },
   "locations": [
@@ -583,8 +583,8 @@
       "status": "provisional",
       "total_minutes_status": "text_fact",
       "gate_dwell_status": "approved",
-      "required_test": true,
-      "test_notes": "Measure every leg including gate-to-shed and return to clinic; elapsed seconds = sum actual traversable segment length / assumed speed + search and handover dwell; target 660s, no gate dwell. Report low/mid/high and difference, no artificial delay."
+      "required_test": false,
+      "test_notes": "Historical core-v003 feasible 660s schedule; retain eleven-minute text fact, no further measurement."
     },
     {
       "id": "R_mira_entry",
@@ -606,7 +606,8 @@
       "source_node_ids": [
         "mill"
       ],
-      "status": "provisional"
+      "status": "provisional",
+      "required_test": false
     },
     {
       "id": "R_allen_rescue",
@@ -636,15 +637,15 @@
       ],
       "status": "provisional",
       "segments": {
-        "to_guardroom_and_back": "east route each way, remeasure; acceptance 60–120 m per leg",
-        "side_door_to_mill_supporting_mira": "350–450 m provisional, measure duration without 7-minute cap",
+        "to_guardroom_and_back": "east route, measured 72.10m each way in core-v003",
+        "side_door_to_mill_supporting_mira": "350–450m provisional reference; measured 384m; no duration cap",
         "mill_dwell_seconds": 0,
         "alone_back_to_well": "immediately after setting Mira down; before guard encounters Allen at well",
-        "alarm_heard_on_the_way": "research expectation, evaluate against actual relative timing"
+        "alarm_heard_on_the_way": "historical research expectation; no further test"
       },
       "reading_status": "approved",
-      "required_test": true,
-      "test_notes": "Rescue and key left before fire alarm; measure each leg and existing dwell assumptions from v002 unchanged except mill dwell zero. No forced 21:19 departure or 7-minute cap. Check arrival before earliest reachable well scene across branches; if scene time cannot be bounded, report unknown and needed evidence, not pass.",
+      "required_test": false,
+      "test_notes": "D2: narrative accepted based on fire state at well scene; prior numeric lower bound unknown retained historically; no branch timing tests.",
       "acceptance": {
         "status": "approved",
         "one_way_key_route_m": [
@@ -653,7 +654,9 @@
         ],
         "mill_dwell_s": 0,
         "rescue_before_alarm": true,
-        "well_arrival_before": "guard_well_scene"
+        "well_arrival_before": "guard_well_scene",
+        "well_scene_basis": "text fire state, not numeric lower bound",
+        "well_scene_narrative_status": "accepted_by_elea"
       }
     },
     {
@@ -673,17 +676,22 @@
         "fire"
       ],
       "status": "provisional",
-      "required_test": true,
-      "test_notes": "Depart at alarm, not earlier. Measure west outbound and unchanged v002 return via timber rack. Key available after Allen rescue, retrieved before appearance; appearance 15–90s after guard arrives. Report signed deviation, no added waits or geometry changes. Check outbound avoids guard's clinic east lane.",
+      "required_test": false,
+      "test_notes": "D3: alarm departure via west route; appears after guard, key removed before appearance, within about 2 minutes. Historical 98.37s accepted; no further timing tests.",
       "acceptance": {
         "status": "approved",
         "departure": "fire_alarm",
-        "appearance_after_guard_arrival_s": [
+        "appearance_after_guard_arrival_s": {
+          "min_exclusive": 0,
+          "approx_max": 120
+        },
+        "key_retrieval_before_appearance": true,
+        "avoid_guard_east_lane": true,
+        "advisory_appearance_delay_s": [
           15,
           90
         ],
-        "key_retrieval_before_appearance": true,
-        "avoid_guard_east_lane": true
+        "narrative_status": "accepted_by_elea"
       }
     },
     {
@@ -702,7 +710,8 @@
       "source_node_ids": [
         "hall"
       ],
-      "status": "provisional"
+      "status": "provisional",
+      "required_test": false
     }
   ],
   "time_constraints": [
@@ -742,7 +751,7 @@
       "status": "provisional",
       "duration_seconds": 660,
       "duration_status": "text_fact",
-      "note": "Alarm at departure+660s; roof emergence staged per V12b; no independent fixed clock time."
+      "note": "Eleven-minute text fact retained; no south-slope open flame, ridge window historical illustration reference; no further tests."
     },
     {
       "id": "T4",
@@ -761,7 +770,7 @@
       ],
       "type": "inference",
       "status": "provisional",
-      "note": "Measure clinic-to-yard separately after alarm; v002 estimate 21:12:40–21:13:10 illustrative only; mayor need not have key or be present at guard arrival."
+      "note": "After alarm; clinic-to-yard 101m historical measurement, no precise arrival time required."
     },
     {
       "id": "T6",
@@ -786,15 +795,19 @@
       "id": "T7",
       "event": "mayor appears behind timber rack holding key after guard arrives",
       "after": "T5",
-      "delay_seconds": [
-        15,
-        90
-      ],
       "requires": [
         "T4 completed"
       ],
       "status": "approved",
-      "type": "approved_acceptance_rule"
+      "type": "approved_acceptance_rule",
+      "delay_seconds_approx": {
+        "min_exclusive": 0,
+        "max": 120
+      },
+      "advisory_delay_seconds": [
+        15,
+        90
+      ]
     }
   ],
   "visibility_constraints": [
@@ -806,11 +819,12 @@
       "source_node_ids": [
         "guard_inspect"
       ],
-      "required_test": true,
-      "status": "provisional_validation",
+      "required_test": false,
+      "status": "non_blocking_unverified",
       "max_distance_m": 30,
       "distance_status": "provisional",
-      "test": "Ray cast from realistic south-window observer to standing back/upper body under lantern; include frame, well canopy, railing and crowd proxy; inspect render for recognizability, no full-body visibility required."
+      "test": "Ray cast from realistic south-window observer to standing back/upper body under lantern; include frame, well canopy, railing and crowd proxy; inspect render for recognizability, no full-body visibility required.",
+      "note": "D4: retain narrative and visual intent; historical recognition/acoustics unknown; no further validation."
     },
     {
       "id": "V2",
@@ -822,7 +836,7 @@
         "guard_report"
       ],
       "required_test": false,
-      "status": "provisional_validation"
+      "status": "reference_only_research_closed"
     },
     {
       "id": "V3",
@@ -830,9 +844,10 @@
       "to": "counting_room fire",
       "require": "not_visible",
       "source": "setting",
-      "required_test": true,
-      "status": "provisional_validation",
-      "test": "From indoor delivery point to counting room / fire sample points; show actual occluding building and report any visible points."
+      "required_test": false,
+      "status": "historical_sampled_geometry_pass",
+      "test": "From indoor delivery point to counting room / fire sample points; show actual occluding building and report any visible points.",
+      "note": "Retain prior evidence and visual continuity; no new tests."
     },
     {
       "id": "V4",
@@ -843,7 +858,7 @@
         "opening"
       ],
       "required_test": false,
-      "status": "provisional_validation"
+      "status": "reference_only_research_closed"
     },
     {
       "id": "V5",
@@ -854,7 +869,7 @@
         "mayor"
       ],
       "required_test": false,
-      "status": "provisional_validation"
+      "status": "reference_only_research_closed"
     },
     {
       "id": "V6",
@@ -865,7 +880,7 @@
         "mayor"
       ],
       "required_test": false,
-      "status": "provisional_validation"
+      "status": "reference_only_research_closed"
     },
     {
       "id": "V7",
@@ -876,7 +891,7 @@
         "mayor_private"
       ],
       "required_test": false,
-      "status": "provisional_validation"
+      "status": "reference_only_research_closed"
     },
     {
       "id": "V8",
@@ -886,9 +901,10 @@
       "source_node_ids": [
         "departure"
       ],
-      "required_test": true,
-      "status": "provisional_validation",
-      "test": "From council hall door to damaged granary roof, multi-point rays and render."
+      "required_test": false,
+      "status": "historical_sampled_geometry_pass",
+      "test": "From council hall door to damaged granary roof, multi-point rays and render.",
+      "note": "Retain prior evidence and visual continuity; no new tests."
     },
     {
       "id": "V9",
@@ -899,7 +915,7 @@
         "well"
       ],
       "required_test": false,
-      "status": "provisional_validation"
+      "status": "reference_only_research_closed"
     },
     {
       "id": "V10",
@@ -907,10 +923,11 @@
       "to": "knocking on side door",
       "require": "not_audible",
       "source": "Elea 2026-12-09",
-      "required_test": true,
-      "status": "provisional_validation",
+      "required_test": false,
+      "status": "non_blocking_unverified",
       "test": "Measure side-door to keeper-house indoor receiver separation; model small yard or low wall, report wall/obstacles and distances. 15–20m or barrier is a provisional research proxy, not proof of inaudibility; acoustic result remains unverified without appropriate test.",
-      "method": "geometry_and_acoustic_plausibility_not_ray_cast_proof"
+      "method": "geometry_and_acoustic_plausibility_not_ray_cast_proof",
+      "note": "D4: retain narrative and visual intent; historical recognition/acoustics unknown; no further validation."
     },
     {
       "id": "V11",
@@ -921,7 +938,7 @@
         "mill"
       ],
       "source": "research §5",
-      "status": "provisional_validation",
+      "status": "reference_only_research_closed",
       "required_test": false
     },
     {
@@ -930,23 +947,44 @@
       "to": "counting_room fire",
       "require": "not_visible_before_alarm",
       "source": "inference",
-      "required_test": true,
-      "status": "provisional_validation",
-      "test": "Sample actual guard return route before alarm at eye height, target internal counting-room fire, log first visible point and distance/time. Distinguish interior fire from later roof fire; no fake occlusion."
+      "required_test": false,
+      "status": "historical_sampled_geometry_pass",
+      "test": "Sample actual guard return route before alarm at eye height, target internal counting-room fire, log first visible point and distance/time. Distinguish interior fire from later roof fire; no fake occlusion.",
+      "note": "Retain prior evidence and visual continuity; no new tests."
     },
     {
       "id": "V12b",
       "from": "guard return on stone road and clinic turn; rear alley observers",
       "to": "south slope flame and east counting-room ridge flame proxies",
-      "require": "south slope visible from rear alley, not from stone road; ridge emergence after guard northeast passage and clinic turn",
-      "required_test": true,
-      "status": "provisional_validation",
-      "acceptance_status": "approved",
+      "require": "No south-slope open flame. Rear-alley neighbours notice door-gap glow, smoke, knocking. Roof ridge timing retained as illustrative note.",
+      "required_test": false,
+      "status": "partially_retired_research_closed",
+      "acceptance_status": "approved_D1",
       "ridge_proxy_height_above_ridge_m": [
         1,
         2
       ],
-      "test": "Use intact pre-alarm roof. Sample actual return polyline at eye height and time each point on same feasible 660s guard schedule. Test south-slope proxy from rear alley and stone road; test ridge proxies at +1m and +2m, record first/last visible segments, coordinates, time, blockers. Identify actual northeast passage and clinic-turn time; compute permitted ridge emergence interval after passage/turn and all remaining visible samples before or at alarm; report margin seconds and distance. If no feasible interval or proxy visibility conflicts, fail/unknown with evidence. No fire growth simulation claims or geometry changes."
+      "test": "No further testing.",
+      "historical_rule": {
+        "require": "south slope visible from rear alley, not from stone road; ridge emergence after guard northeast passage and clinic turn",
+        "test": "Use intact pre-alarm roof. Sample actual return polyline at eye height and time each point on same feasible 660s guard schedule. Test south-slope proxy from rear alley and stone road; test ridge proxies at +1m and +2m, record first/last visible segments, coordinates, time, blockers. Identify actual northeast passage and clinic-turn time; compute permitted ridge emergence interval after passage/turn and all remaining visible samples before or at alarm; report margin seconds and distance. If no feasible interval or proxy visibility conflicts, fail/unknown with evidence. No fire growth simulation claims or geometry changes.",
+        "acceptance_status": "approved"
+      },
+      "parts": {
+        "A": {
+          "status": "retired",
+          "historical_result": "fail in core-v003 and all 60 D01 candidates; preserved"
+        },
+        "B": {
+          "status": "historical_feasible_note",
+          "window_relative_s": [
+            629.529411765,
+            660
+          ],
+          "duration_s": 30.470588235,
+          "not_simulated_fire": true
+        }
+      }
     },
     {
       "id": "V13",
@@ -954,9 +992,10 @@
       "to": "granary roof east end",
       "require": "visible",
       "source": "inference",
-      "required_test": true,
-      "status": "provisional_validation",
-      "test": "From bell tower top to east counting-room roof, sample rays; no bell-ringer character model."
+      "required_test": false,
+      "status": "historical_sampled_geometry_pass",
+      "test": "From bell tower top to east counting-room roof, sample rays; no bell-ringer character model.",
+      "note": "Retain prior evidence and visual continuity; no new tests."
     },
     {
       "id": "V14",
@@ -965,7 +1004,7 @@
       "require": "visible_in_daylight; weak at night",
       "source": "inference",
       "required_test": false,
-      "status": "provisional_validation"
+      "status": "reference_only_research_closed"
     }
   ],
   "dimensions_ranges": {
@@ -1237,43 +1276,43 @@
         "window": "after knocking, before alarm",
         "event": "Allen east route retrieves key, rescues Mira and leaves key",
         "status": "provisional",
-        "note": "Relative ordering/acceptance approved; measured times pending."
+        "note": "Historical estimate; research closed."
       },
       {
         "window": "after rescue",
         "event": "Allen supports Mira to mill, leaves immediately, returns to well before well scene",
         "status": "provisional",
-        "note": "Relative ordering/acceptance approved; measured times pending."
+        "note": "Historical estimate; research closed."
       },
       {
-        "window": "before alarm, relative to guard return",
-        "event": "south slope flame first, ridge emergence after guard turns toward clinic; V12b",
+        "window": "before alarm, illustration reference",
+        "event": "No south-slope open flame; rear-alley close cues; later ridge emergence after guard turns toward clinic",
         "status": "provisional",
-        "note": "Relative ordering/acceptance approved; measured times pending."
+        "note": "D1 supersedes old south-slope rule; no new test."
       },
       {
         "window": "alarm",
         "event": "mayor departs house via west route",
         "status": "provisional",
-        "note": "Relative ordering/acceptance approved; measured times pending."
+        "note": "Historical estimate; research closed."
       },
       {
         "window": "by guard arrival",
         "event": "crowd and bucket line formed; crowd timing not simulated",
         "status": "provisional",
-        "note": "Relative ordering/acceptance approved; measured times pending."
+        "note": "Historical estimate; research closed."
       },
       {
         "window": "after alarm",
         "event": "guard reaches yard; actual time measured",
         "status": "provisional",
-        "note": "Relative ordering/acceptance approved; measured times pending."
+        "note": "Historical estimate; research closed."
       },
       {
-        "window": "15–90 s after guard arrival",
+        "window": "after guard arrival, within about two minutes",
         "event": "mayor appears from timber rack holding retrieved key",
         "status": "provisional",
-        "note": "Relative ordering/acceptance approved; measured times pending."
+        "note": "15–90s advisory; D3"
       }
     ],
     "hard_order": [
@@ -1281,20 +1320,25 @@
       "guard_departure + 660s = medicine_delivery = fire_alarm",
       "mayor_departure = fire_alarm",
       "rescue leaves key < mayor retrieves key < mayor appears",
-      "15s <= mayor appears - guard arrives yard <= 90s",
+      "0 < mayor appears - guard arrives yard, approximately <= 120s; 15–90s advisory",
       "mill departure = Mira set down",
       "Allen arrives well < guard well scene",
-      "south slope emergence < ridge emergence; guard northeast passage and clinic turn < ridge emergence <= alarm"
+      "No south-slope open flame; later ridge emergence after guard turns toward clinic (historical illustration reference)"
     ],
-    "note": "Clock windows are research estimates, not all simultaneously proven. Report incompatibility rather than adjust story."
+    "note": "Historical timing reference; D1–D5 accepted; no further timing or visibility research."
   },
   "validation_protocol": {
-    "required_route_ids": [
+    "required_route_ids": [],
+    "required_visibility_ids": [],
+    "geometry_status": "provisional",
+    "failure_policy": "Illustration-first visual continuity review; no more timing/visibility testing, no core-v004, no changes to original map, novel or V5.1. Preserve core-v003 geometry as base; additive art details only in separate art candidate. Major layout changes require Elea approval.",
+    "results_status": "research_closed_by_elea_not_all_historical_tests_passed",
+    "historical_required_route_ids": [
       "R_guard_11min",
       "R_allen_rescue",
       "R_mayor_key"
     ],
-    "required_visibility_ids": [
+    "historical_required_visibility_ids": [
       "V1",
       "V3",
       "V8",
@@ -1303,9 +1347,130 @@
       "V13",
       "V12b"
     ],
-    "geometry_status": "provisional",
-    "failure_policy": "Report measured value, provisional target/range, signed deviation in m or s, evidence and blockers; do not change source map or text, move approved topology, or silently adjust assumptions to pass. No added waits; core-v002 geometry unchanged, temporary fire proxies only.",
-    "results_status": "not_run_core_v003"
+    "historical_results": {
+      "core_v003": {
+        "guard": "pass feasibility 660s",
+        "allen": "rescue and zero dwell pass; well scene timing unknown",
+        "mayor": "paired pass 43.81/56.51/75.64s; extreme +8.37s",
+        "V12": "sampled pass",
+        "V12b": "fail south slope 293 visible road samples; ridge window 30.471s",
+        "V1": "unknown recognition",
+        "V10": "unknown acoustics"
+      },
+      "V12b_D01": {
+        "baseline_reproduction": {
+          "rear_visible_points": 1,
+          "rear_total_points": 5,
+          "original_street_visible_observers": 293,
+          "whole_return_visible_observers": 298,
+          "status": "pass_exact_reproduction"
+        },
+        "scan": {
+          "candidate_count": 60,
+          "qualified_candidates": 0,
+          "full_road_observer_count": 2118,
+          "original_return_observer_count": 391,
+          "target_points_per_candidate": 37,
+          "status": "fail"
+        },
+        "best_rear_visible_candidate": {
+          "id": "D02",
+          "x": 10.5,
+          "y": -19.75,
+          "roof_z": 4.7,
+          "top_z": 5.6,
+          "radius_m": 0.3,
+          "height_m": 0.9,
+          "rear_visible_points": 3,
+          "whole_road_visible_observers": 746,
+          "original_street_visible_observers": 248,
+          "return_visible_after_onset": 231
+        },
+        "geometry": "pass: all611 source objects unchanged (601 original +10 v003 tests); source files hashes unchanged before/after backup; final editable model readback passed",
+        "timing": "unchanged: south onset420s, alarm660s, paths/speeds/dwells unchanged; ridge+1/+2m and (629.529411765,660] window30.470588235s inherited unchanged, not rerun",
+        "natural_view_recognition": "unknown;12 natural35mm same-view renders supplied, including x150 actual-visible-ray witnesses",
+        "physical_fire_plausibility": "unknown; roof-contact/exposed-volume sanity checked, not combustion/fire-growth simulation"
+      },
+      "core_v003_artifacts": {
+        "folder": "https://drive.google.com/drive/folders/1valPZ5VfBmkDg9Z4OvVs-MPl3XhHuAES",
+        "report": "https://docs.google.com/document/d/1cOM-LYXwPo2nMSWhCPflVi4bEplQzcxd/edit",
+        "zip": "https://drive.google.com/file/d/10_WWdxGtjY4OverZn0u2tH-oEE1M0PI3/view",
+        "receipt": "https://drive.google.com/file/d/1ib1pcO_973LGSgBpuBY0HmHyzPlv1dMq/view",
+        "bytes": 16445338,
+        "md5": "3e270228121039f43566b46d6d179e08",
+        "sha256": "4b923c859cedae4be9e91589dc3f99c913eb508b94ee2f5c3140e8dae80086c3",
+        "verification": "Drive listing and report read; checksum from Codex receipt/report, not independently downloaded and hashed by ChatGPT"
+      },
+      "V12b_D01_artifacts": {
+        "folder": "https://drive.google.com/drive/folders/13kIYNiJG5oeYXkppGaBnbg_8O_jlhLtW",
+        "zip": {
+          "url": "https://drive.google.com/file/d/1BN6N6Df5u-pbYXRoIpDZIiJgZ9a_do86/view?usp=drivesdk",
+          "id": "1BN6N6Df5u-pbYXRoIpDZIiJgZ9a_do86",
+          "bytes": 26545500,
+          "md5": "ca40cc3111f74ecc505f8ced1529ac90",
+          "sha256": "4edc5248545acbc053c068c36bde58fb4e97797dd2cdadf5c63afa0b21eba8a9",
+          "verified": true
+        },
+        "report": {
+          "url": "https://docs.google.com/document/d/1_fVzFec7oFLXbwHOrVqWBTbcCTXGiAJC/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+          "id": "1_fVzFec7oFLXbwHOrVqWBTbcCTXGiAJC",
+          "bytes": 15560,
+          "md5": "19597fb5702630fd7e5c981561d542fa",
+          "sha256": "9355494e5d30adbb5c470a1d0fea02d73bff9f4a0df8885e72c84e68de4d1aa8",
+          "verified": true
+        },
+        "receipt": {
+          "url": "https://drive.google.com/file/d/1LQEcGi7U9vyxSmz67tflM-jVI2wJUwLJ/view?usp=drivesdk",
+          "id": "1LQEcGi7U9vyxSmz67tflM-jVI2wJUwLJ",
+          "bytes": 75237,
+          "md5": "a41da0259533aec5c8df64572f272247",
+          "sha256": "9dc26b6ac78d2c39de639942713d0b14d860603d1f31324de7a030e49224de30",
+          "verified": true
+        },
+        "summary": {
+          "url": "https://drive.google.com/file/d/1CwUU7PWmVt1oE67ugAs-yfZQDH5mZru1/view?usp=drivesdk",
+          "id": "1CwUU7PWmVt1oE67ugAs-yfZQDH5mZru1",
+          "bytes": 9796,
+          "md5": "10e314fb4523004667f984b77572aaea",
+          "sha256": "fb4db2da6fea5e36eb9a233dadeb60601ecb63f7c2a7d962f8528451738ae750",
+          "verified": true
+        },
+        "candidates_json": {
+          "url": "https://drive.google.com/file/d/1rtR0vUVejuDhxcQqaUp0nqKSK3mdbzSg/view?usp=drivesdk",
+          "id": "1rtR0vUVejuDhxcQqaUp0nqKSK3mdbzSg",
+          "bytes": 2900266,
+          "md5": "344956ac9921db6a8c1c1c334df50f67",
+          "sha256": "3610d3f853dd2f808e14c3ce729a8dfbed1d61f0db06af31b87f260ccc8e859e",
+          "verified": true
+        },
+        "candidates_csv": {
+          "url": "https://drive.google.com/file/d/1HEowjj3tiz61RbRXtttdMbPRzMiXz3aD/view?usp=drivesdk",
+          "id": "1HEowjj3tiz61RbRXtttdMbPRzMiXz3aD",
+          "bytes": 8041,
+          "md5": "8ff52bf2afc490af1b346b370ff340bb",
+          "sha256": "89e8860b08aca3952eaaa3483385ec8e122bec4c91e2d00c5eaddb1c65607eea",
+          "verified": true
+        },
+        "overview": {
+          "url": "https://drive.google.com/file/d/1wNTxnT-eeBFtauBVPh9cI0HmR5nVD5Fw/view?usp=drivesdk",
+          "id": "1wNTxnT-eeBFtauBVPh9cI0HmR5nVD5Fw",
+          "bytes": 189478,
+          "md5": "e06ad6c89e6c15a97f946e7928d8afa8",
+          "sha256": "f82af3d037c43ecf34c478be6d812a531fcaf8520a3a426947e4b06b0c2688fa",
+          "verified": true
+        },
+        "natural_view_comparison": {
+          "url": "https://drive.google.com/file/d/1Ldk-dDM9NOGfJHZbyrbwi8_9zteGGNEL/view?usp=drivesdk",
+          "id": "1Ldk-dDM9NOGfJHZbyrbwi8_9zteGGNEL",
+          "bytes": 283204,
+          "md5": "87ccb604dc91617601328e3472701b49",
+          "sha256": "b3e776c1491e4120b7e2bb6e81e6894eb64c00d390e68b291aab93043080ace9",
+          "verified": true
+        },
+        "verified_payload_files": 34,
+        "verification": "Drive metadata readback of filename,size,MD5,SHA256 and parent matches local for all34 files; sealed ZIP unchanged; no raw download performed"
+      }
+    }
   },
   "core_v002_review_decisions": [
     {
@@ -1318,7 +1483,8 @@
       "id": "N2",
       "decision": "Mayor departs at fire alarm, appears behind timber rack 15–90 s after guard reaches yard; key retrieved before appearance",
       "status": "approved",
-      "date": "2026-12-14"
+      "date": "2026-12-14",
+      "superseded_in_part_by": "D3 (15–90s advisory; after guard within about two minutes)"
     },
     {
       "id": "N3",
@@ -1336,7 +1502,55 @@
       "id": "N5",
       "decision": "V12b south slope first, ridge crossing only after guard passes northeast corner and turns toward clinic",
       "status": "approved",
-      "date": "2026-12-14"
+      "date": "2026-12-14",
+      "superseded_by": "D1 (no south-slope open flame; ridge note retained)"
     }
-  ]
+  ],
+  "elea_decisions_20261214_final_review": [
+    {
+      "id": "D1",
+      "topic": "V12b south slope acceptance",
+      "options": [
+        "a: near-segment zero visibility, keep D02-type eave flame",
+        "b: no south-slope open flame; rear alley notices by close cues (recommended)"
+      ],
+      "decision": "b: no south-slope open flame; rear-alley neighbours notice via door-gap glow, smoke, knocking; V12b-A retired; keep V12 interior and ridge window note",
+      "decided_by": "Elea",
+      "date": "2026-12-14",
+      "status": "approved"
+    },
+    {
+      "id": "D2",
+      "topic": "Allen well-scene timing judged by text fire state; pass",
+      "decision": "approved: Allen well-scene timing judged by text fire state; pass",
+      "decided_by": "Elea",
+      "date": "2026-12-14",
+      "status": "approved"
+    },
+    {
+      "id": "D3",
+      "topic": "Mayor 15–90 s advisory; hard rule gap ≤ ~2 min; 98.37 s pass",
+      "decision": "approved: mayor appears after guard within ~2 min; 15–90 s advisory; 98.37 s pass",
+      "decided_by": "Elea",
+      "date": "2026-12-14",
+      "status": "approved"
+    },
+    {
+      "id": "D4",
+      "topic": "V1/V10 non-blocking",
+      "decision": "approved: V1 recognition and V10 acoustics non-blocking",
+      "decided_by": "Elea",
+      "date": "2026-12-14",
+      "status": "approved"
+    },
+    {
+      "id": "D5",
+      "topic": "Close timing/visibility research; proceed to formal town modelling",
+      "decision": "approved: timing/visibility research closed; proceed to formal town modelling; no further tests",
+      "decided_by": "Elea",
+      "date": "2026-12-14",
+      "status": "approved"
+    }
+  ],
+  "modelling_principle_elea_20261214": "建模是為了插畫，不是開發可遊玩的 3D 世界。只要大部分合理即可，細節留給玩家想像；幾秒鐘的時間差不影響故事，不再追求秒級或幾何零誤差的驗收。"
 }
