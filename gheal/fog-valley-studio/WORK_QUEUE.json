@@ -39,13 +39,203 @@
   "next_task": {
     "task_id": "ART-01",
     "owner": "Codex",
-    "status": "running",
+    "status": "ready_for_review",
     "base_model": "core-v003",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART_01_CORE_EXTERIORS_20261214.md",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "scope": "Illustration-first core exterior art candidate, no timing/visibility retests, no geometry relocation, preserve source model",
-    "stop": "Drive backup and visual review before further art",
-    "started_at": "2026-12-14T08:02:58Z"
+    "stop": "Drive backup verified and queue updated; stopped for human aesthetic review; no further art or next task executed",
+    "started_at": "2026-12-14T08:02:58Z",
+    "execution": "completed",
+    "acceptance": "pending_visual_review_not_approved_art",
+    "review_owner": "ChatGPT / Elea visual review",
+    "finished_at": "2026-12-14T08:36:31Z",
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/1OU1L8QtSX8jlNHAn6HXGIkBaCsKZTpiW",
+      "zip": {
+        "url": "https://drive.google.com/file/d/14oUA2zvMVTkQ_3XMSXFCTBys_3YWJ5-H/view?usp=drivesdk",
+        "id": "14oUA2zvMVTkQ_3XMSXFCTBys_3YWJ5-H",
+        "bytes": 53073847,
+        "md5": "cb346d5e323b80438d14482d7768e782",
+        "sha256": "3d52baa840cfcfab135ca357eeb3ced24110dcc172c5d5145f03c415923712e3",
+        "verified": true
+      },
+      "model": {
+        "url": "https://drive.google.com/file/d/1dD9_1r_WLXTx-HPFEhULZwLr_Od8i6V1/view?usp=drivesdk",
+        "id": "1dD9_1r_WLXTx-HPFEhULZwLr_Od8i6V1",
+        "bytes": 1943926,
+        "md5": "2fa78c7e810c65e077312212f6ab3461",
+        "sha256": "e428c55ad69ff8d43b8f1917e3e4df982a6d2b12542d22eb27f0909236a13d46",
+        "verified": true
+      },
+      "report": {
+        "url": "https://docs.google.com/document/d/1q2wSqISLqQKbOxjb1bCHzJiUXLEshogy/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+        "id": "1q2wSqISLqQKbOxjb1bCHzJiUXLEshogy",
+        "bytes": 8143,
+        "md5": "a4559eb63eab31b257c26f4dffee999b",
+        "sha256": "0ebbf7a320529c17530cbd804f6a046fe2f468dd3b6a5b5f830d79d367ec8e57",
+        "verified": true
+      },
+      "summary": {
+        "url": "https://drive.google.com/file/d/1agUjWXghvsJsOkMZUY6htq9CQdzzNbs0/view?usp=drivesdk",
+        "id": "1agUjWXghvsJsOkMZUY6htq9CQdzzNbs0",
+        "bytes": 8517,
+        "md5": "30a95163068864b9e29016d575153acf",
+        "sha256": "bb5ae21d131478c2929a412e35738b9a47674e84c82a08fbc6d80d9f67613a7c",
+        "verified": true
+      },
+      "receipt": {
+        "url": "https://drive.google.com/file/d/1Ew02F5DyyXzAq06M2Ybw37e5CFWi2pdV/view?usp=drivesdk",
+        "id": "1Ew02F5DyyXzAq06M2Ybw37e5CFWi2pdV",
+        "bytes": 87571,
+        "md5": "231677c17dec35054fca3c9302451e78",
+        "sha256": "6753de7f57f9de539227244353bfec2aa65ac3450b21e6c3a9ea5320c0800653",
+        "verified": true
+      },
+      "overview": {
+        "url": "https://drive.google.com/file/d/1DPT6Btjm5Bl-XUxLwpUZ8MCrxE321UBg/view?usp=drivesdk",
+        "id": "1DPT6Btjm5Bl-XUxLwpUZ8MCrxE321UBg",
+        "bytes": 465552,
+        "md5": "5923d7493dd5d2acba572e8af0027767",
+        "sha256": "334fbf8f71e54e00a7a1a6c943ce4f26d46fde743e49cd0a66e045e5fd0e7cd8",
+        "verified": true
+      },
+      "master_comparison": {
+        "url": "https://drive.google.com/file/d/1lvpsnMv5hFEGH6-A4ZeWwJV1O2hxSAFV/view?usp=drivesdk",
+        "id": "1lvpsnMv5hFEGH6-A4ZeWwJV1O2hxSAFV",
+        "bytes": 786747,
+        "md5": "269f96cdf65b64608c9c852b982018ec",
+        "sha256": "81b24bd85d96bc1fbdf769f17ab737c68499e290cf5457823ab1c2a214ca131d",
+        "verified": true
+      },
+      "camera_settings": {
+        "url": "https://drive.google.com/file/d/1GNPRFnSxIviIx31kZIsfHxAtvv5h-S1o/view?usp=drivesdk",
+        "id": "1GNPRFnSxIviIx31kZIsfHxAtvv5h-S1o",
+        "bytes": 18064,
+        "md5": "46cbbb01432a152353c2eb43f36c2408",
+        "sha256": "97415c8f58639b156d743b4d8fac6a02f51af58c5b8a9a1c04c62f15efe7a427",
+        "verified": true
+      },
+      "clean_renders": {
+        "S01-day.png": {
+          "url": "https://drive.google.com/file/d/15UYVOpxui7GWeNz4z9JLqQ-NSMxdEdK4/view?usp=drivesdk",
+          "id": "15UYVOpxui7GWeNz4z9JLqQ-NSMxdEdK4",
+          "bytes": 2498663,
+          "md5": "034eed693fb62e910c46615ccbff3581",
+          "sha256": "49606067912eac68be854947cfed0a5fe0c6257281a889439a39adb44e523c92",
+          "verified": true
+        },
+        "S02-day.png": {
+          "url": "https://drive.google.com/file/d/1-1kpjY2G4Kpwr3x8mnLHQysyIbvcOcON/view?usp=drivesdk",
+          "id": "1-1kpjY2G4Kpwr3x8mnLHQysyIbvcOcON",
+          "bytes": 2574288,
+          "md5": "b6645332239ec1dc9ed42c2bc4a782c0",
+          "sha256": "9646eaeac4ab3d9be692d89a00c6d73c6f7b650a74973d02d3b2c6dd319ee786",
+          "verified": true
+        },
+        "S03-day.png": {
+          "url": "https://drive.google.com/file/d/1IEItCyVOczSCp_mWjj-o4_yF8sxCdHrR/view?usp=drivesdk",
+          "id": "1IEItCyVOczSCp_mWjj-o4_yF8sxCdHrR",
+          "bytes": 2472865,
+          "md5": "95fbf95f8c95ccdc47119796a000f885",
+          "sha256": "2ee8413e73561630fcb897315a988a534c912001c699dbbe1214c50dfb1bcef9",
+          "verified": true
+        },
+        "S05-day.png": {
+          "url": "https://drive.google.com/file/d/1E_arrxkqtesOq9KkYBAE-NEk0P0tAoUB/view?usp=drivesdk",
+          "id": "1E_arrxkqtesOq9KkYBAE-NEk0P0tAoUB",
+          "bytes": 2440209,
+          "md5": "0e5cc137718412c692e0aae7e9d52bf8",
+          "sha256": "ad6a2d5d1df632991c79de4c37c3d8943bbb3221f377b3936e40f65fb7b7051a",
+          "verified": true
+        },
+        "CIVIC-day.png": {
+          "url": "https://drive.google.com/file/d/1QVuUlNiiAGqGXD9CdKfDpEM6DHcLee5Z/view?usp=drivesdk",
+          "id": "1QVuUlNiiAGqGXD9CdKfDpEM6DHcLee5Z",
+          "bytes": 2453819,
+          "md5": "e245a2bf36479bd7855a2c08c053fabb",
+          "sha256": "79802a2d6377ec65dba6c2a220547800e7ed7b1a77d65ee70e5d2869c496c45b",
+          "verified": true
+        },
+        "CLINIC-day.png": {
+          "url": "https://drive.google.com/file/d/1wRi6PIWPwNUcRokOhfXdV85E6AUF5DjT/view?usp=drivesdk",
+          "id": "1wRi6PIWPwNUcRokOhfXdV85E6AUF5DjT",
+          "bytes": 2398378,
+          "md5": "eea3555ef5adf2630a9d23f94275aa97",
+          "sha256": "5942c0f5329eee48f07011f4f042301b62aa54cfbb0f2e4296bff90119546491",
+          "verified": true
+        },
+        "GUARD-day.png": {
+          "url": "https://drive.google.com/file/d/1WYQeBhFEMsOJ45UAxbOj04MWbRK3m7ki/view?usp=drivesdk",
+          "id": "1WYQeBhFEMsOJ45UAxbOj04MWbRK3m7ki",
+          "bytes": 2338618,
+          "md5": "d976d07548f19e3f6833fd7abff3ea09",
+          "sha256": "c46e001184dcd04c3b4a481ff2cab0ae5e3b37174cbfe846d07464902827b3c1",
+          "verified": true
+        },
+        "DAY_OVERVIEW-day.png": {
+          "url": "https://drive.google.com/file/d/1QDDk3672KeZdfcsWnOKAurIbpdpfphx3/view?usp=drivesdk",
+          "id": "1QDDk3672KeZdfcsWnOKAurIbpdpfphx3",
+          "bytes": 3015688,
+          "md5": "d6e9e2d3fa7c2ecb107ff54403c5360e",
+          "sha256": "b84001df0d9428fe2354ad502897d1880cc1b625654d0a6f8e2b9aab7e67243c",
+          "verified": true
+        },
+        "TOP-day.png": {
+          "url": "https://drive.google.com/file/d/1yAPEkkRan_pyqeIxEneqoi9PKLhwzPIH/view?usp=drivesdk",
+          "id": "1yAPEkkRan_pyqeIxEneqoi9PKLhwzPIH",
+          "bytes": 2907722,
+          "md5": "226ad6b1261765f3a9dc15374b3643b7",
+          "sha256": "ffb22074efa561546db584288b8149c575bd845b450b993b50c52629206d5c42",
+          "verified": true
+        },
+        "S01-night.png": {
+          "url": "https://drive.google.com/file/d/1bdWJd_rtEMK4-1xxwSaeEbGcqA1FLECK/view?usp=drivesdk",
+          "id": "1bdWJd_rtEMK4-1xxwSaeEbGcqA1FLECK",
+          "bytes": 2549876,
+          "md5": "5dc575b11121637b54a912d763f408d3",
+          "sha256": "deacbb169966fac11c94c8ccacc57ebb70b932072b3905a9ac31580d6e6516c3",
+          "verified": true
+        },
+        "S02-night.png": {
+          "url": "https://drive.google.com/file/d/14F-CnaPyGQfYTpkuY_gEnvvEdZGMETWA/view?usp=drivesdk",
+          "id": "14F-CnaPyGQfYTpkuY_gEnvvEdZGMETWA",
+          "bytes": 2745428,
+          "md5": "71fa230dc2f4b45f1f3c7a16433ad68c",
+          "sha256": "7d2c2f4e84806a9d2f6b1b58165d9a61aa73b6106439935b44c55fa0712b29ac",
+          "verified": true
+        }
+      },
+      "verified_files": 40,
+      "verification": "All40 files listed in expected Drive parent; filename/byte size/MD5/SHA256/parent read back and match local. Sealed ZIP unchanged; metadata verification without raw download."
+    },
+    "results": {
+      "candidate_model": "models/art-01-core-exteriors-v001.blend",
+      "local_review": "review/ART-01/",
+      "scene_objects": 1502,
+      "source_objects": 611,
+      "new_art_objects": 891,
+      "original_core_objects": 601,
+      "new_cameras": 9,
+      "clean_renders_1920x1080": 11,
+      "day_renders": 9,
+      "night_previews": 2,
+      "camera_maps": 9,
+      "separate_ui_previews": 6,
+      "approved_references_matched": 5,
+      "geometry": "Source601 original core geometry/topology/placement preserved; all611 source mesh/transform/original-camera fingerprints match. Materials/display overridden only in independent art copy. Source core-v003.blend SHA256 unchanged:8a0983173a23c2f33568fe68127572b6325a2609944ddadaa2817ded81cc524d. Final editable model independently read back.",
+      "scope": "Additive core exterior art, procedural wood/stone/tile/metal materials, separate day/night rigs, simplified rain/haze and actual cameras. No route/ray/acoustic/fire/timing tests; no core-v004; no south-slope open flame; no map/story/V5.1 edits or game deployment.",
+      "visual_acceptance": "Pending human aesthetic review; no claim of final master match or illustration approval."
+    },
+    "differences_for_visual_review": [
+      "Original low-pitch council/tower/eaves silhouettes retained; approved masters have more elaborate spires/roofs. No baseline reshape was made.",
+      "Background spacing/density, weathering and living details remain simplified; no building relocation or new town topology.",
+      "S03 foreground eaves column and S05 low-angle framing/UI leave require visual review before illustration."
+    ],
+    "decisions_needed": [
+      "Review material vocabulary, day/night mood and four illustration camera groups before next art.",
+      "Any later major silhouette/layout change must be separately authorized; do not restart closed research."
+    ]
   },
   "review_log": [
     {
