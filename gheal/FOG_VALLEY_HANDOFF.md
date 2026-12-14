@@ -1,3 +1,36 @@
+## 2026-12-15｜ART-03 第一集插畫取景資料包完成，待人工構圖審核
+
+**狀態：ready_for_review；不是正式插畫或構圖核准。** Elea直接授權本輪四批連續製作。完成14個劇情場景、21個主選鏡位（6／6／4／5，含H06窗台檢查），另保留11份歷史版本。Codex只做真實3D攝影機、人物道具代理與中性Workbench底圖，沒有AI生圖。ChatGPT審構圖後，依已核准B風格與固定人物庫安排繪畫。
+
+- [完整ART-03成果資料夾](https://drive.google.com/drive/folders/1ZMqUXjOkTHb_kF9QX6hrepCsW03o8NzC)
+- [中文完整取景索引](https://docs.google.com/document/d/1mDJ4QuV_XhmX_RCaTlNosS9LPIuNybO-/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true)｜[機讀索引](https://drive.google.com/file/d/16x2ASxMieLrHaNc-7vtJZrNNrOAeDOdH/view?usp=drivesdk)
+- [第1批：議事廳6鏡位](https://drive.google.com/file/d/1NK3zxUq38CSoj6nAz4J5d-gizbi9cd_k/view?usp=drivesdk)
+- [第2批：糧倉與調查6鏡位](https://drive.google.com/file/d/1_5Hi-6R9REnkP3LKuBdw95xBGSzv201e/view?usp=drivesdk)
+- [第3批：磨坊及西街4鏡位](https://drive.google.com/file/d/1qMAePSqAJ9Nrdi11uH53gkHQKyfiTqq7/view?usp=drivesdk)
+- [第4批：結尾與分支5鏡位](https://drive.google.com/file/d/1Re3PmgipFoNl2bfT3eNcmBRmtDzvHnum/view?usp=drivesdk)
+- [議事廳窗台特別檢查](https://drive.google.com/file/d/1uHTpEGHfnMn_iCTK_oA1OTCHSRFvOXqx/view?usp=drivesdk)
+- [完整驗收報告](https://docs.google.com/document/d/161sWkSR5U9x9GNINL-kM2-4qGvf31PDe/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true)｜[審核摘要](https://drive.google.com/file/d/18LQQxMqAmfxQFZWgxMvSFFdFIFAFRgoQ/view?usp=drivesdk)
+- [主成果雲端收據](https://drive.google.com/file/d/137mIlYdHWOU2vadl017_0dmmiytYFfjQ/view?usp=drivesdk)｜[索引報告核對](https://drive.google.com/file/d/105g2FEcvOAMLK8wfmTUc8ql7AG2YKwl5/view?usp=drivesdk)
+
+**交付與實際驗證：** 每鏡位版本資料夾含clean-clay.png（1920×1080無字無UI）、composition-reference.png、camera-map.png、ui-preview.png、scene.json、繁中README、staging.blend及shot-manifest。雲端四圖／JSON可直接讀取；完整staging在各自獨立ZIP內。新增set_context/set_entities記實際SET01／layout／staging雜湊與可見人物，不信任舊model欄的ART01字樣。磨坊及北門鏡位圖涵蓋實際位置。21份staging均由Blender GUI真正重新開啟，相機矩陣誤差0；有限測試handler已移除。
+
+**備份與保護：** 203項主成果／總覽／每鏡位收據，加根收據、4份最終文件及行政核對，共209檔，檔名、bytes、MD5、SHA256、父目錄均回讀吻合；26資料夾父鏈核對。先備份78份相關來源及未存live session；78來源檔完整雜湊不變，3010來源物件網格／局部變換／父階層／攝影機不變。本機獨立工作檔review/ART-03/art03-work-v001.blend。S06只在副本複製既有可動門板為開啟姿勢，沒有改門洞。原模型、使用者鏡位／場景卡、小說、地圖及V5.1未修改，SET01完整歷史保留。S01/S02/S04正式插畫不動；ART02 S03/S05仍暫保留，不重畫不部署。
+
+**待人工構圖審核：**
+1. H06保留原閉合盲板，沒有切牆／移窗。窗台上表面約1.10m，坐姿代理髖點約1.04m，有輕微穿插；可只調代理姿勢，若需透窗另走正式幾何核准。
+2. H01入口正向看不到身後南窗，搭配H04反向及H06近景，不可搬窗或拼接透視。H05原門框限制燒毀屋頂全貌，S06供外觀補充。
+3. 部分人物在右側36%閱讀遮罩邊界，請逐一比較clean／UI預覽後選圖；所有站位與道具均provisional。
+4. Workbench中性明亮是為看清構圖，**不是劇情時間**。夜間S08N／S12／S13／S14須依索引narrative_time、正文節點及README繪製；勿按舊scene.mood=day畫成白天。
+
+敘事狀態已分開：H02地圖捲起、H03展圖及米拉冊子、H04捲回；S07線索不前置；S10A/B鑰匙在石階、S10C鑰匙回包白布手中，冊子仍衣襟內；S14第一次半碗酒後艾倫尚未給自己倒，右傷左手扶罈；S15清晨北門開啟、無夜間門閂。雨霧／火／精細光影交插畫階段。原生Blender MCP仍報No module named blender_mcp.config；用既有GUI/bpy完成，未修工具或改Python／安全機制。
+
+WORK_QUEUE已記ART-03 ready_for_review；停止人工構圖審核，不自動開始後續任務、AI插畫、工具開發、精細美化、時間／動線／聲學／視線研究或core-v004。
+
+可直接交接：
+> 霧谷紀事｜任務：ART-03｜狀態：已完成，待人工構圖審核（ready_for_review）。請讀取 GitHub WORK_QUEUE.json 及 Drive 取景資料包，審核構圖並開始安排第一集 B 風格插畫製作。Codex 未進行 AI 生圖，原模型、小說及遊戲未修改。
+
+---
+
 > **2026-12-15｜SET-01 第一集場景灰模已執行，待人工審核**：Codex 已依正式約束 V1.2.0 與 SET-01 指令完成外觀→議事廳→最低必要室內三階段，沿用 ART-01／CAM-01 實際世界座標及外殼。新增 1445 個簡化物件／相機，來源 1565 個物件保留，同一城鎮共3010物件、15個原生劇情圖層；全部新尺寸與人物站位 provisional。舊模型、0.1.1 工具／預設與使用者 shots 共75檔 bytes／MD5／SHA256不變，Elea原shot不動。無時間／視線／聲學加測、無core-v004、無AI圖、無精細美術、無小說或V5.1變更。
 >
 > **直接看圖**：[全鎮](https://drive.google.com/file/d/1vpIpEKorRIcc-tWIhoVgpKpqVVvOSYKn/view?usp=drivesdk)｜[外觀總覽](https://drive.google.com/file/d/1a268qonnaRNEghH9zj8YEh-4CCU2H_Jv/view?usp=drivesdk)｜[議事廳平面](https://drive.google.com/file/d/1P22wqXE0CPqutXWnbF0Kyo9g7vFJ08ix/view?usp=drivesdk)｜[議事廳五角度](https://drive.google.com/file/d/1boI_tMShq8DzCtv_5IfM_fgnh_zgYYG_/view?usp=drivesdk)｜[其他室內](https://drive.google.com/file/d/1wMsZQfyESUz2oI_nfun0B5Tp81GmaVsf/view?usp=drivesdk)｜[相機示意](https://drive.google.com/file/d/19h3Ea4KvO0cmwulI4T5AxzKsZlI6sGW6/view?usp=drivesdk)｜[開啟指南](https://drive.google.com/file/d/16zl3F4m6--kguvGAmyoN2r7kp6CnV2jq/view?usp=drivesdk)｜[實際介面](https://drive.google.com/file/d/15Ozhy5eaWuRb2Yo0qdpheRkjNnfIXTgY/view?usp=drivesdk)。
