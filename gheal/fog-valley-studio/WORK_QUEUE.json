@@ -39,13 +39,365 @@
   "next_task": {
     "task_id": "CAM-01",
     "owner": "Codex",
-    "status": "running",
+    "status": "ready_for_review",
     "base_model": "ART-01 art-01-core-exteriors-v001.blend; ART-02 staging for existing shots",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "instruction_path": "gheal/fog-valley-studio/CODEX_CAM_01_VIEWFINDER_MVP_20261214.md",
     "scope": "Blender viewfinder MVP; simple staging and export, no AI image generation or geometry changes",
-    "stop": "verified Drive handoff and human usability review",
-    "started_at": "2026-12-14T15:12:12Z"
+    "stop": "Drive verification and queue readback; stop for human trial. No further feature work, AI generation or game changes.",
+    "started_at": "2026-12-14T15:12:12Z",
+    "execution": "completed",
+    "acceptance": "pending_Elea_human_usability_review",
+    "finished_at": "2026-12-14T15:42:36Z",
+    "review_owner": "ChatGPT / Elea usability review",
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/1dp8GYvgwprbEIoYjgpMIlhEf5fAbcAUH",
+      "zip": {
+        "url": "https://drive.google.com/file/d/1eqXRXq1EWafZglaueZaG3zlvXJIoLWwD/view?usp=drivesdk",
+        "id": "1eqXRXq1EWafZglaueZaG3zlvXJIoLWwD",
+        "bytes": 71590812,
+        "md5": "f1296dc96fe93e0c702efc2e9d8b51a1",
+        "sha256": "eaf7319afd3cfe900564a634f214e47d24df6e9f87e6c467fe80f8ecd7a6f014",
+        "verified": true
+      },
+      "installer": {
+        "url": "https://drive.google.com/file/d/1I84c75-nsdVc8D91RJgfS2GEmZ24LD9L/view?usp=drivesdk",
+        "id": "1I84c75-nsdVc8D91RJgfS2GEmZ24LD9L",
+        "bytes": 21073,
+        "md5": "4c87fd6256f53e3ca5a4570ac934fb7e",
+        "sha256": "b495203b6dbcfe97adc9f82b2d05fe80ee23a5b1c9b651c99129f183d7c0b4d0",
+        "verified": true
+      },
+      "demo_model": {
+        "url": "https://drive.google.com/file/d/1fhuDRFwi08RZo1O3jrHXGlQblhSrt8Sh/view?usp=drivesdk",
+        "id": "1fhuDRFwi08RZo1O3jrHXGlQblhSrt8Sh",
+        "bytes": 17731148,
+        "md5": "cdbdc9f280b46a04e9fd942701d1be56",
+        "sha256": "e928d830c09b8fd98db3e75e49d006fa9fe0d34bff910c1cb5b25fb2a1cc98d5",
+        "verified": true
+      },
+      "report": {
+        "url": "https://docs.google.com/document/d/1FbuU5NjblUpqB9w5JVU6qxLwSYquncoD/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+        "id": "1FbuU5NjblUpqB9w5JVU6qxLwSYquncoD",
+        "bytes": 6907,
+        "md5": "90ee67b1434ac5d2485ccdc9707b2b1a",
+        "sha256": "b91f276e047a096b935e4905216c5de3970494dfe424ae00fa47e76c9144049f",
+        "verified": true
+      },
+      "summary": {
+        "url": "https://drive.google.com/file/d/1C-1NA3tMJrlHExiIUSTj9Dj7quy86T-F/view?usp=drivesdk",
+        "id": "1C-1NA3tMJrlHExiIUSTj9Dj7quy86T-F",
+        "bytes": 3831,
+        "md5": "2f21096687d831e9c75d289fd5109dc4",
+        "sha256": "8a71f77d1db054463b37186e54679d9f877cf177c19529fca59dc6ed3068380e",
+        "verified": true
+      },
+      "receipt": {
+        "url": "https://drive.google.com/file/d/1b2UV-aDPCJysy4c_wHfsdoKT8dpa8jpx/view?usp=drivesdk",
+        "id": "1b2UV-aDPCJysy4c_wHfsdoKT8dpa8jpx",
+        "bytes": 71590,
+        "md5": "7a2e08da203ea94de3584bf2ff31d507",
+        "sha256": "e7a9c489b7799250293922be86b08f0ac7ead5574a6c49c45f7abbecea7f5221",
+        "verified": true
+      },
+      "interface": {
+        "url": "https://drive.google.com/file/d/1z2qCEEMtGy5Tvc_4TWzpo9kqNdyNAovM/view?usp=drivesdk",
+        "id": "1z2qCEEMtGy5Tvc_4TWzpo9kqNdyNAovM",
+        "bytes": 560310,
+        "md5": "459cff57746cb7410cbfdbf619949842",
+        "sha256": "48543c27224b0ec86ba90d9a52dad48efbd35e725d5b7ca2a96c6ddad37c3ee2",
+        "verified": true
+      },
+      "guide": {
+        "url": "https://docs.google.com/document/d/11SjNT8x7FLMgkpbdhOZCwygzdp3yHD7I/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+        "id": "11SjNT8x7FLMgkpbdhOZCwygzdp3yHD7I",
+        "bytes": 6084,
+        "md5": "d3bbe8a100e9fb2895d121a70af48922",
+        "sha256": "5f09d2f9dbab6918ed31a2c1bb8c07431b8a87d7aff45a3afdc2e85283c931f1",
+        "verified": true
+      },
+      "demonstration": {
+        "url": "https://drive.google.com/file/d/1GWhLRS9YTN8Itf1R-l5OUk3yBjOu10Yl/view?usp=drivesdk",
+        "id": "1GWhLRS9YTN8Itf1R-l5OUk3yBjOu10Yl",
+        "bytes": 587275,
+        "md5": "cd22a81358b23691162540ef58d2ac79",
+        "sha256": "777de7f422c21509a1c9c16fc566659a2d868057faced5f85b0fa7b84c4c0017",
+        "verified": true
+      },
+      "overview": {
+        "url": "https://drive.google.com/file/d/1Xpx7nATEnYUYeOfqP16zEiLHtLDLFZLb/view?usp=drivesdk",
+        "id": "1Xpx7nATEnYUYeOfqP16zEiLHtLDLFZLb",
+        "bytes": 535704,
+        "md5": "6c00c0324e02ebe857be60968465f11e",
+        "sha256": "160028b11e5d49078e4d60e3ab74307832f05c578ab743b4e786671f643873a5",
+        "verified": true
+      },
+      "verified_cloud_UI": {
+        "url": "https://drive.google.com/file/d/1uVbntlwoFYqtebXF2u4BY5I2SpXDpeZk/view?usp=drivesdk",
+        "id": "1uVbntlwoFYqtebXF2u4BY5I2SpXDpeZk",
+        "bytes": 519772,
+        "md5": "6713a29dbd18197f48762a14c6928394",
+        "sha256": "7787f8b5b506e3dbd4a70945e5fe8bbedb4c41778846d4a1fdf27533f52a0b4f",
+        "verified": true
+      },
+      "script_tests": {
+        "url": "https://drive.google.com/file/d/1s2fsmg_zMTrQjkFeBVpaR9aolmomdUfD/view?usp=drivesdk",
+        "id": "1s2fsmg_zMTrQjkFeBVpaR9aolmomdUfD",
+        "bytes": 835,
+        "md5": "6bcf346091cad16079582728b3e0bb53",
+        "sha256": "716e6f102e55627c5a02a4902db59bce8f127bf92e56e7fc20c693ed1f992168",
+        "verified": true
+      },
+      "full_restart_test": {
+        "url": "https://drive.google.com/file/d/11s9LBbrxK3_AqB_N-bJDKtDqMgc2VoVV/view?usp=drivesdk",
+        "id": "11s9LBbrxK3_AqB_N-bJDKtDqMgc2VoVV",
+        "bytes": 249,
+        "md5": "6d04bde583002c9a7ab273adb857f351",
+        "sha256": "1cca0eac9fdb1cb925d290f29376221e29751c2998d3cc43eeb510d6c14e8db6",
+        "verified": true
+      },
+      "cloud_delivery_test": {
+        "url": "https://drive.google.com/file/d/1sm_DkjRsAoHujUK1rvmOkz_nl34UU-o6/view?usp=drivesdk",
+        "id": "1sm_DkjRsAoHujUK1rvmOkz_nl34UU-o6",
+        "bytes": 274,
+        "md5": "98e1768dc0041c95caf307a5a672b112",
+        "sha256": "7e6dd3c03d15ff53b431dce99e2d5379f3c6f38b5b1a7b4105462990b77a0329",
+        "verified": true
+      },
+      "source_integrity": {
+        "url": "https://drive.google.com/file/d/1yRZi8t2UIdOMH_vV0gREJIj9P_kFSqh2/view?usp=drivesdk",
+        "id": "1yRZi8t2UIdOMH_vV0gREJIj9P_kFSqh2",
+        "bytes": 729,
+        "md5": "49d4db3cbaf7b1d2386bba1fd391aad1",
+        "sha256": "23ec9d089f042208b5fcd3499e50ee9514e279c4ed6bfd387c2d6c2df2d777b4",
+        "verified": true
+      },
+      "exports": {
+        "A": {
+          "clean": {
+            "url": "https://drive.google.com/file/d/1ILfKgINrU_pOc5WfGZI-ayr9TRQPsxio/view?usp=drivesdk",
+            "id": "1ILfKgINrU_pOc5WfGZI-ayr9TRQPsxio",
+            "bytes": 2522547,
+            "md5": "19dc12923b240d4ec37f8ebc42a6ea2a",
+            "sha256": "762817a72b77fee10660f2c744458f11aa88c5f27271a38481bd1b9a7fd94e4e",
+            "verified": true
+          },
+          "camera_map": {
+            "url": "https://drive.google.com/file/d/1Rn1eVFb4re-5objy6p4sHDIc2zrD5D91/view?usp=drivesdk",
+            "id": "1Rn1eVFb4re-5objy6p4sHDIc2zrD5D91",
+            "bytes": 2208961,
+            "md5": "ac1ee9932741e663bf8329193cb836a4",
+            "sha256": "6fc1541868454dfce095f30edfa25dd8f645c04ebb6c1aa00b2629cd24e1370a",
+            "verified": true
+          },
+          "annotation": {
+            "url": "https://drive.google.com/file/d/12qCs1cY78_aOTujHkfXDD5wn63o5-o18/view?usp=drivesdk",
+            "id": "12qCs1cY78_aOTujHkfXDD5wn63o5-o18",
+            "bytes": 1698259,
+            "md5": "d54ec57c6b616a07e60b871e9d582fa3",
+            "sha256": "e27c085ec841e872a4685ac7dc73827f148e1458d7c5dec9d05837450e413ef7",
+            "verified": true
+          },
+          "ui_preview": {
+            "url": "https://drive.google.com/file/d/1tShYU2RlEPKhh7HudQi-3rcqpT7FG_uu/view?usp=drivesdk",
+            "id": "1tShYU2RlEPKhh7HudQi-3rcqpT7FG_uu",
+            "bytes": 1468135,
+            "md5": "8a158967285969f531115c1149901278",
+            "sha256": "aed8e8ba22fdd559a35a054fd4158fe8e1fa4f939b1bd4ff33d0b3abd892f356",
+            "verified": true
+          },
+          "scene_json": {
+            "url": "https://drive.google.com/file/d/1e_piPLwe4yFN2NHZFU_JbvkiSdqMvp3A/view?usp=drivesdk",
+            "id": "1e_piPLwe4yFN2NHZFU_JbvkiSdqMvp3A",
+            "bytes": 3941,
+            "md5": "4cd2286abd639e0452bc1cd2996bb336",
+            "sha256": "3b1193606a616f8797ee1049e4ae4eafe9f90de0f86a8c9ee325b809e91e4c18",
+            "verified": true
+          },
+          "readme": {
+            "url": "https://docs.google.com/document/d/114IGOBLFC1aeAVM4m3l6L4VcMXv9J4uZ/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "id": "114IGOBLFC1aeAVM4m3l6L4VcMXv9J4uZ",
+            "bytes": 990,
+            "md5": "943dfc4b2a16063acfbf5bb37e98c175",
+            "sha256": "21db83bf7de5def8b52a6c47ea776e9dd1f8d9a55c7fe5a6dab1c9512055f9f3",
+            "verified": true
+          },
+          "manifest": {
+            "url": "https://drive.google.com/file/d/1vOqFf8O-2j5TqdFC2-CwfyXjzE1GsQEG/view?usp=drivesdk",
+            "id": "1vOqFf8O-2j5TqdFC2-CwfyXjzE1GsQEG",
+            "bytes": 503,
+            "md5": "ea29bca42f27d748fb81c4959123ea55",
+            "sha256": "b49466df2a306eccd25c254737a36b3f85b7adc932dc5e0a3739e80c50df2259",
+            "verified": true
+          }
+        },
+        "B": {
+          "clean": {
+            "url": "https://drive.google.com/file/d/11JFV_wUKURrfQ7Uf0jjuM3l442A-qPpx/view?usp=drivesdk",
+            "id": "11JFV_wUKURrfQ7Uf0jjuM3l442A-qPpx",
+            "bytes": 2412465,
+            "md5": "2219b9b7f8781a478caee9ec99088e1d",
+            "sha256": "cbf6b41f52246b88fc3de35959b81ba91d84a110e4151206d2e9f0c342365666",
+            "verified": true
+          },
+          "camera_map": {
+            "url": "https://drive.google.com/file/d/1QQTjhGRZTy-WQ2ZASqCE7u8Wr_HIg_ab/view?usp=drivesdk",
+            "id": "1QQTjhGRZTy-WQ2ZASqCE7u8Wr_HIg_ab",
+            "bytes": 2207577,
+            "md5": "d13783c738ec71d534b6056455e94a99",
+            "sha256": "d37c937baa17bc1cd57b4b77546d9284ee5783c46ad38cdeb5bd1f65d8154e3c",
+            "verified": true
+          },
+          "annotation": {
+            "url": "https://drive.google.com/file/d/1OwQAT-TgC7JxEsEhKFdC8eNYUatj9ZQO/view?usp=drivesdk",
+            "id": "1OwQAT-TgC7JxEsEhKFdC8eNYUatj9ZQO",
+            "bytes": 1595164,
+            "md5": "d31f89522d0f39dc3d151d6b6af75832",
+            "sha256": "7cd2b013a1bf77a40d56be34c44a3299c0b17a30816955776479adaacea848cb",
+            "verified": true
+          },
+          "ui_preview": {
+            "url": "https://drive.google.com/file/d/1ksZnVNXStrWyWghJ_1yKcyMkBCSjdIZV/view?usp=drivesdk",
+            "id": "1ksZnVNXStrWyWghJ_1yKcyMkBCSjdIZV",
+            "bytes": 1358148,
+            "md5": "f6cc638b9635f8ccb0c2a57d39b38f6a",
+            "sha256": "9ea48964e67f57a0e4d0699e3ceaa48f0b726e39f6421955b92a53dfe5a7230c",
+            "verified": true
+          },
+          "scene_json": {
+            "url": "https://drive.google.com/file/d/1mPbZpjfnMjUSCxbusIuqrhmiXNatf_HA/view?usp=drivesdk",
+            "id": "1mPbZpjfnMjUSCxbusIuqrhmiXNatf_HA",
+            "bytes": 4499,
+            "md5": "8dd2844907186e01668c2101d9674a51",
+            "sha256": "4b59bda370c26f63463cc1c738f736c59095f0317504807528a84270f8fcb032",
+            "verified": true
+          },
+          "readme": {
+            "url": "https://docs.google.com/document/d/1r0GMt3u_WwRCajRLJTZ5X0jFvhl8Piyg/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "id": "1r0GMt3u_WwRCajRLJTZ5X0jFvhl8Piyg",
+            "bytes": 990,
+            "md5": "f9771ed5122f6736e966a9f9438a2dac",
+            "sha256": "593224b4fc8fc641a4a2f505b608dcfcbde1aed092d6f8ba6d93c3d678d1c121",
+            "verified": true
+          },
+          "manifest": {
+            "url": "https://drive.google.com/file/d/1n4TUJkZv4kZaLBYaG6nWoTCaJDScZQnq/view?usp=drivesdk",
+            "id": "1n4TUJkZv4kZaLBYaG6nWoTCaJDScZQnq",
+            "bytes": 503,
+            "md5": "06a8a07c92ebe8c024c8571c020a69f5",
+            "sha256": "ca419003531a39890409f4f811a2faff0918ca2299b54537457f898cf3e949cd",
+            "verified": true
+          }
+        },
+        "GUI": {
+          "clean": {
+            "url": "https://drive.google.com/file/d/1JUsUwXjbztG-h2G6FI78oYoMcxkBi_u4/view?usp=drivesdk",
+            "id": "1JUsUwXjbztG-h2G6FI78oYoMcxkBi_u4",
+            "bytes": 2522860,
+            "md5": "884133a80895534fca1361f97e4fa969",
+            "sha256": "2592a039b7c2c58b4aaad558e5f7ed4614e0364d867abd4fa7fb5c58db654e3b",
+            "verified": true
+          },
+          "camera_map": {
+            "url": "https://drive.google.com/file/d/1p9iKboNzY0IpMRHz1Z1ghAr8Vo2a5DNq/view?usp=drivesdk",
+            "id": "1p9iKboNzY0IpMRHz1Z1ghAr8Vo2a5DNq",
+            "bytes": 2208961,
+            "md5": "5ab198ecb81b35c35ed4a24ca7379cde",
+            "sha256": "3de2844ed962cb9277e26a6669adbeb1036f21f8384c9539437f25c1e17a995b",
+            "verified": true
+          },
+          "annotation": {
+            "url": "https://drive.google.com/file/d/1yEuEHiE2nvGQnUeg2F-dD_QOQBCVdHZ3/view?usp=drivesdk",
+            "id": "1yEuEHiE2nvGQnUeg2F-dD_QOQBCVdHZ3",
+            "bytes": 1698191,
+            "md5": "f887deab7ab887c06ef81d0b3176fe10",
+            "sha256": "553d916f5acfccbc1bf6bcefc6b81305440eded5c289ed04846508dc887512ee",
+            "verified": true
+          },
+          "ui_preview": {
+            "url": "https://drive.google.com/file/d/1eilzEPxSv0ek6st52siVpp5ys-vusIJd/view?usp=drivesdk",
+            "id": "1eilzEPxSv0ek6st52siVpp5ys-vusIJd",
+            "bytes": 1467781,
+            "md5": "de3439dfba8fcf3023e4fd1e417121e1",
+            "sha256": "4d7d5017617969fa8963c1f2d818b332ba33243ab53b274fa34e36ac2ffcb522",
+            "verified": true
+          },
+          "scene_json": {
+            "url": "https://drive.google.com/file/d/1De96afXHw3O0bMExnOMyzoG2UPyV2AFZ/view?usp=drivesdk",
+            "id": "1De96afXHw3O0bMExnOMyzoG2UPyV2AFZ",
+            "bytes": 3940,
+            "md5": "82bc622755e54a1ad0ceef2cad3e7a6f",
+            "sha256": "2488dc3ee3eef39c6b2c4d3bf501e4d4665a7c6dbd55750735b0f66d30cad3d7",
+            "verified": true
+          },
+          "readme": {
+            "url": "https://docs.google.com/document/d/1b1ywn_mVWbrs1ERw6RFgWcm5MzkKZB2R/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "id": "1b1ywn_mVWbrs1ERw6RFgWcm5MzkKZB2R",
+            "bytes": 990,
+            "md5": "943dfc4b2a16063acfbf5bb37e98c175",
+            "sha256": "21db83bf7de5def8b52a6c47ea776e9dd1f8d9a55c7fe5a6dab1c9512055f9f3",
+            "verified": true
+          },
+          "manifest": {
+            "url": "https://drive.google.com/file/d/18bot9nA0S2jPsJSdv8baTEgttO3KU2B5/view?usp=drivesdk",
+            "id": "18bot9nA0S2jPsJSdv8baTEgttO3KU2B5",
+            "bytes": 503,
+            "md5": "e9d204e32be54813c2c2f4df6d8d9015",
+            "sha256": "93dadb3d9afbfded22dababc84815ffccb526dbfa8b13df0cfa1c64d12885a25",
+            "verified": true
+          }
+        }
+      },
+      "verified_files": 50,
+      "verification": "All50 uploaded files present in expected Drive folder; name,bytes,MD5,SHA256,parent metadata read back and matched local. Both sealed ZIPs unchanged; original3 models unchanged; installed demo equals verified v002 backup. v001/0.1.0 retained historical; latest v002/0.1.1 designated final."
+    },
+    "results": {
+      "tool_version": "0.1.1",
+      "installed_source": "/Volumes/FLBR/FogValleyStudio/tools/fog_valley_viewfinder/",
+      "local_demo": "/Volumes/FLBR/FogValleyStudio/models/viewfinder-demo-v001.blend",
+      "tested_blender": "4.5.17 LTS",
+      "tested_binary": "/Users/elealai/Documents/Codex/Tools/Blender-4.5.17.app/Contents/MacOS/Blender",
+      "installation": "Project-local addon activated via dedicated scene Text Editor Run Script; no global Python or security changes",
+      "GUI_tests": [
+        "Chinese panel and dual-view workspace",
+        "Street preset/new camera, ground placement and target aiming",
+        "Lens and eye height update real preview",
+        "Well crouching proxy and wooden bucket",
+        "Scene card save, export confirmation and actual GUI output",
+        "Codex instruction copy",
+        "Scene close/reopen; full Blender quit/relaunch, File Open and Run Script activation",
+        "Real cloud receipt read and ChatGPT handoff copy"
+      ],
+      "script_tests": [
+        "Real S03/S05/S01 coordinates/lens match records",
+        "3 poses and4 props",
+        "Two independent new-shot exports",
+        "JSON matrix restoration and image comparison (mean absolute difference0.00013885059092843467)",
+        "0.1.1 export manifest contains7 real payloads, excludes AppleDouble"
+      ],
+      "cloud_mode": "Specification-approved fallback: export locally with explicit not_uploaded; copy Codex upload instruction; existing connector verifies uploads and writes shot receipt; addon locally verifies receipt and enables Drive/ChatGPT handoff buttons. No embedded credentials or network server.",
+      "image_generation": "None. Current image reference interface accepts local paths, not raw Drive URLs; AI must materialize references through connected Drive before any later generation. No user file transfer required.",
+      "scope": "Simple geometry/clay; no fine art work, new town geometry, timing/visibility studies, core-v004, story/map/V5.1 edits or deployment.",
+      "preservation": "core-v003, ART-01 and ART-02 staging original files backed up and byte/MD5/SHA256 identical after backup",
+      "local_review": "review/CAM-01/"
+    },
+    "open_steps": [
+      "Finder: open /Users/elealai/Documents/Codex/Tools/Blender-4.5.17.app",
+      "Blender File > Open (Cmd+O): /Volumes/FLBR/FogValleyStudio/models/viewfinder-demo-v001.blend",
+      "Select 霧谷取景台 workspace; top-right Text Editor ▶ Run Script; no code typing or security changes required",
+      "Select right-lower 霧谷取景 tab; use 街景/屋簷下/井邊 presets"
+    ],
+    "limitations": [
+      "No secure addon Drive authorization bridge configured; use tested Codex handoff fallback.",
+      "Simple named pose proxies and textual hand/prop relations; no detailed rig or auto attachment.",
+      "Demonstration uses real step screenshots, no video recorder available.",
+      "Optional .command shortcut not Finder-tested; GUI Run Script route fully tested.",
+      "MCP initializer timed out and helper module error persisted; actual GUI workflow used instead. Shell launch failures are automation-environment observations, not proof of broken Blender installation.",
+      "Elea usability acceptance pending."
+    ],
+    "decisions_needed": [
+      "Elea try opening and adjusting a camera; review ease of use. No geometry, narrative or aesthetic decision requested in CAM-01."
+    ]
   },
   "review_log": [
     {
@@ -829,6 +1181,369 @@
         "notes": "無",
         "deploy": false
       }
+    },
+    {
+      "task_id": "CAM-01",
+      "owner": "Codex",
+      "status": "ready_for_review",
+      "base_model": "ART-01 art-01-core-exteriors-v001.blend; ART-02 staging for existing shots",
+      "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
+      "instruction_path": "gheal/fog-valley-studio/CODEX_CAM_01_VIEWFINDER_MVP_20261214.md",
+      "scope": "Blender viewfinder MVP; simple staging and export, no AI image generation or geometry changes",
+      "stop": "Drive verification and queue readback; stop for human trial. No further feature work, AI generation or game changes.",
+      "started_at": "2026-12-14T15:12:12Z",
+      "execution": "completed",
+      "acceptance": "pending_Elea_human_usability_review",
+      "finished_at": "2026-12-14T15:42:36Z",
+      "review_owner": "ChatGPT / Elea usability review",
+      "artifacts": {
+        "folder": "https://drive.google.com/drive/folders/1dp8GYvgwprbEIoYjgpMIlhEf5fAbcAUH",
+        "zip": {
+          "url": "https://drive.google.com/file/d/1eqXRXq1EWafZglaueZaG3zlvXJIoLWwD/view?usp=drivesdk",
+          "id": "1eqXRXq1EWafZglaueZaG3zlvXJIoLWwD",
+          "bytes": 71590812,
+          "md5": "f1296dc96fe93e0c702efc2e9d8b51a1",
+          "sha256": "eaf7319afd3cfe900564a634f214e47d24df6e9f87e6c467fe80f8ecd7a6f014",
+          "verified": true
+        },
+        "installer": {
+          "url": "https://drive.google.com/file/d/1I84c75-nsdVc8D91RJgfS2GEmZ24LD9L/view?usp=drivesdk",
+          "id": "1I84c75-nsdVc8D91RJgfS2GEmZ24LD9L",
+          "bytes": 21073,
+          "md5": "4c87fd6256f53e3ca5a4570ac934fb7e",
+          "sha256": "b495203b6dbcfe97adc9f82b2d05fe80ee23a5b1c9b651c99129f183d7c0b4d0",
+          "verified": true
+        },
+        "demo_model": {
+          "url": "https://drive.google.com/file/d/1fhuDRFwi08RZo1O3jrHXGlQblhSrt8Sh/view?usp=drivesdk",
+          "id": "1fhuDRFwi08RZo1O3jrHXGlQblhSrt8Sh",
+          "bytes": 17731148,
+          "md5": "cdbdc9f280b46a04e9fd942701d1be56",
+          "sha256": "e928d830c09b8fd98db3e75e49d006fa9fe0d34bff910c1cb5b25fb2a1cc98d5",
+          "verified": true
+        },
+        "report": {
+          "url": "https://docs.google.com/document/d/1FbuU5NjblUpqB9w5JVU6qxLwSYquncoD/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+          "id": "1FbuU5NjblUpqB9w5JVU6qxLwSYquncoD",
+          "bytes": 6907,
+          "md5": "90ee67b1434ac5d2485ccdc9707b2b1a",
+          "sha256": "b91f276e047a096b935e4905216c5de3970494dfe424ae00fa47e76c9144049f",
+          "verified": true
+        },
+        "summary": {
+          "url": "https://drive.google.com/file/d/1C-1NA3tMJrlHExiIUSTj9Dj7quy86T-F/view?usp=drivesdk",
+          "id": "1C-1NA3tMJrlHExiIUSTj9Dj7quy86T-F",
+          "bytes": 3831,
+          "md5": "2f21096687d831e9c75d289fd5109dc4",
+          "sha256": "8a71f77d1db054463b37186e54679d9f877cf177c19529fca59dc6ed3068380e",
+          "verified": true
+        },
+        "receipt": {
+          "url": "https://drive.google.com/file/d/1b2UV-aDPCJysy4c_wHfsdoKT8dpa8jpx/view?usp=drivesdk",
+          "id": "1b2UV-aDPCJysy4c_wHfsdoKT8dpa8jpx",
+          "bytes": 71590,
+          "md5": "7a2e08da203ea94de3584bf2ff31d507",
+          "sha256": "e7a9c489b7799250293922be86b08f0ac7ead5574a6c49c45f7abbecea7f5221",
+          "verified": true
+        },
+        "interface": {
+          "url": "https://drive.google.com/file/d/1z2qCEEMtGy5Tvc_4TWzpo9kqNdyNAovM/view?usp=drivesdk",
+          "id": "1z2qCEEMtGy5Tvc_4TWzpo9kqNdyNAovM",
+          "bytes": 560310,
+          "md5": "459cff57746cb7410cbfdbf619949842",
+          "sha256": "48543c27224b0ec86ba90d9a52dad48efbd35e725d5b7ca2a96c6ddad37c3ee2",
+          "verified": true
+        },
+        "guide": {
+          "url": "https://docs.google.com/document/d/11SjNT8x7FLMgkpbdhOZCwygzdp3yHD7I/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+          "id": "11SjNT8x7FLMgkpbdhOZCwygzdp3yHD7I",
+          "bytes": 6084,
+          "md5": "d3bbe8a100e9fb2895d121a70af48922",
+          "sha256": "5f09d2f9dbab6918ed31a2c1bb8c07431b8a87d7aff45a3afdc2e85283c931f1",
+          "verified": true
+        },
+        "demonstration": {
+          "url": "https://drive.google.com/file/d/1GWhLRS9YTN8Itf1R-l5OUk3yBjOu10Yl/view?usp=drivesdk",
+          "id": "1GWhLRS9YTN8Itf1R-l5OUk3yBjOu10Yl",
+          "bytes": 587275,
+          "md5": "cd22a81358b23691162540ef58d2ac79",
+          "sha256": "777de7f422c21509a1c9c16fc566659a2d868057faced5f85b0fa7b84c4c0017",
+          "verified": true
+        },
+        "overview": {
+          "url": "https://drive.google.com/file/d/1Xpx7nATEnYUYeOfqP16zEiLHtLDLFZLb/view?usp=drivesdk",
+          "id": "1Xpx7nATEnYUYeOfqP16zEiLHtLDLFZLb",
+          "bytes": 535704,
+          "md5": "6c00c0324e02ebe857be60968465f11e",
+          "sha256": "160028b11e5d49078e4d60e3ab74307832f05c578ab743b4e786671f643873a5",
+          "verified": true
+        },
+        "verified_cloud_UI": {
+          "url": "https://drive.google.com/file/d/1uVbntlwoFYqtebXF2u4BY5I2SpXDpeZk/view?usp=drivesdk",
+          "id": "1uVbntlwoFYqtebXF2u4BY5I2SpXDpeZk",
+          "bytes": 519772,
+          "md5": "6713a29dbd18197f48762a14c6928394",
+          "sha256": "7787f8b5b506e3dbd4a70945e5fe8bbedb4c41778846d4a1fdf27533f52a0b4f",
+          "verified": true
+        },
+        "script_tests": {
+          "url": "https://drive.google.com/file/d/1s2fsmg_zMTrQjkFeBVpaR9aolmomdUfD/view?usp=drivesdk",
+          "id": "1s2fsmg_zMTrQjkFeBVpaR9aolmomdUfD",
+          "bytes": 835,
+          "md5": "6bcf346091cad16079582728b3e0bb53",
+          "sha256": "716e6f102e55627c5a02a4902db59bce8f127bf92e56e7fc20c693ed1f992168",
+          "verified": true
+        },
+        "full_restart_test": {
+          "url": "https://drive.google.com/file/d/11s9LBbrxK3_AqB_N-bJDKtDqMgc2VoVV/view?usp=drivesdk",
+          "id": "11s9LBbrxK3_AqB_N-bJDKtDqMgc2VoVV",
+          "bytes": 249,
+          "md5": "6d04bde583002c9a7ab273adb857f351",
+          "sha256": "1cca0eac9fdb1cb925d290f29376221e29751c2998d3cc43eeb510d6c14e8db6",
+          "verified": true
+        },
+        "cloud_delivery_test": {
+          "url": "https://drive.google.com/file/d/1sm_DkjRsAoHujUK1rvmOkz_nl34UU-o6/view?usp=drivesdk",
+          "id": "1sm_DkjRsAoHujUK1rvmOkz_nl34UU-o6",
+          "bytes": 274,
+          "md5": "98e1768dc0041c95caf307a5a672b112",
+          "sha256": "7e6dd3c03d15ff53b431dce99e2d5379f3c6f38b5b1a7b4105462990b77a0329",
+          "verified": true
+        },
+        "source_integrity": {
+          "url": "https://drive.google.com/file/d/1yRZi8t2UIdOMH_vV0gREJIj9P_kFSqh2/view?usp=drivesdk",
+          "id": "1yRZi8t2UIdOMH_vV0gREJIj9P_kFSqh2",
+          "bytes": 729,
+          "md5": "49d4db3cbaf7b1d2386bba1fd391aad1",
+          "sha256": "23ec9d089f042208b5fcd3499e50ee9514e279c4ed6bfd387c2d6c2df2d777b4",
+          "verified": true
+        },
+        "exports": {
+          "A": {
+            "clean": {
+              "url": "https://drive.google.com/file/d/1ILfKgINrU_pOc5WfGZI-ayr9TRQPsxio/view?usp=drivesdk",
+              "id": "1ILfKgINrU_pOc5WfGZI-ayr9TRQPsxio",
+              "bytes": 2522547,
+              "md5": "19dc12923b240d4ec37f8ebc42a6ea2a",
+              "sha256": "762817a72b77fee10660f2c744458f11aa88c5f27271a38481bd1b9a7fd94e4e",
+              "verified": true
+            },
+            "camera_map": {
+              "url": "https://drive.google.com/file/d/1Rn1eVFb4re-5objy6p4sHDIc2zrD5D91/view?usp=drivesdk",
+              "id": "1Rn1eVFb4re-5objy6p4sHDIc2zrD5D91",
+              "bytes": 2208961,
+              "md5": "ac1ee9932741e663bf8329193cb836a4",
+              "sha256": "6fc1541868454dfce095f30edfa25dd8f645c04ebb6c1aa00b2629cd24e1370a",
+              "verified": true
+            },
+            "annotation": {
+              "url": "https://drive.google.com/file/d/12qCs1cY78_aOTujHkfXDD5wn63o5-o18/view?usp=drivesdk",
+              "id": "12qCs1cY78_aOTujHkfXDD5wn63o5-o18",
+              "bytes": 1698259,
+              "md5": "d54ec57c6b616a07e60b871e9d582fa3",
+              "sha256": "e27c085ec841e872a4685ac7dc73827f148e1458d7c5dec9d05837450e413ef7",
+              "verified": true
+            },
+            "ui_preview": {
+              "url": "https://drive.google.com/file/d/1tShYU2RlEPKhh7HudQi-3rcqpT7FG_uu/view?usp=drivesdk",
+              "id": "1tShYU2RlEPKhh7HudQi-3rcqpT7FG_uu",
+              "bytes": 1468135,
+              "md5": "8a158967285969f531115c1149901278",
+              "sha256": "aed8e8ba22fdd559a35a054fd4158fe8e1fa4f939b1bd4ff33d0b3abd892f356",
+              "verified": true
+            },
+            "scene_json": {
+              "url": "https://drive.google.com/file/d/1e_piPLwe4yFN2NHZFU_JbvkiSdqMvp3A/view?usp=drivesdk",
+              "id": "1e_piPLwe4yFN2NHZFU_JbvkiSdqMvp3A",
+              "bytes": 3941,
+              "md5": "4cd2286abd639e0452bc1cd2996bb336",
+              "sha256": "3b1193606a616f8797ee1049e4ae4eafe9f90de0f86a8c9ee325b809e91e4c18",
+              "verified": true
+            },
+            "readme": {
+              "url": "https://docs.google.com/document/d/114IGOBLFC1aeAVM4m3l6L4VcMXv9J4uZ/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+              "id": "114IGOBLFC1aeAVM4m3l6L4VcMXv9J4uZ",
+              "bytes": 990,
+              "md5": "943dfc4b2a16063acfbf5bb37e98c175",
+              "sha256": "21db83bf7de5def8b52a6c47ea776e9dd1f8d9a55c7fe5a6dab1c9512055f9f3",
+              "verified": true
+            },
+            "manifest": {
+              "url": "https://drive.google.com/file/d/1vOqFf8O-2j5TqdFC2-CwfyXjzE1GsQEG/view?usp=drivesdk",
+              "id": "1vOqFf8O-2j5TqdFC2-CwfyXjzE1GsQEG",
+              "bytes": 503,
+              "md5": "ea29bca42f27d748fb81c4959123ea55",
+              "sha256": "b49466df2a306eccd25c254737a36b3f85b7adc932dc5e0a3739e80c50df2259",
+              "verified": true
+            }
+          },
+          "B": {
+            "clean": {
+              "url": "https://drive.google.com/file/d/11JFV_wUKURrfQ7Uf0jjuM3l442A-qPpx/view?usp=drivesdk",
+              "id": "11JFV_wUKURrfQ7Uf0jjuM3l442A-qPpx",
+              "bytes": 2412465,
+              "md5": "2219b9b7f8781a478caee9ec99088e1d",
+              "sha256": "cbf6b41f52246b88fc3de35959b81ba91d84a110e4151206d2e9f0c342365666",
+              "verified": true
+            },
+            "camera_map": {
+              "url": "https://drive.google.com/file/d/1QQTjhGRZTy-WQ2ZASqCE7u8Wr_HIg_ab/view?usp=drivesdk",
+              "id": "1QQTjhGRZTy-WQ2ZASqCE7u8Wr_HIg_ab",
+              "bytes": 2207577,
+              "md5": "d13783c738ec71d534b6056455e94a99",
+              "sha256": "d37c937baa17bc1cd57b4b77546d9284ee5783c46ad38cdeb5bd1f65d8154e3c",
+              "verified": true
+            },
+            "annotation": {
+              "url": "https://drive.google.com/file/d/1OwQAT-TgC7JxEsEhKFdC8eNYUatj9ZQO/view?usp=drivesdk",
+              "id": "1OwQAT-TgC7JxEsEhKFdC8eNYUatj9ZQO",
+              "bytes": 1595164,
+              "md5": "d31f89522d0f39dc3d151d6b6af75832",
+              "sha256": "7cd2b013a1bf77a40d56be34c44a3299c0b17a30816955776479adaacea848cb",
+              "verified": true
+            },
+            "ui_preview": {
+              "url": "https://drive.google.com/file/d/1ksZnVNXStrWyWghJ_1yKcyMkBCSjdIZV/view?usp=drivesdk",
+              "id": "1ksZnVNXStrWyWghJ_1yKcyMkBCSjdIZV",
+              "bytes": 1358148,
+              "md5": "f6cc638b9635f8ccb0c2a57d39b38f6a",
+              "sha256": "9ea48964e67f57a0e4d0699e3ceaa48f0b726e39f6421955b92a53dfe5a7230c",
+              "verified": true
+            },
+            "scene_json": {
+              "url": "https://drive.google.com/file/d/1mPbZpjfnMjUSCxbusIuqrhmiXNatf_HA/view?usp=drivesdk",
+              "id": "1mPbZpjfnMjUSCxbusIuqrhmiXNatf_HA",
+              "bytes": 4499,
+              "md5": "8dd2844907186e01668c2101d9674a51",
+              "sha256": "4b59bda370c26f63463cc1c738f736c59095f0317504807528a84270f8fcb032",
+              "verified": true
+            },
+            "readme": {
+              "url": "https://docs.google.com/document/d/1r0GMt3u_WwRCajRLJTZ5X0jFvhl8Piyg/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+              "id": "1r0GMt3u_WwRCajRLJTZ5X0jFvhl8Piyg",
+              "bytes": 990,
+              "md5": "f9771ed5122f6736e966a9f9438a2dac",
+              "sha256": "593224b4fc8fc641a4a2f505b608dcfcbde1aed092d6f8ba6d93c3d678d1c121",
+              "verified": true
+            },
+            "manifest": {
+              "url": "https://drive.google.com/file/d/1n4TUJkZv4kZaLBYaG6nWoTCaJDScZQnq/view?usp=drivesdk",
+              "id": "1n4TUJkZv4kZaLBYaG6nWoTCaJDScZQnq",
+              "bytes": 503,
+              "md5": "06a8a07c92ebe8c024c8571c020a69f5",
+              "sha256": "ca419003531a39890409f4f811a2faff0918ca2299b54537457f898cf3e949cd",
+              "verified": true
+            }
+          },
+          "GUI": {
+            "clean": {
+              "url": "https://drive.google.com/file/d/1JUsUwXjbztG-h2G6FI78oYoMcxkBi_u4/view?usp=drivesdk",
+              "id": "1JUsUwXjbztG-h2G6FI78oYoMcxkBi_u4",
+              "bytes": 2522860,
+              "md5": "884133a80895534fca1361f97e4fa969",
+              "sha256": "2592a039b7c2c58b4aaad558e5f7ed4614e0364d867abd4fa7fb5c58db654e3b",
+              "verified": true
+            },
+            "camera_map": {
+              "url": "https://drive.google.com/file/d/1p9iKboNzY0IpMRHz1Z1ghAr8Vo2a5DNq/view?usp=drivesdk",
+              "id": "1p9iKboNzY0IpMRHz1Z1ghAr8Vo2a5DNq",
+              "bytes": 2208961,
+              "md5": "5ab198ecb81b35c35ed4a24ca7379cde",
+              "sha256": "3de2844ed962cb9277e26a6669adbeb1036f21f8384c9539437f25c1e17a995b",
+              "verified": true
+            },
+            "annotation": {
+              "url": "https://drive.google.com/file/d/1yEuEHiE2nvGQnUeg2F-dD_QOQBCVdHZ3/view?usp=drivesdk",
+              "id": "1yEuEHiE2nvGQnUeg2F-dD_QOQBCVdHZ3",
+              "bytes": 1698191,
+              "md5": "f887deab7ab887c06ef81d0b3176fe10",
+              "sha256": "553d916f5acfccbc1bf6bcefc6b81305440eded5c289ed04846508dc887512ee",
+              "verified": true
+            },
+            "ui_preview": {
+              "url": "https://drive.google.com/file/d/1eilzEPxSv0ek6st52siVpp5ys-vusIJd/view?usp=drivesdk",
+              "id": "1eilzEPxSv0ek6st52siVpp5ys-vusIJd",
+              "bytes": 1467781,
+              "md5": "de3439dfba8fcf3023e4fd1e417121e1",
+              "sha256": "4d7d5017617969fa8963c1f2d818b332ba33243ab53b274fa34e36ac2ffcb522",
+              "verified": true
+            },
+            "scene_json": {
+              "url": "https://drive.google.com/file/d/1De96afXHw3O0bMExnOMyzoG2UPyV2AFZ/view?usp=drivesdk",
+              "id": "1De96afXHw3O0bMExnOMyzoG2UPyV2AFZ",
+              "bytes": 3940,
+              "md5": "82bc622755e54a1ad0ceef2cad3e7a6f",
+              "sha256": "2488dc3ee3eef39c6b2c4d3bf501e4d4665a7c6dbd55750735b0f66d30cad3d7",
+              "verified": true
+            },
+            "readme": {
+              "url": "https://docs.google.com/document/d/1b1ywn_mVWbrs1ERw6RFgWcm5MzkKZB2R/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+              "id": "1b1ywn_mVWbrs1ERw6RFgWcm5MzkKZB2R",
+              "bytes": 990,
+              "md5": "943dfc4b2a16063acfbf5bb37e98c175",
+              "sha256": "21db83bf7de5def8b52a6c47ea776e9dd1f8d9a55c7fe5a6dab1c9512055f9f3",
+              "verified": true
+            },
+            "manifest": {
+              "url": "https://drive.google.com/file/d/18bot9nA0S2jPsJSdv8baTEgttO3KU2B5/view?usp=drivesdk",
+              "id": "18bot9nA0S2jPsJSdv8baTEgttO3KU2B5",
+              "bytes": 503,
+              "md5": "e9d204e32be54813c2c2f4df6d8d9015",
+              "sha256": "93dadb3d9afbfded22dababc84815ffccb526dbfa8b13df0cfa1c64d12885a25",
+              "verified": true
+            }
+          }
+        },
+        "verified_files": 50,
+        "verification": "All50 uploaded files present in expected Drive folder; name,bytes,MD5,SHA256,parent metadata read back and matched local. Both sealed ZIPs unchanged; original3 models unchanged; installed demo equals verified v002 backup. v001/0.1.0 retained historical; latest v002/0.1.1 designated final."
+      },
+      "results": {
+        "tool_version": "0.1.1",
+        "installed_source": "/Volumes/FLBR/FogValleyStudio/tools/fog_valley_viewfinder/",
+        "local_demo": "/Volumes/FLBR/FogValleyStudio/models/viewfinder-demo-v001.blend",
+        "tested_blender": "4.5.17 LTS",
+        "tested_binary": "/Users/elealai/Documents/Codex/Tools/Blender-4.5.17.app/Contents/MacOS/Blender",
+        "installation": "Project-local addon activated via dedicated scene Text Editor Run Script; no global Python or security changes",
+        "GUI_tests": [
+          "Chinese panel and dual-view workspace",
+          "Street preset/new camera, ground placement and target aiming",
+          "Lens and eye height update real preview",
+          "Well crouching proxy and wooden bucket",
+          "Scene card save, export confirmation and actual GUI output",
+          "Codex instruction copy",
+          "Scene close/reopen; full Blender quit/relaunch, File Open and Run Script activation",
+          "Real cloud receipt read and ChatGPT handoff copy"
+        ],
+        "script_tests": [
+          "Real S03/S05/S01 coordinates/lens match records",
+          "3 poses and4 props",
+          "Two independent new-shot exports",
+          "JSON matrix restoration and image comparison (mean absolute difference0.00013885059092843467)",
+          "0.1.1 export manifest contains7 real payloads, excludes AppleDouble"
+        ],
+        "cloud_mode": "Specification-approved fallback: export locally with explicit not_uploaded; copy Codex upload instruction; existing connector verifies uploads and writes shot receipt; addon locally verifies receipt and enables Drive/ChatGPT handoff buttons. No embedded credentials or network server.",
+        "image_generation": "None. Current image reference interface accepts local paths, not raw Drive URLs; AI must materialize references through connected Drive before any later generation. No user file transfer required.",
+        "scope": "Simple geometry/clay; no fine art work, new town geometry, timing/visibility studies, core-v004, story/map/V5.1 edits or deployment.",
+        "preservation": "core-v003, ART-01 and ART-02 staging original files backed up and byte/MD5/SHA256 identical after backup",
+        "local_review": "review/CAM-01/"
+      },
+      "open_steps": [
+        "Finder: open /Users/elealai/Documents/Codex/Tools/Blender-4.5.17.app",
+        "Blender File > Open (Cmd+O): /Volumes/FLBR/FogValleyStudio/models/viewfinder-demo-v001.blend",
+        "Select 霧谷取景台 workspace; top-right Text Editor ▶ Run Script; no code typing or security changes required",
+        "Select right-lower 霧谷取景 tab; use 街景/屋簷下/井邊 presets"
+      ],
+      "limitations": [
+        "No secure addon Drive authorization bridge configured; use tested Codex handoff fallback.",
+        "Simple named pose proxies and textual hand/prop relations; no detailed rig or auto attachment.",
+        "Demonstration uses real step screenshots, no video recorder available.",
+        "Optional .command shortcut not Finder-tested; GUI Run Script route fully tested.",
+        "MCP initializer timed out and helper module error persisted; actual GUI workflow used instead. Shell launch failures are automation-environment observations, not proof of broken Blender installation.",
+        "Elea usability acceptance pending."
+      ],
+      "decisions_needed": [
+        "Elea try opening and adjusting a camera; review ease of use. No geometry, narrative or aesthetic decision requested in CAM-01."
+      ]
     }
   ],
   "art_direction": {
