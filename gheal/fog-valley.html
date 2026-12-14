@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GHeal｜霧谷紀事</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eee9e0;--paper:#faf7f0;--ink:#433b30;--muted:#81796b;--sage:#6f8172;--line:#d5ccbc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 'Noto Serif TC',serif}
+main{max-width:790px;margin:auto;padding:clamp(34px,6vw,85px) 22px 90px}
+header{border-bottom:1px solid var(--line);padding-bottom:35px;margin-bottom:36px}
+.kicker{font:12px/1.7 'Noto Sans TC',sans-serif;letter-spacing:.19em;color:var(--sage)}
+h1{font-weight:500;font-size:clamp(29px,5vw,42px);margin:15px 0 12px}h2{font-size:19px;font-weight:500;margin:43px 0 15px}.sub{color:var(--muted);margin:0}
+a.entry{display:flex;align-items:center;justify-content:space-between;gap:15px;text-decoration:none;color:inherit;background:var(--paper);border:1px solid var(--line);padding:22px 24px;margin:12px 0;transition:border-color .2s,transform .2s}
+a.entry:hover,a.entry:focus-visible{border-color:var(--sage);transform:translateY(-2px);outline:none}
+a.entry strong{display:block;font-size:19px;font-weight:500;margin-bottom:4px}a.entry span{color:var(--muted);font:13px/1.7 'Noto Sans TC',sans-serif}a.entry .arrow{font-size:22px;color:var(--sage);flex:none}
+.note{font:13px/1.9 'Noto Sans TC',sans-serif;color:var(--muted);margin-top:34px}footer{padding-top:45px;color:var(--muted);font:12px/1.8 'Noto Sans TC',sans-serif}
+
+/* GHeal menu-only convenience gate; individual pages remain public on GitHub Pages. */
+html.locked main{display:none}
+html.locked #access{display:flex}
+html.unlocked #access{display:none}
+#access{min-height:100svh;padding:24px;align-items:center;justify-content:center}
+.access-panel{width:min(100%,470px);padding:clamp(28px,6vw,58px) clamp(24px,5vw,48px);background:var(--paper);border:1px solid var(--line);border-radius:20px;text-align:center}
+.access-symbol{width:76px;height:76px;border:1px solid var(--sage);border-radius:50%;margin:0 auto 24px;display:grid;place-items:center;color:var(--sage)}
+.access-symbol svg{width:28px;height:28px}
+#access h2{font-size:clamp(25px,4vw,31px);margin:12px 0 12px;line-height:1.5}
+#access .hint{font-size:14px;color:var(--muted);margin:8px 0 25px}
+#access label{display:block;text-align:left;font-size:14px;margin-bottom:8px}
+#access input{display:block;width:100%;padding:13px 16px;border:1px solid var(--line);background:white;color:var(--ink);font:17px/1.5 'Noto Sans TC',sans-serif;border-radius:8px;outline-offset:3px}
+#access input:focus{outline:2px solid var(--sage)}
+#access button{margin-top:18px;width:100%;padding:13px 20px;background:var(--sage);color:white;border:1px solid var(--sage);border-radius:8px;font:15px/1.5 'Noto Sans TC',sans-serif;cursor:pointer}
+#access button:disabled{opacity:.65;cursor:wait}
+#access .error{min-height:27px;margin:12px 0 0;color:#9a5a50;font:13px/1.7 'Noto Sans TC',sans-serif}
+#access .footnote{margin:14px 0 0;font:12px/1.8 'Noto Sans TC',sans-serif;color:var(--muted)}
+.access-footer{margin:28px 0 0;color:var(--muted);font:12px/1.8 'Noto Sans TC',sans-serif}
+</style>
+</head>
+<body>
+<section id="access" aria-labelledby="access-title">
+  <div class="access-panel">
+    <div class="kicker">GHEAL · PRACTICE INDEX</div>
+    <div class="access-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="11" rx="2.4"/><path d="M7.8 10.5V7a4.2 4.2 0 0 1 8.4 0v3.5"/></svg></div>
+    <h2 id="access-title">霧谷紀事</h2>
+    <p class="hint">請輸入密碼以開啟課程與練習連結。</p>
+    <form id="gate-form" autocomplete="off">
+      <label for="gate-password">進入密碼</label>
+      <input id="gate-password" type="password" placeholder="請輸入密碼" required autocomplete="off" spellcheck="false" autofocus>
+      <button type="submit" id="gate-button">進入選單</button>
+      <p class="error" id="gate-error" role="status" aria-live="polite"></p>
+    </form>
+    <div class="access-footer">不只讀書的讀書會 . 療癒罪咎：沒有誰是壞人，你也不是！</div>
+  </div>
+</section>
+<main id="menu">
+<header><div class="kicker">GHEAL · 霧谷紀事</div><h1>霧谷紀事</h1><p class="sub">《療癒罪咎》讀書會的罪咎主題互動小說：遊戲、課後練習與編劇工具</p></header>
+<a class="entry" href="./index.html"><div><strong>回到練習選單</strong><span>不只讀書的讀書會 · 《療癒罪咎》練習與網頁選單</span></div><div class="arrow" aria-hidden="true">←</div></a>
+<h2>第一集｜十一分鐘</h2>
+<a class="entry" href="./fog-valley-episode-1-v5.html" target="_blank" rel="noopener noreferrer"><div><strong>第一集｜十一分鐘 · V5.1（目前正式版）</strong><span>RPG 互動小說 · 58 個節點 · 情緒骰子 · 分支選擇</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<h2>課後練習</h2>
+<a class="entry" href="./fog-valley-after-story.html" target="_blank" rel="noopener noreferrer"><div><strong>那一天，你藏了什麼</strong><span>第一集課後互動練習 · 兩次靜心 · 分支反思 · 留念卡</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<h2>編劇工具</h2>
+<a class="entry" href="./fog-valley-story-map-wide-reader-v3.html" target="_blank" rel="noopener noreferrer"><div><strong>第一集｜寬版編劇地圖與路線通讀</strong><span>58 個節點 · 寬版文案編輯 · 路線通讀與分支切換 · JSON 備份</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<a class="entry" href="./fog-valley-story-map-20261128-editor-v3.html" target="_blank" rel="noopener noreferrer"><div><strong>第一集｜編劇地圖 · 舊文案補齊版（11/28）</strong><span>可編輯框 · 預填文案 · 改用最新版預填文案按鈕</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<a class="entry" href="./fog-valley-granary-patrol-map.svg" target="_blank" rel="noopener noreferrer"><div><strong>糧倉巡查圖</strong><span>守衛室牆上那張圖 · 正門、側門、防火門與帳房</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<h2>舊版本</h2>
+<p class="sub" style="font-size:14px">保留作為紀錄，內容可能與目前正式版不同。</p>
+<a class="entry" href="./fog-valley-episode-1-v41.html" target="_blank" rel="noopener noreferrer"><div><strong>第一集 · V4.2 RPG</strong><span>前一版 RPG 遊戲</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<a class="entry" href="./fog-valley-episode-1-v4-preview.html" target="_blank" rel="noopener noreferrer"><div><strong>第一集 · V4 預覽版</strong><span>V4 試作</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<a class="entry" href="./fog-valley-episode-1-final-v3-illustrated.html" target="_blank" rel="noopener noreferrer"><div><strong>第一集定稿遊戲 V3（插畫版）</strong><span>十一分鐘 · 插畫互動小說 · 分支選擇與承接碼</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<a class="entry" href="./fog-valley-episode-1-v2.html" target="_blank" rel="noopener noreferrer"><div><strong>第一集 · 完整分支試玩版（V2）</strong><span>依小說本稿改編 · 人物關係與線索分支 · 可重玩、保存承接碼</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<a class="entry" href="./fog-valley-episode-1.html" target="_blank" rel="noopener noreferrer"><div><strong>第一夜（最早試玩版）</strong><span>Tiny RPG · 10 次選擇 · 多重結尾 · 續集承接碼</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<a class="entry" href="./fog-valley-story-map.html" target="_blank" rel="noopener noreferrer"><div><strong>第一集｜分支編劇地圖（初版）</strong><span>最早的編劇地圖</span></div><div class="arrow" aria-hidden="true">↗</div></a>
+<p class="note">遊戲與練習會在新分頁開啟。第二集完成後會加在這裡。</p>
+<footer>不只讀書的讀書會 . 療癒罪咎：沒有誰是壞人，你也不是！</footer>
+</main>
+<script>
+(function(){
+'use strict';
+// Convenience gate only. HTML source and linked pages remain publicly retrievable.
+const SALT='1a3d3663d359c30c14a6eabf1a4299a7';
+const EXPECTED='9331fd088b61553ff79bf020db126aba3ae6ca1217fd4221a12fe325b1d56226';
+const KEY='gheal_menu_unlocked_v2';
+const gate=document.getElementById('gate-form');
+const input=document.getElementById('gate-password');
+const error=document.getElementById('gate-error');
+const btn=document.getElementById('gate-button');
+function unlock(){
+ document.documentElement.classList.remove('locked');
+ document.documentElement.classList.add('unlocked');
+ input.value='';
+ window.scrollTo(0,0);
+}
+async function digest(s){
+ const raw=new TextEncoder().encode(s);
+ const hash=await crypto.subtle.digest('SHA-256',raw);
+ return Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('');
+}
+async function check(password){
+ return (await digest(SALT+password))===EXPECTED;
+}
+if(sessionStorage.getItem(KEY)===EXPECTED){unlock();}
+else document.documentElement.classList.add('locked');
+gate.addEventListener('submit',async function(e){
+ e.preventDefault();
+ btn.disabled=true;error.textContent='';
+ try{
+  if(await check(input.value)){
+   sessionStorage.setItem(KEY,EXPECTED);
+   unlock();
+  } else {
+   error.textContent='密碼不正確，請再試一次。';
+   input.focus();input.select();
+  }
+ }catch(_){
+  error.textContent='無法驗證密碼，請確認網頁已透過 HTTPS 開啟。';
+ }finally{btn.disabled=false}
+});
+})();
+</script>
+</body></html>
