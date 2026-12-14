@@ -42,12 +42,123 @@
   "next_task": {
     "task_id": "V12b-D01",
     "owner": "Codex",
-    "status": "running",
+    "status": "ready_for_review",
     "base_model": "core-v003",
     "instruction_path": "gheal/fog-valley-studio/CODEX_V12B_DIAGNOSTICS_20261214.md",
     "scope": "diagnostic only; up to 60 physically plausible south-slope proxy candidates; no changes to geometry, narrative, constraints or actor timing",
-    "stop": "report and upload once; human review before any formal change",
+    "stop": "completed; stopped for human review; no next task executed",
     "constraints_blob": "5f9af06b9087ab65aa1e1e2b8409a7cfcbcf4dad",
-    "started_at": "2026-12-14T05:45:30Z"
+    "started_at": "2026-12-14T05:45:30Z",
+    "execution": "completed",
+    "acceptance": "fail_no_qualifying_candidate_in_registered_grid",
+    "finished_at": "2026-12-14T06:04:40Z",
+    "review_owner": "ChatGPT / Claude",
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/13kIYNiJG5oeYXkppGaBnbg_8O_jlhLtW",
+      "zip": {
+        "url": "https://drive.google.com/file/d/1BN6N6Df5u-pbYXRoIpDZIiJgZ9a_do86/view?usp=drivesdk",
+        "id": "1BN6N6Df5u-pbYXRoIpDZIiJgZ9a_do86",
+        "bytes": 26545500,
+        "md5": "ca40cc3111f74ecc505f8ced1529ac90",
+        "sha256": "4edc5248545acbc053c068c36bde58fb4e97797dd2cdadf5c63afa0b21eba8a9",
+        "verified": true
+      },
+      "report": {
+        "url": "https://docs.google.com/document/d/1_fVzFec7oFLXbwHOrVqWBTbcCTXGiAJC/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+        "id": "1_fVzFec7oFLXbwHOrVqWBTbcCTXGiAJC",
+        "bytes": 15560,
+        "md5": "19597fb5702630fd7e5c981561d542fa",
+        "sha256": "9355494e5d30adbb5c470a1d0fea02d73bff9f4a0df8885e72c84e68de4d1aa8",
+        "verified": true
+      },
+      "receipt": {
+        "url": "https://drive.google.com/file/d/1LQEcGi7U9vyxSmz67tflM-jVI2wJUwLJ/view?usp=drivesdk",
+        "id": "1LQEcGi7U9vyxSmz67tflM-jVI2wJUwLJ",
+        "bytes": 75237,
+        "md5": "a41da0259533aec5c8df64572f272247",
+        "sha256": "9dc26b6ac78d2c39de639942713d0b14d860603d1f31324de7a030e49224de30",
+        "verified": true
+      },
+      "summary": {
+        "url": "https://drive.google.com/file/d/1CwUU7PWmVt1oE67ugAs-yfZQDH5mZru1/view?usp=drivesdk",
+        "id": "1CwUU7PWmVt1oE67ugAs-yfZQDH5mZru1",
+        "bytes": 9796,
+        "md5": "10e314fb4523004667f984b77572aaea",
+        "sha256": "fb4db2da6fea5e36eb9a233dadeb60601ecb63f7c2a7d962f8528451738ae750",
+        "verified": true
+      },
+      "candidates_json": {
+        "url": "https://drive.google.com/file/d/1rtR0vUVejuDhxcQqaUp0nqKSK3mdbzSg/view?usp=drivesdk",
+        "id": "1rtR0vUVejuDhxcQqaUp0nqKSK3mdbzSg",
+        "bytes": 2900266,
+        "md5": "344956ac9921db6a8c1c1c334df50f67",
+        "sha256": "3610d3f853dd2f808e14c3ce729a8dfbed1d61f0db06af31b87f260ccc8e859e",
+        "verified": true
+      },
+      "candidates_csv": {
+        "url": "https://drive.google.com/file/d/1HEowjj3tiz61RbRXtttdMbPRzMiXz3aD/view?usp=drivesdk",
+        "id": "1HEowjj3tiz61RbRXtttdMbPRzMiXz3aD",
+        "bytes": 8041,
+        "md5": "8ff52bf2afc490af1b346b370ff340bb",
+        "sha256": "89e8860b08aca3952eaaa3483385ec8e122bec4c91e2d00c5eaddb1c65607eea",
+        "verified": true
+      },
+      "overview": {
+        "url": "https://drive.google.com/file/d/1wNTxnT-eeBFtauBVPh9cI0HmR5nVD5Fw/view?usp=drivesdk",
+        "id": "1wNTxnT-eeBFtauBVPh9cI0HmR5nVD5Fw",
+        "bytes": 189478,
+        "md5": "e06ad6c89e6c15a97f946e7928d8afa8",
+        "sha256": "f82af3d037c43ecf34c478be6d812a531fcaf8520a3a426947e4b06b0c2688fa",
+        "verified": true
+      },
+      "natural_view_comparison": {
+        "url": "https://drive.google.com/file/d/1Ldk-dDM9NOGfJHZbyrbwi8_9zteGGNEL/view?usp=drivesdk",
+        "id": "1Ldk-dDM9NOGfJHZbyrbwi8_9zteGGNEL",
+        "bytes": 283204,
+        "md5": "87ccb604dc91617601328e3472701b49",
+        "sha256": "b3e776c1491e4120b7e2bb6e81e6894eb64c00d390e68b291aab93043080ace9",
+        "verified": true
+      },
+      "verified_payload_files": 34,
+      "verification": "Drive metadata readback of filename,size,MD5,SHA256 and parent matches local for all34 files; sealed ZIP unchanged; no raw download performed"
+    },
+    "results": {
+      "baseline_reproduction": {
+        "rear_visible_points": 1,
+        "rear_total_points": 5,
+        "original_street_visible_observers": 293,
+        "whole_return_visible_observers": 298,
+        "status": "pass_exact_reproduction"
+      },
+      "scan": {
+        "candidate_count": 60,
+        "qualified_candidates": 0,
+        "full_road_observer_count": 2118,
+        "original_return_observer_count": 391,
+        "target_points_per_candidate": 37,
+        "status": "fail"
+      },
+      "best_rear_visible_candidate": {
+        "id": "D02",
+        "x": 10.5,
+        "y": -19.75,
+        "roof_z": 4.7,
+        "top_z": 5.6,
+        "radius_m": 0.3,
+        "height_m": 0.9,
+        "rear_visible_points": 3,
+        "whole_road_visible_observers": 746,
+        "original_street_visible_observers": 248,
+        "return_visible_after_onset": 231
+      },
+      "geometry": "pass: all611 source objects unchanged (601 original +10 v003 tests); source files hashes unchanged before/after backup; final editable model readback passed",
+      "timing": "unchanged: south onset420s, alarm660s, paths/speeds/dwells unchanged; ridge+1/+2m and (629.529411765,660] window30.470588235s inherited unchanged, not rerun",
+      "natural_view_recognition": "unknown;12 natural35mm same-view renders supplied, including x150 actual-visible-ray witnesses",
+      "physical_fire_plausibility": "unknown; roof-contact/exposed-volume sanity checked, not combustion/fire-growth simulation"
+    },
+    "decisions_needed": [
+      "ChatGPT / Claude research remaining eastward visibility; no qualifying candidate within registered grid, not proof all positions impossible.",
+      "No geometry/story/constraints/timing changes authorized; original V1/V10, Allen well-scene timing and mayor extreme sensitivity remain pending."
+    ]
   }
 }
