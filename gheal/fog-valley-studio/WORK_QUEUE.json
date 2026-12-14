@@ -39,12 +39,13 @@
   "next_task": {
     "task_id": "SET-01",
     "owner": "Codex",
-    "status": "ready",
+    "status": "running",
     "base_model": "ART-01 art-01-core-exteriors-v001.blend; existing CAM-01 workspace and ART-02 shots",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "instruction_path": "gheal/fog-valley-studio/CODEX_SET_01_EPISODE1_GRAYBOXES_20261215.md",
     "scope": "Episode 1 missing exterior grayboxes first, council hall interior second, minimum remaining story interiors/state gaps third; compatible new scene file; no platform development or fine art",
-    "stop": "verified Drive backup and visual usability review before illustrations"
+    "stop": "verified Drive backup and visual usability review before illustrations",
+    "started_at": "2026-12-14T16:47:54Z"
   },
   "review_log": [
     {
