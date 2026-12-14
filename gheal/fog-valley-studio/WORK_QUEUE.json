@@ -42,10 +42,12 @@
   "next_task": {
     "task_id": "V12b-D01",
     "owner": "Codex",
-    "status": "ready",
+    "status": "running",
     "base_model": "core-v003",
     "instruction_path": "gheal/fog-valley-studio/CODEX_V12B_DIAGNOSTICS_20261214.md",
     "scope": "diagnostic only; up to 60 physically plausible south-slope proxy candidates; no changes to geometry, narrative, constraints or actor timing",
-    "stop": "report and upload once; human review before any formal change"
+    "stop": "report and upload once; human review before any formal change",
+    "constraints_blob": "5f9af06b9087ab65aa1e1e2b8409a7cfcbcf4dad",
+    "started_at": "2026-12-14T05:45:30Z"
   }
 }
