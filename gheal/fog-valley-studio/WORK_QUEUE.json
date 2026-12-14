@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "updated_date": "2026-12-14",
+  "drive_root": "https://drive.google.com/drive/folders/133Sd7t90RzuRVA3TZIpy9ZvwvVYvSztg",
+  "constraints": {
+    "version": "1.1.0",
+    "path": "gheal/fog-valley-studio/config/world_constraints.json",
+    "blob": "5f9af06b9087ab65aa1e1e2b8409a7cfcbcf4dad"
+  },
+  "current": {
+    "task_id": "core-v003",
+    "owner": "ChatGPT / Claude review",
+    "status": "needs_review",
+    "base_model": "core-v002",
+    "geometry": "601 original objects unchanged per Codex report",
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/1valPZ5VfBmkDg9Z4OvVs-MPl3XhHuAES",
+      "report": "https://docs.google.com/document/d/1cOM-LYXwPo2nMSWhCPflVi4bEplQzcxd/edit",
+      "zip": "https://drive.google.com/file/d/10_WWdxGtjY4OverZn0u2tH-oEE1M0PI3/view",
+      "receipt": "https://drive.google.com/file/d/1ib1pcO_973LGSgBpuBY0HmHyzPlv1dMq/view",
+      "bytes": 16445338,
+      "md5": "3e270228121039f43566b46d6d179e08",
+      "sha256": "4b923c859cedae4be9e91589dc3f99c913eb508b94ee2f5c3140e8dae80086c3",
+      "verification": "Drive listing and report read; checksum from Codex receipt/report, not independently downloaded and hashed by ChatGPT"
+    },
+    "results": {
+      "guard": "pass feasibility 660s",
+      "allen": "rescue and zero dwell pass; well scene timing unknown",
+      "mayor": "paired pass 43.81/56.51/75.64s; extreme +8.37s",
+      "V12": "sampled pass",
+      "V12b": "fail south slope 293 visible road samples; ridge window 30.471s",
+      "V1": "unknown recognition",
+      "V10": "unknown acoustics"
+    },
+    "next_review": [
+      "V12b south-slope proxy candidate diagnostics without geometry changes; no change to approved fire timing without Elea",
+      "Allen earliest well scene timing narrative review",
+      "Mayor extreme sensitivity acceptance review"
+    ],
+    "approval_required": "Do not lock geometry or change story/constraints; no new build authorized by queue alone"
+  },
+  "next_task": null
+}
