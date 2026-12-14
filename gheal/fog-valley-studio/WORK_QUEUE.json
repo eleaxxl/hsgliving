@@ -37,12 +37,13 @@
       "Allen earliest well scene timing narrative review",
       "Mayor extreme sensitivity acceptance review"
     ],
-    "approval_required": "Do not lock geometry or change story/constraints; no new build authorized by queue alone"
+    "approval_required": "Do not lock geometry or change story/constraints; no new build authorized by queue alone",
+    "review_status": "claude_narrative_review_done_needs_elea"
   },
   "next_task": {
     "task_id": "V12b-D01",
     "owner": "Codex",
-    "status": "ready_for_review",
+    "status": "needs_elea",
     "base_model": "core-v003",
     "instruction_path": "gheal/fog-valley-studio/CODEX_V12B_DIAGNOSTICS_20261214.md",
     "scope": "diagnostic only; up to 60 physically plausible south-slope proxy candidates; no changes to geometry, narrative, constraints or actor timing",
@@ -159,6 +160,75 @@
     "decisions_needed": [
       "ChatGPT / Claude research remaining eastward visibility; no qualifying candidate within registered grid, not proof all positions impossible.",
       "No geometry/story/constraints/timing changes authorized; original V1/V10, Allen well-scene timing and mayor extreme sensitivity remain pending."
-    ]
-  }
+    ],
+    "review_status": "claude_narrative_review_done_needs_elea"
+  },
+  "review_log": [
+    {
+      "date": "2026-12-14",
+      "reviewer": "Claude",
+      "scope": [
+        "core-v003",
+        "V12b-D01"
+      ],
+      "doc": "gheal/fog-valley-studio/research/FOG_VALLEY_FINAL_NARRATIVE_REVIEW_CLAUDE_20261214.md",
+      "inputs": {
+        "constraints_blob": "5f9af06b9087ab65aa1e1e2b8409a7cfcbcf4dad",
+        "core_v003_report": "1cOM-LYXwPo2nMSWhCPflVi4bEplQzcxd",
+        "v12b_d01_report": "1_fVzFec7oFLXbwHOrVqWBTbcCTXGiAJC",
+        "script": "gheal/fog-valley-episode-1-v5.html N JSON (58 nodes)"
+      },
+      "status_before": {
+        "next_task": "ready_for_review",
+        "current": "needs_review"
+      },
+      "test_results_changed": false,
+      "findings": {
+        "V12b_south_slope": "Not a story contradiction. Text needs the guard not to notice fire before the alarm, not zero geometric visibility. Near return segment (granary NE, x≈25 turn) already not visible; remaining visibility is far oblique (D02: 83–313 m from east gable), lamp-sized in rain/fog at night. Zero-visibility requirement was an over-strict Claude inference.",
+        "allen_well_scene": "No contradiction. All 64 paths pass shared guardroom/well nodes whose text places the well scene after the fire is subdued ('還在冒煙','麥子燒掉一大半','火滅了沒'); Allen back by 21:20 at latest.",
+        "mayor_extreme": "No contradiction. 15–90 s was Claude's estimate of the fire-scene beats; 98.37 s still fits. Hard condition should be: after guard, key pulled before appearance, gap within ~2 min."
+      },
+      "recommendations_pending_elea": [
+        "D1 V12b-A: drop whole-road zero visibility; require no visibility on near return segment (~80 m of granary east end); far oblique small glow not counted as noticing. Option (a) keep D02-type eave flame as illustration, or (b) no south-slope open flame; rear-alley neighbours notice via door-gap glow, smoke, knocking (Claude recommends b).",
+        "D2 Allen well scene: judge by text fire state; arrival before 21:20 = pass.",
+        "D3 Mayor: 15–90 s becomes advisory; hard rule after guard, key before appearance, gap ≤ ~2 min; 98.37 s pass.",
+        "D4 V1 recognition and V10 acoustics non-blocking for formal modelling.",
+        "D5 After D1–D4, close timing/visibility research; no core-v004 or further diagnostic scans needed."
+      ],
+      "not_changed": [
+        "novel",
+        "V5.1",
+        "world_constraints.json",
+        "base map",
+        "models",
+        "existing test results"
+      ]
+    }
+  ],
+  "pending_elea_decisions": [
+    {
+      "id": "D1",
+      "topic": "V12b south slope acceptance",
+      "options": [
+        "a: near-segment zero visibility, keep D02-type eave flame",
+        "b: no south-slope open flame; rear alley notices by close cues (recommended)"
+      ]
+    },
+    {
+      "id": "D2",
+      "topic": "Allen well-scene timing judged by text fire state; pass"
+    },
+    {
+      "id": "D3",
+      "topic": "Mayor 15–90 s advisory; hard rule gap ≤ ~2 min; 98.37 s pass"
+    },
+    {
+      "id": "D4",
+      "topic": "V1/V10 non-blocking"
+    },
+    {
+      "id": "D5",
+      "topic": "Close timing/visibility research; proceed to formal town modelling"
+    }
+  ]
 }
