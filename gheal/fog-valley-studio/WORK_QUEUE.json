@@ -39,13 +39,169 @@
   "next_task": {
     "task_id": "ART-01A",
     "owner": "Codex",
-    "status": "running",
+    "status": "ready_for_review",
     "base_model": "ART-01 art-01-core-exteriors-v001.blend",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "authorization": "Elea direct request in Codex: ART-01A｜外觀候選審美收斂版",
     "scope": "Four grouped aesthetic comparison boards, unified six-part style board, one high-finish core-scene preview, plain-language recommendation; no new spatial/timing tests or scene batch; preserve baseline positions, models, map, novel and V5.1.",
     "started_at": "2026-12-14T08:56:41Z",
-    "stop": "Verified Drive backup and visual review; no following task."
+    "stop": "All deliverables backed up and verified; stopped for aesthetic review; no next scene batch or following task executed.",
+    "execution": "completed",
+    "acceptance": "recommended_direction_B_pending_aesthetic_approval",
+    "finished_at": "2026-12-14T09:11:29Z",
+    "review_owner": "ChatGPT / Elea aesthetic review",
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/1cbqwkVOfKiV1i7564JGmbyRKXVgNtL6P",
+      "zip": {
+        "url": "https://drive.google.com/file/d/1MW4UFUY6izPJZ_8gFpNcwvJAxTHJCSwS/view?usp=drivesdk",
+        "id": "1MW4UFUY6izPJZ_8gFpNcwvJAxTHJCSwS",
+        "bytes": 17622151,
+        "md5": "bc93b5879442aa3429f5e90bd3428acb",
+        "sha256": "49cdce0a96338f3c0bc203c4a4c9aae844febfccdab5eb0324fff4a5a4dbf5f4",
+        "verified": true
+      },
+      "report": {
+        "url": "https://docs.google.com/document/d/1YfCoq7glMhHU-hNEzqhi9eiB79rCfKPk/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+        "id": "1YfCoq7glMhHU-hNEzqhi9eiB79rCfKPk",
+        "bytes": 6360,
+        "md5": "5aca6b18e59d7d0f9b2744e10f4088fb",
+        "sha256": "a4584cc327b6e20d236858de6f8e51efa3895d919b0c7082506afc622a950950",
+        "verified": true
+      },
+      "summary": {
+        "url": "https://drive.google.com/file/d/1Fy9V0OxEjkyL2qYr08zzSvbby-ScbmfX/view?usp=drivesdk",
+        "id": "1Fy9V0OxEjkyL2qYr08zzSvbby-ScbmfX",
+        "bytes": 6295,
+        "md5": "4e85cc6f7f75d5a1ac8f4a92ad7811bd",
+        "sha256": "caf7a42eeda6e4045cab2d852a388e44df5eaef62665ac53486324d17a75899a",
+        "verified": true
+      },
+      "receipt": {
+        "url": "https://drive.google.com/file/d/1eisjqfw-qybRrMZaQwDf6uPkcTPhXd8k/view?usp=drivesdk",
+        "id": "1eisjqfw-qybRrMZaQwDf6uPkcTPhXd8k",
+        "bytes": 46736,
+        "md5": "e2085649f1c7e92ea6da38a285195932",
+        "sha256": "025e2aef46f0ec6da0a05ec993a88a76619383f76ac46427570bc64e46b52623",
+        "verified": true
+      },
+      "overview": {
+        "url": "https://drive.google.com/file/d/1ruSHBOGHDHq5sRvdvop0mzF17uPuH1qj/view?usp=drivesdk",
+        "id": "1ruSHBOGHDHq5sRvdvop0mzF17uPuH1qj",
+        "bytes": 1356668,
+        "md5": "c77d720bdc9a2b05c5934dd06ae03ea1",
+        "sha256": "608a4c498d4753807f2929ec0ecc43be665ff619141d263c37d902385f57168c",
+        "verified": true
+      },
+      "comparison_boards": {
+        "granary": {
+          "url": "https://drive.google.com/file/d/1NAqp7Vt6eVdwNrKSMtZUo_wD0wjeEqOD/view?usp=drivesdk",
+          "id": "1NAqp7Vt6eVdwNrKSMtZUo_wD0wjeEqOD",
+          "bytes": 1064542,
+          "md5": "68fb7fdaa55661c9998f6f0b6e7123e7",
+          "sha256": "406115466ed62fd1ac200a3527dc6720dd6eb6dd4412ad8ca03dfd004d396408",
+          "verified": true
+        },
+        "guardroom_clinic": {
+          "url": "https://drive.google.com/file/d/1HWkmwQ0p-UU36-TGmu-pv-BhnCj7eZ0w/view?usp=drivesdk",
+          "id": "1HWkmwQ0p-UU36-TGmu-pv-BhnCj7eZ0w",
+          "bytes": 778508,
+          "md5": "611ec3a30f9becd724640c02eaa1561a",
+          "sha256": "8a3c234a2476758114a55916ea49ac6f5b44a4ba747b5e42d1f94276df35d8c7",
+          "verified": true
+        },
+        "council_bell_tower": {
+          "url": "https://drive.google.com/file/d/1Ei3T5CfM-OCnvjThqp0YU5AI6nvcPfLn/view?usp=drivesdk",
+          "id": "1Ei3T5CfM-OCnvjThqp0YU5AI6nvcPfLn",
+          "bytes": 709610,
+          "md5": "05af22f8a6eabc5a6ed208d6f8e7cab3",
+          "sha256": "07c5a6acb3e79b8d9b7c50a4ce2aa55cbc0afb37a3e65703770b1b06785d56e8",
+          "verified": true
+        },
+        "well_yard_street": {
+          "url": "https://drive.google.com/file/d/1SbGgoPkeJEGfKG9AYMR4Ou29HpLWKCrx/view?usp=drivesdk",
+          "id": "1SbGgoPkeJEGfKG9AYMR4Ou29HpLWKCrx",
+          "bytes": 823646,
+          "md5": "9120541f04ee43263e3aaf649adf8acc",
+          "sha256": "add945894cc150cf3b8647ac1ba869ad9060f32d2953eb8711f2095788e2ecda",
+          "verified": true
+        }
+      },
+      "unified_style_board": {
+        "url": "https://drive.google.com/file/d/1IJkhkt24eCeVrwdcsNEZntbMfb_rdMWP/view?usp=drivesdk",
+        "id": "1IJkhkt24eCeVrwdcsNEZntbMfb_rdMWP",
+        "bytes": 979274,
+        "md5": "72533d0f83526a88866c71e142e945cb",
+        "sha256": "5af74ef06292a02b82ac015dee88b8808d30eec50c26004c1d81e7a51e9060a1",
+        "verified": true
+      },
+      "high_finish_preview": {
+        "url": "https://drive.google.com/file/d/1tIlXa6gHAKBr_siLA-tSzD-oHTSNqqRd/view?usp=drivesdk",
+        "id": "1tIlXa6gHAKBr_siLA-tSzD-oHTSNqqRd",
+        "bytes": 2726733,
+        "md5": "c1eb1946819018103e236bc4b044f539",
+        "sha256": "0eedd8b17ac3dea0e9060cef4352fd1f95aee80b5733bd8bb9481a697a3895b1",
+        "verified": true
+      },
+      "recommendation": {
+        "url": "https://docs.google.com/document/d/1FxWX5bqhBHTq1LdYRU4-9ZGQtv_tSNBG/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+        "id": "1FxWX5bqhBHTq1LdYRU4-9ZGQtv_tSNBG",
+        "bytes": 901,
+        "md5": "ea737bbb25c77e34fe0124802ab0c11e",
+        "sha256": "de2469cdb1455b828368c5a0d3cb8bc401497fee0e2b75ed2affa826d4d39238",
+        "verified": true
+      },
+      "style_direction": {
+        "url": "https://drive.google.com/file/d/1LPc3vPuqVDhbnfrkh7TXiPJIhvQCNsAR/view?usp=drivesdk",
+        "id": "1LPc3vPuqVDhbnfrkh7TXiPJIhvQCNsAR",
+        "bytes": 665,
+        "md5": "f3be2f5d5bb0fa9bbf7106a7de3aaebe",
+        "sha256": "7e8ba5d6cd182c432399985d14a96c2040cbe9121db1db040f20ea8b7432c623",
+        "verified": true
+      },
+      "actual_image_prompt": {
+        "url": "https://drive.google.com/file/d/1THJHeFOoTL8ABnO8RsVauozvJJ1kEipZ/view?usp=drivesdk",
+        "id": "1THJHeFOoTL8ABnO8RsVauozvJJ1kEipZ",
+        "bytes": 2403,
+        "md5": "52c59214c0a2332490e542051673f1bd",
+        "sha256": "cb9fb56d3b4b784ea7b912dcca6acccdedea2a22e23c17fc64e7d7c6be017f5c",
+        "verified": true
+      },
+      "generation_record": {
+        "url": "https://drive.google.com/file/d/1UWKN79oDMwBRouqs5WIEYh9W0QmToMLw/view?usp=drivesdk",
+        "id": "1UWKN79oDMwBRouqs5WIEYh9W0QmToMLw",
+        "bytes": 909,
+        "md5": "ed9b78e5c2c99d240979a880c40192d3",
+        "sha256": "a5b7908f1def147583493f50a3f878fa1f9c15fcb7f91933d0cdd113a942a5a7",
+        "verified": true
+      },
+      "source_model_integrity": {
+        "url": "https://drive.google.com/file/d/1j99bNIPJY-wMBezwtxaUFvs1rBRXtzNr/view?usp=drivesdk",
+        "id": "1j99bNIPJY-wMBezwtxaUFvs1rBRXtzNr",
+        "bytes": 604,
+        "md5": "1d94a896a21e95ab39298a3caf9bbcc9",
+        "sha256": "52194ad57eb84a751c3aa5168edc5053d0bd02cdbc32827f2e7549399828a99c",
+        "verified": true
+      },
+      "verified_files": 21,
+      "verification": "All21 files present in expected Drive folder; filename,byte size,MD5,SHA256,parent metadata read back and matched local. Sealed ZIP unchanged; source models byte-identical. No raw download required."
+    },
+    "results": {
+      "comparison_groups": 4,
+      "unified_style_boards": 1,
+      "recommendation_overviews": 1,
+      "high_finish_previews": 1,
+      "same_existing_camera_night_views": 4,
+      "new_saved_models": 0,
+      "recommended_direction": "B｜冷雨暖燈・中度舊化",
+      "plain_recommendation": "以B作正式美術方向：木石瓦有年歲但仍有人維護，門口暖光有焦點，冷雨不整片染藍，濕地面保留破碎反光而非鏡面。A保留為造型與取景參照。",
+      "hero": "S02 糧倉北正門；built-in image_gen edit of ART-01 S02-night, approved S01 master as style-only reference;1672x941; one aesthetic preview, not an approved game asset or new geometry authority.",
+      "method_boundary": "Grouped boards use unchanged ART-01 images and4 same-camera night renders, not4 fully repainted finished scenes. Clinic gets a documented cool area fill for readability only in in-memory copy. No model saved. Prompt/provenance delivered.",
+      "preservation": "core-v003 and art-01-core-exteriors-v001.blend byte-identical before/after backup; source images unchanged; no baseline positions, map, novel, V5.1 or constraints changes; no timing/ray/visibility/acoustic/fire tests; no core-v004.",
+      "local_review": "review/ART-01A/"
+    },
+    "decisions_needed": [
+      "ChatGPT/Elea aesthetic approval of recommended B:medium aging,door-focused warm light,readable cool shadows,restrained rain/mist. No technical spatial decision required."
+    ]
   },
   "review_log": [
     {
