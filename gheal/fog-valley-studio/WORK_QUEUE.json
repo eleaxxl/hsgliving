@@ -39,5 +39,13 @@
     ],
     "approval_required": "Do not lock geometry or change story/constraints; no new build authorized by queue alone"
   },
-  "next_task": null
+  "next_task": {
+    "task_id": "V12b-D01",
+    "owner": "Codex",
+    "status": "ready",
+    "base_model": "core-v003",
+    "instruction_path": "gheal/fog-valley-studio/CODEX_V12B_DIAGNOSTICS_20261214.md",
+    "scope": "diagnostic only; up to 60 physically plausible south-slope proxy candidates; no changes to geometry, narrative, constraints or actor timing",
+    "stop": "report and upload once; human review before any formal change"
+  }
 }
