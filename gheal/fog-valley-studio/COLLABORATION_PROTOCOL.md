@@ -1,4 +1,4 @@
-# Fog Valley Studio｜共用工作佇列與雲端交接 v1.0
+# Fog Valley Studio｜共用工作佇列與雲端交接 v1.1
 2026-12-14｜Elea 要求不再手動搬運成果。此為協作協議，不是已安裝的自動執行服務。
 ## 唯一入口
 GitHub main：gheal/fog-valley-studio/WORK_QUEUE.json。讀取本檔、正式 config/world_constraints.json、最新 FOG_VALLEY_HANDOFF.md，再依任務指令執行。Drive 成果根：https://drive.google.com/drive/folders/133Sd7t90RzuRVA3TZIpy9ZvwvVYvSztg 。大型資產不上 GitHub，不改分享權限，不傳私人設定或金鑰。
@@ -8,3 +8,13 @@ Codex 領取 ready 任務，記錄 running、task_id、base_model、constraints_
 ChatGPT/Claude 讀取 ready_for_review 成果，審核後可在既有授權內提出並登記下一項 ready 任務；若涉及新敘事定案、正式幾何變更、核准美術、部署、付費或其他超出授權事項，設 needs_elea，集中列出必要決策。任何 fail/unknown 都不可偷偷改成 pass。既有約束 v1.1.0、原圖、正文、V5.1、601原物件保持不變。不得自行加等待、調速度、改圖文。允許測試代理位置/尺寸的候選掃描須明示只是診斷，不是改正式火勢，保留全部結果與失敗證據。
 ## 執行界線
 本協議本身不會觸發 Codex 或 Claude，也不保證 ChatGPT 持續監看。初期 Elea 只需在任一對話說「讀取工作佇列，繼續」，不再上傳檔案。若要無人值守，需另外配置本機 Codex runner 或支援的排程，限定工作目錄、授權範圍、單次任務、最大迭代次數及人工停止點；不得假裝已啟動或自行放寬安全權限。ChatGPT 的排程可檢查 GitHub/Drive 狀態並通知，不等於可直接啟動 Mac Studio Blender。
+
+
+## 給 Elea 的固定完工回報（所有後續 Codex 指令必須遵守）
+每份工作指令最後須明列本規則。任務完成、部分完成或受阻，都必須在 Codex 最終回覆用繁體中文、非技術語言給 Elea 一個短回報：
+- 這次要完成什麼、實際完成什麼（最多三句）。
+- 目前狀態：已完成且通過／已完成但待審核／部分完成／受阻。不可將執行完成等同驗收通過；若有 fail 或 unknown，用白話說明影響，不要求 Elea 判斷技術正誤。
+- Elea 現在要做什麼：通常只需複製最後一段給 ChatGPT；只有需要其親自核准或操作時，才具體列出一件事與原因。
+- 最後以獨立、可直接複製的純文字區塊「請將以下訊息傳給 ChatGPT」結尾，格式：
+  霧谷紀事｜任務：[實際 task_id]｜狀態：[實際狀態]。請讀取 GitHub WORK_QUEUE.json 及 Drive 成果，審核並安排下一步。[若登記失敗，附實際 Drive 資料夾連結或明確 blocker；若尚未上傳，明說尚未上傳。]
+不得要求 Elea 下載、重新上傳 ZIP、blend、圖像、JSON 或技術報告；如工具不可用，優先提供實際成果連結或簡短受阻訊息。所有技術細節、證據、校驗值與任務狀態照前文存 Drive/GitHub。只有 ChatGPT 判斷確實需要人工審美、敘事或正式核准時，才把必要決策集中交 Elea，不能把未驗證項目當作已通過。每份給 Codex 的指令必須提醒它遵守本段，不可只靠舊對話記憶。此規則同樣適用 Claude 研究交接。
