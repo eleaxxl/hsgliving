@@ -39,7 +39,7 @@
   "next_task": {
     "task_id": "ART-03",
     "owner": "Codex",
-    "status": "running",
+    "status": "ready_for_review",
     "instruction_source": "Elea direct request in Codex 2026-12-15: ART-03 first-episode illustration shot packages",
     "base_model": "models/episode1-sets-v001.blend; models/viewfinder-episode1-sets-v001.blend",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
@@ -51,7 +51,114 @@
       "status": "ready_for_review",
       "note": "Elea directly authorized ART03 while SET01 visual/window review remains pending; not an approval of all SET01 provisional geometry."
     },
-    "stop": "Human composition review. No AI images, addon changes, fine art, building relocation, research, core-v004, novel/map/V5.1 edits or deployment."
+    "stop": "Human composition review. No AI images, deployment, further modelling/tool development, research, core-v004 or edits to novel/map/V5.1.",
+    "execution": "completed",
+    "acceptance": "pending_human_composition_review_not_approved_illustration",
+    "completed_date": "2026-12-15",
+    "finished_at": "2026-12-14T21:59:44.514Z",
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/1ZMqUXjOkTHb_kF9QX6hrepCsW03o8NzC",
+      "index_json": {
+        "url": "https://drive.google.com/file/d/16x2ASxMieLrHaNc-7vtJZrNNrOAeDOdH/view?usp=drivesdk",
+        "id": "16x2ASxMieLrHaNc-7vtJZrNNrOAeDOdH",
+        "bytes": 81085,
+        "md5": "0cf0aade36ffd40ad646ba967ad912d4",
+        "sha256": "0f54765e5c31b7817af3c4a84757d53fe7694b117428916bc70dfafc3b6b6bf9",
+        "verified": true
+      },
+      "index": {
+        "url": "https://docs.google.com/document/d/1mDJ4QuV_XhmX_RCaTlNosS9LPIuNybO-/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+        "id": "1mDJ4QuV_XhmX_RCaTlNosS9LPIuNybO-",
+        "bytes": 28824,
+        "md5": "e273e06063be19d812567cd5fb11801f",
+        "sha256": "ed810d49d9c97797631cbe6ec956d28cf3cc66e8c7803b385de92007538ef5b9",
+        "verified": true
+      },
+      "report": {
+        "url": "https://docs.google.com/document/d/161sWkSR5U9x9GNINL-kM2-4qGvf31PDe/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+        "id": "161sWkSR5U9x9GNINL-kM2-4qGvf31PDe",
+        "bytes": 7161,
+        "md5": "1388661e971277f098abe777e3cac64a",
+        "sha256": "cad47d36f4d7f848dd03c8fd0b6c70dd452eb13d9750f34c18ac651f5048889e",
+        "verified": true
+      },
+      "summary": {
+        "url": "https://drive.google.com/file/d/18LQQxMqAmfxQFZWgxMvSFFdFIFAFRgoQ/view?usp=drivesdk",
+        "id": "18LQQxMqAmfxQFZWgxMvSFFdFIFAFRgoQ",
+        "bytes": 3836,
+        "md5": "99f5fafee475df241b52d65cd9645498",
+        "sha256": "0e677399aaf0f62e5f66d0f6d97c3e410247769e96bc35fb93f9a5f100f611d2",
+        "verified": true
+      },
+      "boards": {
+        "B1": "https://drive.google.com/file/d/1NK3zxUq38CSoj6nAz4J5d-gizbi9cd_k/view?usp=drivesdk",
+        "B2": "https://drive.google.com/file/d/1_5Hi-6R9REnkP3LKuBdw95xBGSzv201e/view?usp=drivesdk",
+        "B3": "https://drive.google.com/file/d/1qMAePSqAJ9Nrdi11uH53gkHQKyfiTqq7/view?usp=drivesdk",
+        "B4": "https://drive.google.com/file/d/1Re3PmgipFoNl2bfT3eNcmBRmtDzvHnum/view?usp=drivesdk"
+      },
+      "window_check": "https://drive.google.com/file/d/1uHTpEGHfnMn_iCTK_oA1OTCHSRFvOXqx/view?usp=drivesdk",
+      "receipt": {
+        "url": "https://drive.google.com/file/d/137mIlYdHWOU2vadl017_0dmmiytYFfjQ/view?usp=drivesdk",
+        "bytes": 115822,
+        "md5": "5feb7289a0703326b6c4482a5096d974",
+        "sha256": "2a019f99eda01f0da84e488576faa305aaf66177df9f0d9a59e99b9b339a923a",
+        "verified": true
+      },
+      "administrative_verification": {
+        "bytes": 2543,
+        "md5": "7e0eda47df546bb040d14d57eea545b7",
+        "sha256": "e8e3836c5d5c5a97f7ba393ca33d3e4f40a8b8616171574d71b1c8aef0a7f5cf",
+        "id": "105g2FEcvOAMLK8wfmTUc8ql7AG2YKwl5",
+        "url": "https://drive.google.com/file/d/105g2FEcvOAMLK8wfmTUc8ql7AG2YKwl5/view?usp=drivesdk",
+        "verified": true
+      },
+      "verified_files": 209,
+      "verified_folder_parent_chains": 26,
+      "verification": "203 main payloads/boards/per-shot receipts + root receipt + four final documents + administrative verification =209 files; metadata name,bytes,MD5,SHA256,parent readback matches local; 26 folder parent chains checked. staging.blend is within each complete standalone shot ZIP; images and JSON are directly accessible."
+    },
+    "results": {
+      "narrative_scenes": 14,
+      "primary_views": 21,
+      "inspection_views": 1,
+      "batch_counts": {
+        "B1": 6,
+        "B2": 6,
+        "B3": 4,
+        "B4": 5
+      },
+      "historical_versions_retained": 11,
+      "protected_source_files": 78,
+      "source_objects_preserved": 3010,
+      "source_protection": "All78 source file bytes/MD5/SHA256 unchanged; all3010 source meshes/local transforms/parents/cameras unchanged; independent ART03 copies only.",
+      "actual_staging_reopens": 21,
+      "camera_matrix_max_error": 0,
+      "rendering": "Real Blender4.5.17LTS GUI/bpy, neutral Workbench1920x1080, no AI images.",
+      "native_mcp": "No module named blender_mcp.config; existing GUI/bpy used, no addon repair or tool development.",
+      "narrative_time": "Use index narrative_time, stage and README; legacy scene.mood is neutral display setup, not story time.",
+      "preservation": "Novel/map/V5.1, source SET01, original cameras/user cards unchanged; S01/S02/S04 official illustrations unchanged; ART02 S03/S05 held; SET01 review history preserved."
+    },
+    "issues": [
+      {
+        "id": "HALL_WINDOW_SILL",
+        "status": "needs_human_review",
+        "detail": "Original closed blind south window preserved; sill surface~1.10m vs proxy hip~1.04m causes slight pose intersection. Adjust actor only if approved; no wall cuts/window relocation."
+      },
+      {
+        "id": "H01_COVERAGE",
+        "status": "needs_composition_review",
+        "detail": "Entrance-forward H01 cannot show south sill behind camera; H04/H06 companion views supplied; no perspective fusion."
+      },
+      {
+        "id": "H05_DOOR_FRAME",
+        "status": "needs_composition_review",
+        "detail": "Original doorway camera retained; frame restricts view of destroyed roof. S06 provides full exterior context."
+      },
+      {
+        "id": "UI_BOUNDARY",
+        "status": "needs_composition_review",
+        "detail": "Right36% UI mask can overlap some roles; per-shot flags and clean/UI pairs supplied. No mask baked into clean images."
+      }
+    ]
   },
   "review_log": [
     {
@@ -1352,6 +1459,130 @@
         }
       ],
       "stop": "Human visual usability review only. No AI illustration, CAM02, episode2, fine art, novel/V5.1 edits or core-v004."
+    },
+    {
+      "task_id": "ART-03",
+      "owner": "Codex",
+      "status": "ready_for_review",
+      "instruction_source": "Elea direct request in Codex 2026-12-15: ART-03 first-episode illustration shot packages",
+      "base_model": "models/episode1-sets-v001.blend; models/viewfinder-episode1-sets-v001.blend",
+      "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
+      "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
+      "started_at": "2026-12-14T21:10:36.030Z",
+      "scope": "Four continuous batches: hall H01-H05 + closed-window/sill check; S06-S08 including night borrowing state; S09-S10 including environment/closeup and story props; S12-S15 with mayor exterior/interior. Real Blender cameras, simple poses/props, clean Workbench 1920x1080, per-shot complete versioned package, grouped boards/index, verified Drive backup. Preserve all original assets.",
+      "prior_task_review_status": {
+        "task_id": "SET-01",
+        "status": "ready_for_review",
+        "note": "Elea directly authorized ART03 while SET01 visual/window review remains pending; not an approval of all SET01 provisional geometry."
+      },
+      "stop": "Human composition review. No AI images, deployment, further modelling/tool development, research, core-v004 or edits to novel/map/V5.1.",
+      "execution": "completed",
+      "acceptance": "pending_human_composition_review_not_approved_illustration",
+      "completed_date": "2026-12-15",
+      "finished_at": "2026-12-14T21:59:44.514Z",
+      "artifacts": {
+        "folder": "https://drive.google.com/drive/folders/1ZMqUXjOkTHb_kF9QX6hrepCsW03o8NzC",
+        "index_json": {
+          "url": "https://drive.google.com/file/d/16x2ASxMieLrHaNc-7vtJZrNNrOAeDOdH/view?usp=drivesdk",
+          "id": "16x2ASxMieLrHaNc-7vtJZrNNrOAeDOdH",
+          "bytes": 81085,
+          "md5": "0cf0aade36ffd40ad646ba967ad912d4",
+          "sha256": "0f54765e5c31b7817af3c4a84757d53fe7694b117428916bc70dfafc3b6b6bf9",
+          "verified": true
+        },
+        "index": {
+          "url": "https://docs.google.com/document/d/1mDJ4QuV_XhmX_RCaTlNosS9LPIuNybO-/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+          "id": "1mDJ4QuV_XhmX_RCaTlNosS9LPIuNybO-",
+          "bytes": 28824,
+          "md5": "e273e06063be19d812567cd5fb11801f",
+          "sha256": "ed810d49d9c97797631cbe6ec956d28cf3cc66e8c7803b385de92007538ef5b9",
+          "verified": true
+        },
+        "report": {
+          "url": "https://docs.google.com/document/d/161sWkSR5U9x9GNINL-kM2-4qGvf31PDe/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+          "id": "161sWkSR5U9x9GNINL-kM2-4qGvf31PDe",
+          "bytes": 7161,
+          "md5": "1388661e971277f098abe777e3cac64a",
+          "sha256": "cad47d36f4d7f848dd03c8fd0b6c70dd452eb13d9750f34c18ac651f5048889e",
+          "verified": true
+        },
+        "summary": {
+          "url": "https://drive.google.com/file/d/18LQQxMqAmfxQFZWgxMvSFFdFIFAFRgoQ/view?usp=drivesdk",
+          "id": "18LQQxMqAmfxQFZWgxMvSFFdFIFAFRgoQ",
+          "bytes": 3836,
+          "md5": "99f5fafee475df241b52d65cd9645498",
+          "sha256": "0e677399aaf0f62e5f66d0f6d97c3e410247769e96bc35fb93f9a5f100f611d2",
+          "verified": true
+        },
+        "boards": {
+          "B1": "https://drive.google.com/file/d/1NK3zxUq38CSoj6nAz4J5d-gizbi9cd_k/view?usp=drivesdk",
+          "B2": "https://drive.google.com/file/d/1_5Hi-6R9REnkP3LKuBdw95xBGSzv201e/view?usp=drivesdk",
+          "B3": "https://drive.google.com/file/d/1qMAePSqAJ9Nrdi11uH53gkHQKyfiTqq7/view?usp=drivesdk",
+          "B4": "https://drive.google.com/file/d/1Re3PmgipFoNl2bfT3eNcmBRmtDzvHnum/view?usp=drivesdk"
+        },
+        "window_check": "https://drive.google.com/file/d/1uHTpEGHfnMn_iCTK_oA1OTCHSRFvOXqx/view?usp=drivesdk",
+        "receipt": {
+          "url": "https://drive.google.com/file/d/137mIlYdHWOU2vadl017_0dmmiytYFfjQ/view?usp=drivesdk",
+          "bytes": 115822,
+          "md5": "5feb7289a0703326b6c4482a5096d974",
+          "sha256": "2a019f99eda01f0da84e488576faa305aaf66177df9f0d9a59e99b9b339a923a",
+          "verified": true
+        },
+        "administrative_verification": {
+          "bytes": 2543,
+          "md5": "7e0eda47df546bb040d14d57eea545b7",
+          "sha256": "e8e3836c5d5c5a97f7ba393ca33d3e4f40a8b8616171574d71b1c8aef0a7f5cf",
+          "id": "105g2FEcvOAMLK8wfmTUc8ql7AG2YKwl5",
+          "url": "https://drive.google.com/file/d/105g2FEcvOAMLK8wfmTUc8ql7AG2YKwl5/view?usp=drivesdk",
+          "verified": true
+        },
+        "verified_files": 209,
+        "verified_folder_parent_chains": 26,
+        "verification": "203 main payloads/boards/per-shot receipts + root receipt + four final documents + administrative verification =209 files; metadata name,bytes,MD5,SHA256,parent readback matches local; 26 folder parent chains checked. staging.blend is within each complete standalone shot ZIP; images and JSON are directly accessible."
+      },
+      "results": {
+        "narrative_scenes": 14,
+        "primary_views": 21,
+        "inspection_views": 1,
+        "batch_counts": {
+          "B1": 6,
+          "B2": 6,
+          "B3": 4,
+          "B4": 5
+        },
+        "historical_versions_retained": 11,
+        "protected_source_files": 78,
+        "source_objects_preserved": 3010,
+        "source_protection": "All78 source file bytes/MD5/SHA256 unchanged; all3010 source meshes/local transforms/parents/cameras unchanged; independent ART03 copies only.",
+        "actual_staging_reopens": 21,
+        "camera_matrix_max_error": 0,
+        "rendering": "Real Blender4.5.17LTS GUI/bpy, neutral Workbench1920x1080, no AI images.",
+        "native_mcp": "No module named blender_mcp.config; existing GUI/bpy used, no addon repair or tool development.",
+        "narrative_time": "Use index narrative_time, stage and README; legacy scene.mood is neutral display setup, not story time.",
+        "preservation": "Novel/map/V5.1, source SET01, original cameras/user cards unchanged; S01/S02/S04 official illustrations unchanged; ART02 S03/S05 held; SET01 review history preserved."
+      },
+      "issues": [
+        {
+          "id": "HALL_WINDOW_SILL",
+          "status": "needs_human_review",
+          "detail": "Original closed blind south window preserved; sill surface~1.10m vs proxy hip~1.04m causes slight pose intersection. Adjust actor only if approved; no wall cuts/window relocation."
+        },
+        {
+          "id": "H01_COVERAGE",
+          "status": "needs_composition_review",
+          "detail": "Entrance-forward H01 cannot show south sill behind camera; H04/H06 companion views supplied; no perspective fusion."
+        },
+        {
+          "id": "H05_DOOR_FRAME",
+          "status": "needs_composition_review",
+          "detail": "Original doorway camera retained; frame restricts view of destroyed roof. S06 provides full exterior context."
+        },
+        {
+          "id": "UI_BOUNDARY",
+          "status": "needs_composition_review",
+          "detail": "Right36% UI mask can overlap some roles; per-shot flags and clean/UI pairs supplied. No mask baked into clean images."
+        }
+      ]
     }
   ],
   "art_direction": {
