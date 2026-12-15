@@ -39,37 +39,195 @@
   "next_task": {
     "task_id": "ART-03D",
     "owner": "Elea director / Codex staging assistant",
-    "status": "awaiting_director_camera_selection",
-    "execution": "H01 scene prepared; interactive director selection pending",
+    "status": "trial_handoff_ready_awaiting_chatgpt_test",
+    "execution": "H01 selected by Elea; real-camera gray v001 rendered; single trial handoff authorized; verified Drive package ready",
     "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
     "scope": "One shot at a time; H01 only. Elea directs real camera/actors, Codex renders gray preview after selection, explicit approval required before locked package/Drive handoff. Do not start H02.",
     "started_at": "2026-12-15T07:18:52.772Z",
     "current_scene": "H01｜議事廳全景",
     "story_node": "hall",
-    "current_step": 3,
-    "director_approval": null,
+    "current_step": 7,
+    "director_approval": {
+      "status": "trial_only_not_final_approval",
+      "record": "https://drive.google.com/file/d/1rSbGhQuDMXLg-23dg0Ls0HInpI2A_hNh/view?usp=drivesdk"
+    },
     "approved_shots": [],
     "approved_preview": null,
-    "preview_rendered": false,
+    "preview_rendered": true,
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
     "base_model": "models/episode1-sets-v001.blend",
     "source_staging": "review/ART-03/shots/H01-v001/staging.blend",
     "source_camera": "ART03_H01",
     "working_camera": "ART03D_H01_導演調整_v001",
-    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H01-director-20261215-151207/H01-director-work-v003.blend",
+    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H01-director-20261215-151207/H01-director-work-v004.blend",
     "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H01-director-20261215-151207/backup/",
     "checks": {
       "protected_files_unchanged": 102,
       "entities_retained": 33,
-      "source_camera": "preserved; duplicate camera initially identical; no director adjustment yet",
+      "source_camera": "Original H01 preserved. Elea adjusted duplicate to actual24mm camera; frozen preview/staging copied unchanged for trial.",
       "viewfinder": "existing V0.1.1 working via live bpy despite addon status config-module error; no tool code changes",
-      "window": "original closed south panels and sitting sills retained at original positions; behind entrance-forward camera; not forcibly moved into shot"
+      "window": "original closed south panels and sitting sills retained at original positions; behind entrance-forward camera; not forcibly moved into shot",
+      "trial_preview": "Rendered 1920x1080; actual Elea camera, no UI/labels, no AI"
     },
-    "cloud_status": "not_uploaded_preparation_only; approved package not yet created; existing ART03 backup unchanged",
+    "cloud_status": "verified16_files_trial_package",
     "prior_art03": "14 scenes/21 candidate views remain archived, not director-approved; prior completed task record preserved",
     "art_status": "Existing H01/H02 illustrations held for watercolor/style continuity only; not final composition restrictions or approved masters. S01/S02/S04 and ART02 held status unchanged.",
-    "stop": "Await Elea interaction. After camera selection render one versioned gray preview and ask for explicit approval. No fake approval, H02, batch finishing, AI images, final art, addon work, geometry/story/game/map edits, research or core-v004."
+    "stop": "Await ChatGPT test and Elea workflow/art review. No H02, deployment or final approval claim. Codex generated no AI image.",
+    "trial_preview": "https://drive.google.com/file/d/1wY9hlBpQjR47F_fthGdIiSJ2n0xNb590/view?usp=drivesdk",
+    "trial_handoffs": [
+      {
+        "task_id": "ART-03D",
+        "scene_id": "H01",
+        "shot_id": "ART03D-H01-trial-v001",
+        "status": "trial_handoff_ready_awaiting_chatgpt_test",
+        "authorization": {
+          "by": "Elea",
+          "comment_verbatim": "先把這張交給ＧＰＴ，我們先試做一次這樣的流程，看行不行得通",
+          "scope": "One workflow trial using exact H01-preview-gray-v001; not final composition/art approval",
+          "recorded_at": "2026-12-15T07:32:04.748Z",
+          "final_composition_approved": false,
+          "final_illustration_approved": false
+        },
+        "preview_version": "H01-preview-gray-v001.png",
+        "artifacts": {
+          "folder": "https://drive.google.com/drive/folders/1b9eeP0J9nEC3EjlsInhiTYpBqtrPCzHC",
+          "preview": {
+            "id": "1wY9hlBpQjR47F_fthGdIiSJ2n0xNb590",
+            "url": "https://drive.google.com/file/d/1wY9hlBpQjR47F_fthGdIiSJ2n0xNb590/view?usp=drivesdk",
+            "bytes": 1825636,
+            "md5": "7520cb8f11b58a76b187ea9eba5de8d0",
+            "sha256": "1d35eb913872d2d18c0d02ba2660bb33a6ee1e0f8f12612b72247fe5054e3ae7",
+            "verified": true
+          },
+          "clean": {
+            "id": "1Q24oStWGxtf0G2uhjZByZBUBACbe1lGR",
+            "url": "https://drive.google.com/file/d/1Q24oStWGxtf0G2uhjZByZBUBACbe1lGR/view?usp=drivesdk",
+            "bytes": 1825636,
+            "md5": "7520cb8f11b58a76b187ea9eba5de8d0",
+            "sha256": "1d35eb913872d2d18c0d02ba2660bb33a6ee1e0f8f12612b72247fe5054e3ae7",
+            "verified": true
+          },
+          "composition_reference": {
+            "id": "15qfG1WDncGANXD9YLClcTTUOxFVlJNlN",
+            "url": "https://drive.google.com/file/d/15qfG1WDncGANXD9YLClcTTUOxFVlJNlN/view?usp=drivesdk",
+            "bytes": 1594385,
+            "md5": "ed78595a0a762463b74a02e8d67642e9",
+            "sha256": "e8ad8d40836bbec41fc73f9cfa19e3682772095bfe5b70a1c91c85299d4dd071",
+            "verified": true
+          },
+          "camera_map": {
+            "id": "1ANzPCBrJyXsF_QNKoNL_yZNeam8GR9kG",
+            "url": "https://drive.google.com/file/d/1ANzPCBrJyXsF_QNKoNL_yZNeam8GR9kG/view?usp=drivesdk",
+            "bytes": 1771365,
+            "md5": "24329586f17e130d48bfb616be0436ed",
+            "sha256": "fa1b4ea835c7680740db066d8d3dbf2b44c7b6ae27514c4ce93557ca10f06ba7",
+            "verified": true
+          },
+          "ui_preview": {
+            "id": "1qMMmzUhqZXkzUSiz5DDblf7rCrcAhqma",
+            "url": "https://drive.google.com/file/d/1qMMmzUhqZXkzUSiz5DDblf7rCrcAhqma/view?usp=drivesdk",
+            "bytes": 1347998,
+            "md5": "42dc4a7f6bf24bd90f2a43fdcfd9e008",
+            "sha256": "63fffbf57f1fac7c629667caa07eedd3e47c842c731268b5e3ed4ae7f0ab2f7e",
+            "verified": true
+          },
+          "scene_json": {
+            "id": "13RSrdyZTFudJpxhJE7WLUggBRzX5lcef",
+            "url": "https://drive.google.com/file/d/13RSrdyZTFudJpxhJE7WLUggBRzX5lcef/view?usp=drivesdk",
+            "bytes": 1497228,
+            "md5": "1c56752696076cd208bac13cc6ef5c27",
+            "sha256": "2783ea366e5ff262d2f9ceae89394d61850efaf5453adcb4269dc8a32b064476",
+            "verified": true
+          },
+          "director_authorization": {
+            "id": "1rSbGhQuDMXLg-23dg0Ls0HInpI2A_hNh",
+            "url": "https://drive.google.com/file/d/1rSbGhQuDMXLg-23dg0Ls0HInpI2A_hNh/view?usp=drivesdk",
+            "bytes": 1519,
+            "md5": "22703d2956d4b4e274aae4be5e4f2300",
+            "sha256": "b249ed7c839d87f429b85c6fc016d864a070b3540adae88586ee718fb846adcc",
+            "verified": true
+          },
+          "readme": {
+            "id": "1raMdHTcJiJXbi6N2vIOnZv6nhpV13HaY",
+            "url": "https://docs.google.com/document/d/1raMdHTcJiJXbi6N2vIOnZv6nhpV13HaY/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "bytes": 3095,
+            "md5": "0e07cbd7c4cccd198967c8477f6eb00a",
+            "sha256": "fcf890bacc1aab25c24e3ea084b38afa7532822fb394812b248b1252e2d5555d",
+            "verified": true
+          },
+          "staging": {
+            "id": "1xZHsRMYLH1083mhiJDkK2TGz_V7_vfir",
+            "url": "https://drive.google.com/file/d/1xZHsRMYLH1083mhiJDkK2TGz_V7_vfir/view?usp=drivesdk",
+            "bytes": 39317154,
+            "md5": "31b31e9cb82e2ae2be474d0e1aa62857",
+            "sha256": "45f9dd5d2c4deff56981a0b1079ef342b5243f4b77ace72006f6e2cff3c19fd0",
+            "verified": true
+          },
+          "zip": {
+            "id": "1_4xcQxpb4t4NCraa65Zt_ovM36vt-QSv",
+            "url": "https://drive.google.com/file/d/1_4xcQxpb4t4NCraa65Zt_ovM36vt-QSv/view?usp=drivesdk",
+            "bytes": 14688971,
+            "md5": "9e43389ffce61c88ad4dcedc69798958",
+            "sha256": "fa3d6b47b150213b8ac7eee969e508c8296989b42f5a122068fc2d74ce8318b5",
+            "verified": true
+          },
+          "manifest": {
+            "id": "1QL7xE6WXCAmqIRZnGYmEAnZj2QUHFL_B",
+            "url": "https://drive.google.com/file/d/1QL7xE6WXCAmqIRZnGYmEAnZj2QUHFL_B/view?usp=drivesdk",
+            "bytes": 2820,
+            "md5": "67010f1dd40796f7e275e33e93206bf0",
+            "sha256": "d80435ba7ef659efa034e1d907feecaaee2407325dbfa317608b344c4dbe7a6e",
+            "verified": true
+          },
+          "summary": {
+            "id": "18TTHt1of9vR3kXGKfjZzvwxCKMZFbgyL",
+            "url": "https://drive.google.com/file/d/18TTHt1of9vR3kXGKfjZzvwxCKMZFbgyL/view?usp=drivesdk",
+            "bytes": 1054,
+            "md5": "7fe8af5928be9a922a4bece1d280c3f4",
+            "sha256": "aaa6b4a0ba800b428f1416b526cb2f7b615e66a746a53f3e2ca0bde2bfeccc69",
+            "verified": true
+          },
+          "receipt": {
+            "id": "1lH4SkbWzwBkUr0bQrY7sIh4sg0rgc02Y",
+            "url": "https://drive.google.com/file/d/1lH4SkbWzwBkUr0bQrY7sIh4sg0rgc02Y/view?usp=drivesdk",
+            "bytes": 5547,
+            "md5": "a0d117daa964b0d442de1b4d5101b025",
+            "sha256": "f2bd33cb5e27fb3399a105a2edf54dab769b37dc3f2897d69e82d4f73e704b79",
+            "verified": true
+          },
+          "report": {
+            "bytes": 4000,
+            "md5": "35e3046562579538d8d27c05f841d7a8",
+            "sha256": "27b1bfa2f275679444a7c3e99fcb358ec099d44fb53553d1f06dcf63746c69b9",
+            "id": "1AQ7Mf2rjnMnpqvZ2dt0J-f8p_SQ1NxU_",
+            "url": "https://docs.google.com/document/d/1AQ7Mf2rjnMnpqvZ2dt0J-f8p_SQ1NxU_/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "verified": true
+          },
+          "verified_files": 16,
+          "verification": "All14 main files plus receipt plus final report verified by Drive name,bytes,MD5,SHA256,parent readback; folder parent10 verified; complete ZIP excludes hidden/AppleDouble; no sharing changes."
+        },
+        "camera": {
+          "position_m": [
+            -7.559999942779541,
+            17.770000457763672,
+            1.3300000429153442
+          ],
+          "lens_mm": 24,
+          "shift": [
+            0.05999999865889549,
+            0
+          ],
+          "preview_sha256": "1d35eb913872d2d18c0d02ba2660bb33a6ee1e0f8f12612b72247fe5054e3ae7",
+          "staging_sha256": "45f9dd5d2c4deff56981a0b1079ef342b5243f4b77ace72006f6e2cff3c19fd0",
+          "source": "Elea actual live camera; captured and frozen v004; not re-composed by Codex"
+        },
+        "source_protection": "All102 protected source files bytes/MD5/SHA256 unchanged; existing source assets and source camera retained. Trial preview and staging copied byte-identically, no camera/actor rearrangement by Codex.",
+        "required_chatgpt_action": "Read exact preview,sceneJSON,annotation,map,authorization and fixed reference links; produce one classical watercolor B-style candidate faithful to camera/furniture/actor occlusion; no geometry redesign or people moved into frame.",
+        "stop": "Await ChatGPT test and Elea workflow/art review. No H02, deployment or final approval claim. Codex generated no AI image.",
+        "cross_chat_delivery": "Drive package ready and handoff text supplied to Elea; no message automatically sent into another ChatGPT conversation."
+      }
+    ]
   },
   "review_log": [
     {
