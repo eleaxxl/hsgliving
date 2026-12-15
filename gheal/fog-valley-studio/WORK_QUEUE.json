@@ -39,17 +39,41 @@
   "next_task": {
     "task_id": "ART-03D",
     "owner": "Elea director / Codex staging assistant",
-    "status": "awaiting_explicit_director_preview_approval",
-    "execution": "Elea selected H02 camera; live state backed up and saved independently; real1920x1080 gray preview v001 produced unchanged; await actual-preview approval before handoff",
+    "status": "composition_approved_handoff_ready",
+    "execution": "H02 gray v001 explicitly approved by Elea; frozen exact-preview package backed up and verified; ready for ChatGPT illustration",
     "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
     "scope": "One shot at a time; H01 only. Elea directs real camera/actors, Codex renders gray preview after selection, explicit approval required before locked package/Drive handoff. Do not start H02.",
     "started_at": "2026-12-15T07:18:52.772Z",
     "current_scene": "H02｜鎮長宣布五天糧食",
     "story_node": "hall",
-    "current_step": 5,
-    "director_approval": null,
-    "approved_shots": [],
-    "approved_preview": null,
+    "current_step": 7,
+    "director_approval": {
+      "by": "Elea",
+      "comment_verbatim": "確定",
+      "context": "Explicit confirmation after displayed H02-preview-gray-v001.png and approval question",
+      "preview_version": "H02-preview-gray-v001.png",
+      "preview_sha256": "6300d8f085bf44475c7b218a0b5d57ebed840fee31f8b9ba2bbfb5510f4855f3",
+      "record": {
+        "id": "1esn2zIbTnnUWL_TXB8uOVl_ddwX4cq7Y",
+        "url": "https://drive.google.com/file/d/1esn2zIbTnnUWL_TXB8uOVl_ddwX4cq7Y/view?usp=drivesdk",
+        "bytes": 1551,
+        "md5": "615aa09b601ce21e6d22415f2c097d2f",
+        "sha256": "7f9ca1472f1cbae48cb5929098c2a0f31cb846a8d99f9423f92d6977bae4812b",
+        "verified": true
+      },
+      "final_composition_approved": true,
+      "final_illustration_approved": false
+    },
+    "approved_shots": [
+      {
+        "scene_id": "H02",
+        "shot_id": "ART03D-H02-v001",
+        "preview": "https://drive.google.com/file/d/184_tAZTD1ZJZfE-5Zpp6nzEMtogsas-d/view?usp=drivesdk",
+        "approval_record": "https://drive.google.com/file/d/1esn2zIbTnnUWL_TXB8uOVl_ddwX4cq7Y/view?usp=drivesdk",
+        "status": "composition_approved_illustration_pending"
+      }
+    ],
+    "approved_preview": "https://drive.google.com/file/d/184_tAZTD1ZJZfE-5Zpp6nzEMtogsas-d/view?usp=drivesdk",
     "preview_rendered": true,
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
@@ -67,10 +91,10 @@
       "window": "original closed south panels and sitting sills retained at original positions; behind entrance-forward camera; not forcibly moved into shot",
       "trial_preview": "Rendered 1920x1080; actual Elea camera, no UI/labels, no AI"
     },
-    "cloud_status": "H02_not_uploaded_pending_preview_approval; H01_trial_verified_history_retained",
+    "cloud_status": "H02_verified16_files; H01_trial_history_retained",
     "prior_art03": "14 scenes/21 candidate views remain archived, not director-approved; prior completed task record preserved",
     "art_status": "Existing H01/H02 illustrations held for watercolor/style continuity only; not final composition restrictions or approved masters. S01/S02/S04 and ART02 held status unchanged.",
-    "stop": "Show H02 actual gray preview and wait for Elea explicit confirmation; then prepare locked handoff. H01 single-trial permission is not blanket final approval. No H03 or AI images.",
+    "stop": "H02 handoff complete; await ChatGPT illustration and Elea art review. No H03, deployment, AI image by Codex or further task.",
     "trial_handoffs": [
       {
         "task_id": "ART-03D",
@@ -244,9 +268,176 @@
         0.05999999865889549,
         0
       ],
-      "director_approval": null,
-      "cloud_status": "not_uploaded_pending_explicit_preview_approval"
-    }
+      "director_approval": "Elea: 確定",
+      "cloud_status": "verified",
+      "status": "composition_approved",
+      "url": "https://drive.google.com/file/d/184_tAZTD1ZJZfE-5Zpp6nzEMtogsas-d/view?usp=drivesdk"
+    },
+    "approved_handoffs": [
+      {
+        "task_id": "ART-03D",
+        "scene_id": "H02",
+        "scene_name": "鎮長宣布五天糧食",
+        "shot_id": "ART03D-H02-v001",
+        "status": "composition_approved_handoff_ready",
+        "director_approval": {
+          "by": "Elea",
+          "comment_verbatim": "確定",
+          "context": "Explicit confirmation after displayed H02-preview-gray-v001.png and approval question",
+          "preview_version": "H02-preview-gray-v001.png",
+          "preview_sha256": "6300d8f085bf44475c7b218a0b5d57ebed840fee31f8b9ba2bbfb5510f4855f3",
+          "record": {
+            "id": "1esn2zIbTnnUWL_TXB8uOVl_ddwX4cq7Y",
+            "url": "https://drive.google.com/file/d/1esn2zIbTnnUWL_TXB8uOVl_ddwX4cq7Y/view?usp=drivesdk",
+            "bytes": 1551,
+            "md5": "615aa09b601ce21e6d22415f2c097d2f",
+            "sha256": "7f9ca1472f1cbae48cb5929098c2a0f31cb846a8d99f9423f92d6977bae4812b",
+            "verified": true
+          },
+          "final_composition_approved": true,
+          "final_illustration_approved": false
+        },
+        "artifacts": {
+          "folder": "https://drive.google.com/drive/folders/14Bknf5wxteS68XqAK1dgNF8P6RWAxt9n",
+          "approved_preview": {
+            "id": "184_tAZTD1ZJZfE-5Zpp6nzEMtogsas-d",
+            "url": "https://drive.google.com/file/d/184_tAZTD1ZJZfE-5Zpp6nzEMtogsas-d/view?usp=drivesdk",
+            "bytes": 1694788,
+            "md5": "782719ff24478ec6c8b50edfff412782",
+            "sha256": "6300d8f085bf44475c7b218a0b5d57ebed840fee31f8b9ba2bbfb5510f4855f3",
+            "verified": true
+          },
+          "clean": {
+            "id": "1aWoocLS02NL6Q9XHHXSK3GGtqXsk6Lm8",
+            "url": "https://drive.google.com/file/d/1aWoocLS02NL6Q9XHHXSK3GGtqXsk6Lm8/view?usp=drivesdk",
+            "bytes": 1694788,
+            "md5": "782719ff24478ec6c8b50edfff412782",
+            "sha256": "6300d8f085bf44475c7b218a0b5d57ebed840fee31f8b9ba2bbfb5510f4855f3",
+            "verified": true
+          },
+          "composition_reference": {
+            "id": "1gBWu0kYKlDbT33cwRVAablt0POWax1WJ",
+            "url": "https://drive.google.com/file/d/1gBWu0kYKlDbT33cwRVAablt0POWax1WJ/view?usp=drivesdk",
+            "bytes": 1423897,
+            "md5": "84d0643c85bda2eee3ea83bf6745c2c9",
+            "sha256": "1ddca97ad3078e31a02260cbb7b11767e94788a263dac704d2c18b3ab638400f",
+            "verified": true
+          },
+          "camera_map": {
+            "id": "1QSfal2ZwJP_KeLqLlkMu92D-h3EVqoaL",
+            "url": "https://drive.google.com/file/d/1QSfal2ZwJP_KeLqLlkMu92D-h3EVqoaL/view?usp=drivesdk",
+            "bytes": 1622886,
+            "md5": "a425b990c859292bcfbf6ae60fe0e1e9",
+            "sha256": "7f15a9e8caaffdd7ff80d08e41072c001cff8f0c8a22c295d81f04df819b8f33",
+            "verified": true
+          },
+          "ui_preview": {
+            "id": "1d-G4jb9fCmuJaxtt4V4whyyowj2NKpb2",
+            "url": "https://drive.google.com/file/d/1d-G4jb9fCmuJaxtt4V4whyyowj2NKpb2/view?usp=drivesdk",
+            "bytes": 1330367,
+            "md5": "123d91e21362f408e798d4f1fe4c9b76",
+            "sha256": "6fbc20a73dcd5e71a866921e9b3a37b49dce17c119487f83cfa860267b892277",
+            "verified": true
+          },
+          "scene_json": {
+            "id": "1oqmL__FoW2AgXYY163--bz3YmYRNFzm4",
+            "url": "https://drive.google.com/file/d/1oqmL__FoW2AgXYY163--bz3YmYRNFzm4/view?usp=drivesdk",
+            "bytes": 1498398,
+            "md5": "0b2e4f1c2780d716ff452c0e1e402534",
+            "sha256": "789f4456681298be6c51eeeaa5e3c0df61c07ca770b3333b1f91b8f1fba9f781",
+            "verified": true
+          },
+          "readme": {
+            "id": "1r8Pgq7L0qGQTc2Pxx91jcDwUTzj42tFU",
+            "url": "https://docs.google.com/document/d/1r8Pgq7L0qGQTc2Pxx91jcDwUTzj42tFU/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "bytes": 3503,
+            "md5": "46c393d162b9998ee22dd1a8e10eaf6e",
+            "sha256": "4d29c7606c24ac6779ac718cd3c69b59fb3313c0834022ef4807bf4c59008607",
+            "verified": true
+          },
+          "staging": {
+            "id": "1QzSH56uPAIymVU1yiiw2Cmt7JHke93rk",
+            "url": "https://drive.google.com/file/d/1QzSH56uPAIymVU1yiiw2Cmt7JHke93rk/view?usp=drivesdk",
+            "bytes": 39327047,
+            "md5": "d10eec2864cef1c9f0cef8a1a6b2d151",
+            "sha256": "603c328a62bb27b2742fc9a2576636cdfb6d587369085ec0a52103c203d37bbe",
+            "verified": true
+          },
+          "zip": {
+            "id": "1IPDzok7tA6IuYlViGBmPBZr1QLsPIQXQ",
+            "url": "https://drive.google.com/file/d/1IPDzok7tA6IuYlViGBmPBZr1QLsPIQXQ/view?usp=drivesdk",
+            "bytes": 13969346,
+            "md5": "354b12d0e750034e7bbacb62edf2eb34",
+            "sha256": "aa86bc1cdf75225aa1b6cee020e2c517b4bcd6d39e0cc6664855d0b78d2ce06c",
+            "verified": true
+          },
+          "manifest": {
+            "id": "1iCtZtm74B2hhagwmLnwNrzll9o52uVzb",
+            "url": "https://drive.google.com/file/d/1iCtZtm74B2hhagwmLnwNrzll9o52uVzb/view?usp=drivesdk",
+            "bytes": 2832,
+            "md5": "c1abe6c7aa5c6e8aa479a11d5aaed00d",
+            "sha256": "dce4d47c1e4e4217be37353394c8d3edf5fbe83906c073775909b06dc899c638",
+            "verified": true
+          },
+          "summary": {
+            "id": "1riEzZkXmOjMYmuUgjpKZQZcMXZH6X3IM",
+            "url": "https://drive.google.com/file/d/1riEzZkXmOjMYmuUgjpKZQZcMXZH6X3IM/view?usp=drivesdk",
+            "bytes": 1267,
+            "md5": "7c39f8cb19b9feaebec99d3520f93ac8",
+            "sha256": "b1989329def0b5cdb886c3f62380fd8705f6b01fa72bad07b907d5bb87940ae0",
+            "verified": true
+          },
+          "receipt": {
+            "bytes": 5571,
+            "md5": "0a82ccb18e26cf713978aef191bdd03d",
+            "sha256": "a3e8002244869390f6a615fb40768100f6bfdb30b9296454f1970d3291459ed0",
+            "id": "1xxSbKWMudFwARPltupJxT4c3uNY3sO4E",
+            "url": "https://drive.google.com/file/d/1xxSbKWMudFwARPltupJxT4c3uNY3sO4E/view?usp=drivesdk",
+            "verified": true
+          },
+          "report": {
+            "bytes": 5306,
+            "md5": "34b63fe5c5af7d3380aa43445080c3e5",
+            "sha256": "1d8e6ac9ab5391d7e4c0eaf36c2f280617b456dc57118d8d9ae59cd6b3a7aeb5",
+            "id": "1DfgD0D1EBqdXO-pR6ROvCaj7GNawpGb0",
+            "url": "https://docs.google.com/document/d/1DfgD0D1EBqdXO-pR6ROvCaj7GNawpGb0/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "verified": true
+          },
+          "verified_files": 16,
+          "verification": "14 main files + receipt + report: Drive name,bytes,MD5,SHA256,parent readback equals local. Folder parent10 verified. ZIP13 entries CRC pass, hidden/AppleDouble excluded. No sharing changes."
+        },
+        "camera": {
+          "position_m": [
+            -7.499999523162842,
+            29.53000259399414,
+            1.040000081062317
+          ],
+          "lens_mm": 35,
+          "shift": [
+            0.05999999865889549,
+            0
+          ],
+          "staging_sha256": "603c328a62bb27b2742fc9a2576636cdfb6d587369085ec0a52103c203d37bbe",
+          "source": "Elea actual selected camera, unchanged since approved preview. Actual scene ART03D_H02_鎮長宣布五天糧食; initial hall layer ART03_H01 inherited and documented."
+        },
+        "checks": {
+          "preview_clean_identical": true,
+          "staging_identical_to_frozen_workfile": true,
+          "visible_entities_match_preview_capture": true,
+          "source_files_protected_unchanged": 102,
+          "rolled_map_retained": true,
+          "open_maps_hidden": true
+        },
+        "painting_notes": [
+          "Follow exact approved framing/perspective/crop, actor pose/scale/occlusion and table/furniture scale.",
+          "Foreground cylinder is wooden gavel head (~0.17m diameter,0.24m length), not oil/wine barrel or map case; perspective enlargement must be preserved.",
+          "Keep mayor fixed portrait/clothing and classical watercolor B style.",
+          "Do not move offscreen/occluded people, list or rolled map into frame; no open map or game UI."
+        ],
+        "stop": "H02 handoff complete; await ChatGPT illustration and Elea art review. No H03, deployment, AI image by Codex or further task.",
+        "handoff_method": "Verified Drive package plus copyable prompt to Elea; no automatic cross-chat message."
+      }
+    ]
   },
   "review_log": [
     {
