@@ -1,3 +1,24 @@
+## 2026-12-15｜ART-03D H02構圖已由Elea明確核准，完整資料包已備份交接
+
+**狀態：composition_approved_handoff_ready。** Elea看過實際H02-preview-gray-v001.png，並被詢問鏡位／人物／構圖是否符合想法後，明確回覆「確定」。本張構圖核准，正式插畫仍待ChatGPT繪製及Elea美術審核；沒有部署、不進H03。H01仍維持原先單次試做授權歷史，不能把H02核准倒推成H01正式核准。
+
+- [H02完整成果資料夾](https://drive.google.com/drive/folders/14Bknf5wxteS68XqAK1dgNF8P6RWAxt9n)
+- [Elea實際核准灰模圖](https://drive.google.com/file/d/184_tAZTD1ZJZfE-5Zpp6nzEMtogsas-d/view?usp=drivesdk)｜[乾淨底圖](https://drive.google.com/file/d/1aWoocLS02NL6Q9XHHXSK3GGtqXsk6Lm8/view?usp=drivesdk)
+- [人物道具標註](https://drive.google.com/file/d/1gBWu0kYKlDbT33cwRVAablt0POWax1WJ/view?usp=drivesdk)｜[實際鏡位圖](https://drive.google.com/file/d/1QSfal2ZwJP_KeLqLlkMu92D-h3EVqoaL/view?usp=drivesdk)｜[閱讀區檢查](https://drive.google.com/file/d/1d-G4jb9fCmuJaxtt4V4whyyowj2NKpb2/view?usp=drivesdk)
+- [scene.json](https://drive.google.com/file/d/1oqmL__FoW2AgXYY163--bz3YmYRNFzm4/view?usp=drivesdk)｜[Elea核准紀錄](https://drive.google.com/file/d/1esn2zIbTnnUWL_TXB8uOVl_ddwX4cq7Y/view?usp=drivesdk)｜[中文繪畫說明](https://docs.google.com/document/d/1r8Pgq7L0qGQTc2Pxx91jcDwUTzj42tFU/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true)
+- [完整獨立ZIP](https://drive.google.com/file/d/1IPDzok7tA6IuYlViGBmPBZr1QLsPIQXQ/view?usp=drivesdk)｜[可編輯staging.blend](https://drive.google.com/file/d/1QzSH56uPAIymVU1yiiw2Cmt7JHke93rk/view?usp=drivesdk)
+- [逐檔雲端收據](https://drive.google.com/file/d/1xxSbKWMudFwARPltupJxT4c3uNY3sO4E/view?usp=drivesdk)｜[最後交付報告](https://docs.google.com/document/d/1DfgD0D1EBqdXO-pR6ROvCaj7GNawpGb0/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true)
+
+**鎖定內容：** 35mm、(-7.50,29.53,1.04)m、shiftX0.06，鏡位／人物／家具／裁切不再調整。director-approved-preview.png、clean-clay.png與原核准H02-preview-gray-v001.png逐位元相同，SHA256 6300d8f085bf44475c7b218a0b5d57ebed840fee31f8b9ba2bbfb5510f4855f3；staging.blend即原輸出時H02-director-work-v001.blend，SHA256 603c328a62bb27b2742fc9a2576636cdfb6d587369085ec0a52103c203d37bbe。核准後沒有重拍或重存改變凍結檔，較早blend內待核准文字是捕捉當時歷史，現在以director-approval.json為準。sceneJSON指向真正SET01／ART03D H02來源、相機、33個對應人物／重要道具與當時可見幾何。檔內ART03_H01 View Layer及ART03.H01.*物件ID為沿用同一初段議事廳的真實來源，並非要恢復H01或舊H02預設鏡頭。
+
+**已驗證：** 相機矩陣、焦距及所有可見物件矩陣與核准捕捉一致；102份原始模型／卡／鏡位／工具等受保護來源bytes／MD5／SHA256不變。14主檔＋收據＋最後報告共16檔均完成Drive檔名、bytes、MD5、SHA256、父目錄回讀匹配，資料夾父鏈在10｜3D場景模型，分享權限未改。ZIP13正式項目CRC通過並排除AppleDouble；封包及已核對主檔凍結。收據不列自己或其後報告hash，兩者獨立回讀證據列於WORK_QUEUE。
+
+**ChatGPT繪畫重點：** 正文hall「六｜只剩五天」，鎮長宣布五天存糧。左側坐姿主要人物為鎮長；**前景放大圓柱木件是木槌槌頭，原尺寸約直徑0.17m／長0.24m，近攝透視放大，不是油桶、酒桶或捲圖筒**，槌柄向右延伸。保留其透視與尺度、木梁／牆面／上半部留白，不縮短長桌，不擅移人物。清單／守橋人捲圖及其他人若在畫外或被遮擋，不另塞入鏡頭；地圖不展開。透過Drive讀取核准圖、sceneJSON、標註、鏡位、核准紀錄及包內固定人物／B風格參考，依固定鎮長肖像服裝與古典水彩B風格製作本張候選，無文字／標籤／閱讀UI。畫後交Elea美術審核，不部署、不進H03。
+
+WORK_QUEUE已記H02正式構圖核准及已驗證交付；ART03D長期流程及H01所有歷史保留。Codex未AI生圖，原模型、小說、地圖、V5.1與取景台程式未修改，無研究加測或core-v004。已備妥可複製ChatGPT訊息，不要求Elea下載／轉傳技術檔，沒有自動向另一ChatGPT對話發送訊息。交付後停止等Elea指示。
+
+---
+
 ## 2026-12-15｜ART-03D H02鏡位已捕捉，灰模v001待Elea確認
 
 Elea直接指定「H02鏡位設好了，請準備交付給ＧＰＴ」。已讀取其當前live攝影機，位置(-7.50,29.53,1.04)m、35mm、shiftX0.06；場景仍沿用H01初段議事廳配置，這是Elea在同一空間新選的H02鏡位，不能擅自換回舊H02預設。地圖捲起、展圖隱藏，木槌與糧食清單保留，沒有移人或縮桌。
