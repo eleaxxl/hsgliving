@@ -1,3 +1,13 @@
+## 2026-12-16｜ART-03D H02重新取景，v002灰模待Elea確認
+
+Elea要求「Ｈ02再一次」。已讀其當前新鏡位，24mm、(-7.47,30.16,1.22)m、shiftX0.06，先備份未存live狀態，再複製新相機ART03D_H02_導演調整_v002並另存工作檔／確認圖。沒有替Elea改鏡頭或移人；渲染前後完整相機矩陣／焦距／偏移一致。
+
+新版：`review/ART-03D/H02-director-20261215-164131/H02-preview-gray-v002.png`，1920×1080，SHA256 3ae4463335c53f8e193a7afff24ad714144a3539465fea78ec84210a47a3de14。工作檔同目錄`H02-director-work-v002.blend`，SHA256 ee01bc01b2025cf8f8d9faf71bd2e38dd7c61e02846f9f7696925c83e995d227。捕捉狀態記錄為`H02-preview-state-v002.json`。
+
+**目前STEP5，awaiting_explicit_director_preview_approval；v002尚未核准、尚未上傳或交付GPT。** 請展示這張灰模，詢問「這個鏡位、人物安排及構圖是否符合你的想法？你想調整哪些地方？」並停止。v00135mm原有核准及16檔Drive交付包保留歷史，不改成失效、不把其核准沿用到v002。H01資料與全部既有模型／鏡位／小說／遊戲保留，無AI生圖、不進H03。
+
+---
+
 ## 2026-12-15｜ART-03D H02構圖已由Elea明確核准，完整資料包已備份交接
 
 **狀態：composition_approved_handoff_ready。** Elea看過實際H02-preview-gray-v001.png，並被詢問鏡位／人物／構圖是否符合想法後，明確回覆「確定」。本張構圖核准，正式插畫仍待ChatGPT繪製及Elea美術審核；沒有部署、不進H03。H01仍維持原先單次試做授權歷史，不能把H02核准倒推成H01正式核准。
