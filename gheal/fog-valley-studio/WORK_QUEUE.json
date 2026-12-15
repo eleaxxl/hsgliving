@@ -39,18 +39,15 @@
   "next_task": {
     "task_id": "ART-03D",
     "owner": "Elea director / Codex staging assistant",
-    "status": "trial_handoff_ready_awaiting_chatgpt_test",
-    "execution": "H01 selected by Elea; real-camera gray v001 rendered; single trial handoff authorized; verified Drive package ready",
+    "status": "awaiting_explicit_director_preview_approval",
+    "execution": "Elea selected H02 camera; live state backed up and saved independently; real1920x1080 gray preview v001 produced unchanged; await actual-preview approval before handoff",
     "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
     "scope": "One shot at a time; H01 only. Elea directs real camera/actors, Codex renders gray preview after selection, explicit approval required before locked package/Drive handoff. Do not start H02.",
     "started_at": "2026-12-15T07:18:52.772Z",
-    "current_scene": "H01｜議事廳全景",
+    "current_scene": "H02｜鎮長宣布五天糧食",
     "story_node": "hall",
-    "current_step": 7,
-    "director_approval": {
-      "status": "trial_only_not_final_approval",
-      "record": "https://drive.google.com/file/d/1rSbGhQuDMXLg-23dg0Ls0HInpI2A_hNh/view?usp=drivesdk"
-    },
+    "current_step": 5,
+    "director_approval": null,
     "approved_shots": [],
     "approved_preview": null,
     "preview_rendered": true,
@@ -60,8 +57,8 @@
     "source_staging": "review/ART-03/shots/H01-v001/staging.blend",
     "source_camera": "ART03_H01",
     "working_camera": "ART03D_H01_導演調整_v001",
-    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H01-director-20261215-151207/H01-director-work-v004.blend",
-    "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H01-director-20261215-151207/backup/",
+    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/H02-director-work-v001.blend",
+    "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/backup/",
     "checks": {
       "protected_files_unchanged": 102,
       "entities_retained": 33,
@@ -70,11 +67,10 @@
       "window": "original closed south panels and sitting sills retained at original positions; behind entrance-forward camera; not forcibly moved into shot",
       "trial_preview": "Rendered 1920x1080; actual Elea camera, no UI/labels, no AI"
     },
-    "cloud_status": "verified16_files_trial_package",
+    "cloud_status": "H02_not_uploaded_pending_preview_approval; H01_trial_verified_history_retained",
     "prior_art03": "14 scenes/21 candidate views remain archived, not director-approved; prior completed task record preserved",
     "art_status": "Existing H01/H02 illustrations held for watercolor/style continuity only; not final composition restrictions or approved masters. S01/S02/S04 and ART02 held status unchanged.",
-    "stop": "Await ChatGPT test and Elea workflow/art review. No H02, deployment or final approval claim. Codex generated no AI image.",
-    "trial_preview": "https://drive.google.com/file/d/1wY9hlBpQjR47F_fthGdIiSJ2n0xNb590/view?usp=drivesdk",
+    "stop": "Show H02 actual gray preview and wait for Elea explicit confirmation; then prepare locked handoff. H01 single-trial permission is not blanket final approval. No H03 or AI images.",
     "trial_handoffs": [
       {
         "task_id": "ART-03D",
@@ -227,7 +223,30 @@
         "stop": "Await ChatGPT test and Elea workflow/art review. No H02, deployment or final approval claim. Codex generated no AI image.",
         "cross_chat_delivery": "Drive package ready and handoff text supplied to Elea; no message automatically sent into another ChatGPT conversation."
       }
-    ]
+    ],
+    "current_preview": {
+      "scene_id": "H02",
+      "shot_id": "ART03D-H02-v001",
+      "version": "v001",
+      "local_path": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/H02-preview-gray-v001.png",
+      "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/H02-director-work-v001.blend",
+      "camera": "ART03D_H02_導演調整_v001",
+      "source_live_camera": "ART03D_H01_導演調整_v001",
+      "source_view_layer": "ART03_H01",
+      "source_view_layer_note": "Elea reused initial hall staging for H02; no switch to old H02 preset or old camera. Rolled map remains visible in layer; open maps hidden.",
+      "position_m": [
+        -7.5,
+        29.53000259399414,
+        1.040000081062317
+      ],
+      "lens_mm": 35,
+      "shift": [
+        0.05999999865889549,
+        0
+      ],
+      "director_approval": null,
+      "cloud_status": "not_uploaded_pending_explicit_preview_approval"
+    }
   },
   "review_log": [
     {
