@@ -37,128 +37,39 @@
     "review_status": "closed_by_elea_D1_D5"
   },
   "next_task": {
-    "task_id": "ART-03",
-    "owner": "Codex",
-    "status": "ready_for_review",
-    "instruction_source": "Elea direct request in Codex 2026-12-15: ART-03 first-episode illustration shot packages",
-    "base_model": "models/episode1-sets-v001.blend; models/viewfinder-episode1-sets-v001.blend",
+    "task_id": "ART-03D",
+    "owner": "Elea director / Codex staging assistant",
+    "status": "awaiting_director_camera_selection",
+    "execution": "H01 scene prepared; interactive director selection pending",
+    "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
+    "scope": "One shot at a time; H01 only. Elea directs real camera/actors, Codex renders gray preview after selection, explicit approval required before locked package/Drive handoff. Do not start H02.",
+    "started_at": "2026-12-15T07:18:52.772Z",
+    "current_scene": "H01｜議事廳全景",
+    "story_node": "hall",
+    "current_step": 3,
+    "director_approval": null,
+    "approved_shots": [],
+    "approved_preview": null,
+    "preview_rendered": false,
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
-    "started_at": "2026-12-14T21:10:36.030Z",
-    "scope": "Four continuous batches: hall H01-H05 + closed-window/sill check; S06-S08 including night borrowing state; S09-S10 including environment/closeup and story props; S12-S15 with mayor exterior/interior. Real Blender cameras, simple poses/props, clean Workbench 1920x1080, per-shot complete versioned package, grouped boards/index, verified Drive backup. Preserve all original assets.",
-    "prior_task_review_status": {
-      "task_id": "SET-01",
-      "status": "ready_for_review",
-      "note": "Elea directly authorized ART03 while SET01 visual/window review remains pending; not an approval of all SET01 provisional geometry."
+    "base_model": "models/episode1-sets-v001.blend",
+    "source_staging": "review/ART-03/shots/H01-v001/staging.blend",
+    "source_camera": "ART03_H01",
+    "working_camera": "ART03D_H01_導演調整_v001",
+    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H01-director-20261215-151207/H01-director-work-v003.blend",
+    "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H01-director-20261215-151207/backup/",
+    "checks": {
+      "protected_files_unchanged": 102,
+      "entities_retained": 33,
+      "source_camera": "preserved; duplicate camera initially identical; no director adjustment yet",
+      "viewfinder": "existing V0.1.1 working via live bpy despite addon status config-module error; no tool code changes",
+      "window": "original closed south panels and sitting sills retained at original positions; behind entrance-forward camera; not forcibly moved into shot"
     },
-    "stop": "Human composition review. No AI images, deployment, further modelling/tool development, research, core-v004 or edits to novel/map/V5.1.",
-    "execution": "completed",
-    "acceptance": "pending_human_composition_review_not_approved_illustration",
-    "completed_date": "2026-12-15",
-    "finished_at": "2026-12-14T21:59:44.514Z",
-    "artifacts": {
-      "folder": "https://drive.google.com/drive/folders/1ZMqUXjOkTHb_kF9QX6hrepCsW03o8NzC",
-      "index_json": {
-        "url": "https://drive.google.com/file/d/16x2ASxMieLrHaNc-7vtJZrNNrOAeDOdH/view?usp=drivesdk",
-        "id": "16x2ASxMieLrHaNc-7vtJZrNNrOAeDOdH",
-        "bytes": 81085,
-        "md5": "0cf0aade36ffd40ad646ba967ad912d4",
-        "sha256": "0f54765e5c31b7817af3c4a84757d53fe7694b117428916bc70dfafc3b6b6bf9",
-        "verified": true
-      },
-      "index": {
-        "url": "https://docs.google.com/document/d/1mDJ4QuV_XhmX_RCaTlNosS9LPIuNybO-/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
-        "id": "1mDJ4QuV_XhmX_RCaTlNosS9LPIuNybO-",
-        "bytes": 28824,
-        "md5": "e273e06063be19d812567cd5fb11801f",
-        "sha256": "ed810d49d9c97797631cbe6ec956d28cf3cc66e8c7803b385de92007538ef5b9",
-        "verified": true
-      },
-      "report": {
-        "url": "https://docs.google.com/document/d/161sWkSR5U9x9GNINL-kM2-4qGvf31PDe/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
-        "id": "161sWkSR5U9x9GNINL-kM2-4qGvf31PDe",
-        "bytes": 7161,
-        "md5": "1388661e971277f098abe777e3cac64a",
-        "sha256": "cad47d36f4d7f848dd03c8fd0b6c70dd452eb13d9750f34c18ac651f5048889e",
-        "verified": true
-      },
-      "summary": {
-        "url": "https://drive.google.com/file/d/18LQQxMqAmfxQFZWgxMvSFFdFIFAFRgoQ/view?usp=drivesdk",
-        "id": "18LQQxMqAmfxQFZWgxMvSFFdFIFAFRgoQ",
-        "bytes": 3836,
-        "md5": "99f5fafee475df241b52d65cd9645498",
-        "sha256": "0e677399aaf0f62e5f66d0f6d97c3e410247769e96bc35fb93f9a5f100f611d2",
-        "verified": true
-      },
-      "boards": {
-        "B1": "https://drive.google.com/file/d/1NK3zxUq38CSoj6nAz4J5d-gizbi9cd_k/view?usp=drivesdk",
-        "B2": "https://drive.google.com/file/d/1_5Hi-6R9REnkP3LKuBdw95xBGSzv201e/view?usp=drivesdk",
-        "B3": "https://drive.google.com/file/d/1qMAePSqAJ9Nrdi11uH53gkHQKyfiTqq7/view?usp=drivesdk",
-        "B4": "https://drive.google.com/file/d/1Re3PmgipFoNl2bfT3eNcmBRmtDzvHnum/view?usp=drivesdk"
-      },
-      "window_check": "https://drive.google.com/file/d/1uHTpEGHfnMn_iCTK_oA1OTCHSRFvOXqx/view?usp=drivesdk",
-      "receipt": {
-        "url": "https://drive.google.com/file/d/137mIlYdHWOU2vadl017_0dmmiytYFfjQ/view?usp=drivesdk",
-        "bytes": 115822,
-        "md5": "5feb7289a0703326b6c4482a5096d974",
-        "sha256": "2a019f99eda01f0da84e488576faa305aaf66177df9f0d9a59e99b9b339a923a",
-        "verified": true
-      },
-      "administrative_verification": {
-        "bytes": 2543,
-        "md5": "7e0eda47df546bb040d14d57eea545b7",
-        "sha256": "e8e3836c5d5c5a97f7ba393ca33d3e4f40a8b8616171574d71b1c8aef0a7f5cf",
-        "id": "105g2FEcvOAMLK8wfmTUc8ql7AG2YKwl5",
-        "url": "https://drive.google.com/file/d/105g2FEcvOAMLK8wfmTUc8ql7AG2YKwl5/view?usp=drivesdk",
-        "verified": true
-      },
-      "verified_files": 209,
-      "verified_folder_parent_chains": 26,
-      "verification": "203 main payloads/boards/per-shot receipts + root receipt + four final documents + administrative verification =209 files; metadata name,bytes,MD5,SHA256,parent readback matches local; 26 folder parent chains checked. staging.blend is within each complete standalone shot ZIP; images and JSON are directly accessible."
-    },
-    "results": {
-      "narrative_scenes": 14,
-      "primary_views": 21,
-      "inspection_views": 1,
-      "batch_counts": {
-        "B1": 6,
-        "B2": 6,
-        "B3": 4,
-        "B4": 5
-      },
-      "historical_versions_retained": 11,
-      "protected_source_files": 78,
-      "source_objects_preserved": 3010,
-      "source_protection": "All78 source file bytes/MD5/SHA256 unchanged; all3010 source meshes/local transforms/parents/cameras unchanged; independent ART03 copies only.",
-      "actual_staging_reopens": 21,
-      "camera_matrix_max_error": 0,
-      "rendering": "Real Blender4.5.17LTS GUI/bpy, neutral Workbench1920x1080, no AI images.",
-      "native_mcp": "No module named blender_mcp.config; existing GUI/bpy used, no addon repair or tool development.",
-      "narrative_time": "Use index narrative_time, stage and README; legacy scene.mood is neutral display setup, not story time.",
-      "preservation": "Novel/map/V5.1, source SET01, original cameras/user cards unchanged; S01/S02/S04 official illustrations unchanged; ART02 S03/S05 held; SET01 review history preserved."
-    },
-    "issues": [
-      {
-        "id": "HALL_WINDOW_SILL",
-        "status": "needs_human_review",
-        "detail": "Original closed blind south window preserved; sill surface~1.10m vs proxy hip~1.04m causes slight pose intersection. Adjust actor only if approved; no wall cuts/window relocation."
-      },
-      {
-        "id": "H01_COVERAGE",
-        "status": "needs_composition_review",
-        "detail": "Entrance-forward H01 cannot show south sill behind camera; H04/H06 companion views supplied; no perspective fusion."
-      },
-      {
-        "id": "H05_DOOR_FRAME",
-        "status": "needs_composition_review",
-        "detail": "Original doorway camera retained; frame restricts view of destroyed roof. S06 provides full exterior context."
-      },
-      {
-        "id": "UI_BOUNDARY",
-        "status": "needs_composition_review",
-        "detail": "Right36% UI mask can overlap some roles; per-shot flags and clean/UI pairs supplied. No mask baked into clean images."
-      }
-    ]
+    "cloud_status": "not_uploaded_preparation_only; approved package not yet created; existing ART03 backup unchanged",
+    "prior_art03": "14 scenes/21 candidate views remain archived, not director-approved; prior completed task record preserved",
+    "art_status": "Existing H01/H02 illustrations held for watercolor/style continuity only; not final composition restrictions or approved masters. S01/S02/S04 and ART02 held status unchanged.",
+    "stop": "Await Elea interaction. After camera selection render one versioned gray preview and ask for explicit approval. No fake approval, H02, batch finishing, AI images, final art, addon work, geometry/story/game/map edits, research or core-v004."
   },
   "review_log": [
     {
@@ -1599,10 +1510,23 @@
     "date": "2026-12-14",
     "decided_by": "Elea",
     "principle": "3D as virtual studio, simple geometry and composition only; no unnecessary 3D beautification",
-    "codex": "camera/staging/clay render/export",
-    "chatgpt": "B-style illustration using composition and approved character/style references",
-    "elea": "camera selection and aesthetic approval",
-    "preserve": "ART-02 held, no deployment; previous masters unchanged"
+    "codex": "One-shot scene preparation; hands-on support one step at a time; real-camera clay preview only after Elea selection; version history; approval-locked package and verified backup after explicit approval",
+    "chatgpt": "Art director and illustrator: match approved camera/actors/furniture and fixed portraits; classical watercolor approved B style",
+    "elea": "Director: camera, focus, actor inclusion, composition, position/pose and explicit gray-preview approval; final art review",
+    "preserve": "All originals/history; H01/H02 illustrations held references only; S01/S02/S04 approved masters untouched; ART02 S03/S05 held; no deployment.",
+    "updated_date": "2026-12-15",
+    "mode": "ART-03D director-led one-shot workflow",
+    "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
+    "sequence": [
+      "Elea takes shot",
+      "Codex gray preview",
+      "Elea explicit composition approval",
+      "Codex verified backup/handoff",
+      "ChatGPT illustration",
+      "Elea art review"
+    ],
+    "approval_rule": "Silence, first shot, lack of objections, previous ART03 candidates and held H01/H02 art are not approval.",
+    "continuity": "Same room/table/geometry across shots; mayor/bridgekeeper opposite ends; no moving actors into frame without director instruction and narrative check."
   },
   "tool_development": {
     "status": "paused_by_Elea",
