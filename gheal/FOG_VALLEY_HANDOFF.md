@@ -1,3 +1,24 @@
+## 2026-12-15｜ART-03D H01已依Elea要求交付單次流程試做，未正式定稿
+
+**狀態：trial_handoff_ready_awaiting_chatgpt_test。** Elea親自調整相機後，Codex從當時真實攝影機輸出H01-preview-gray-v001.png並直接展示。Elea接著明確表示：「先把這張交給ＧＰＴ，我們先試做一次這樣的流程，看行不行得通」。本次僅授權用這張做一次ChatGPT繪畫流程測試，不等於正式構圖或插畫核准。原先等待取景的紀錄已由此進度更新；沒有跳到H02。
+
+- [本次獨立試做資料包](https://drive.google.com/drive/folders/1b9eeP0J9nEC3EjlsInhiTYpBqtrPCzHC)
+- [Elea選鏡灰模圖](https://drive.google.com/file/d/1wY9hlBpQjR47F_fthGdIiSJ2n0xNb590/view?usp=drivesdk)｜[乾淨底圖](https://drive.google.com/file/d/1Q24oStWGxtf0G2uhjZByZBUBACbe1lGR/view?usp=drivesdk)
+- [人物道具標註](https://drive.google.com/file/d/15qfG1WDncGANXD9YLClcTTUOxFVlJNlN/view?usp=drivesdk)｜[實際鏡位圖](https://drive.google.com/file/d/1ANzPCBrJyXsF_QNKoNL_yZNeam8GR9kG/view?usp=drivesdk)｜[閱讀區檢查](https://drive.google.com/file/d/1qMMmzUhqZXkzUSiz5DDblf7rCrcAhqma/view?usp=drivesdk)
+- [scene.json](https://drive.google.com/file/d/13RSrdyZTFudJpxhJE7WLUggBRzX5lcef/view?usp=drivesdk)｜[中文說明](https://docs.google.com/document/d/1raMdHTcJiJXbi6N2vIOnZv6nhpV13HaY/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true)｜[試做授權紀錄](https://drive.google.com/file/d/1rSbGhQuDMXLg-23dg0Ls0HInpI2A_hNh/view?usp=drivesdk)
+- [完整ZIP](https://drive.google.com/file/d/1_4xcQxpb4t4NCraa65Zt_ovM36vt-QSv/view?usp=drivesdk)｜[可編輯Blender工作檔](https://drive.google.com/file/d/1xZHsRMYLH1083mhiJDkK2TGz_V7_vfir/view?usp=drivesdk)
+- [雲端收據](https://drive.google.com/file/d/1lH4SkbWzwBkUr0bQrY7sIh4sg0rgc02Y/view?usp=drivesdk)｜[交付報告](https://docs.google.com/document/d/1AQ7Mf2rjnMnpqvZ2dt0J-f8p_SQ1NxU_/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true)
+
+**忠實底圖：** 相機(-7.56,17.77,1.33)m、24mm、水平shift0.06。灰模圖SHA256 1d35eb913872d2d18c0d02ba2660bb33a6ee1e0f8f12612b72247fe5054e3ae7；director-approved-preview.png與clean-clay.png完全相同。檔名approved只指本次試做授權，director-approval.json明列final_composition_approved=false及final_illustration_approved=false，不能對外稱Elea已正式核准。staging.blend即輸出時凍結的H01-director-work-v004.blend，SHA256 45f9dd5d2c4deff56981a0b1079ef342b5243f4b77ace72006f6e2cff3c19fd0；沒有重調鏡頭或人物。sceneJSON不沿用舊ART01，明記實際SET01／ART03D工作檔、雜湊、劇情View Layer、33個對應人物／重要道具與當時可見幾何。保留全部舊版本。
+
+**備份：** 14主檔（含獨立blend、圖片、JSON、README、完整ZIP）＋收據＋最後報告共16檔；檔名、bytes、MD5、SHA256、父目錄均回讀匹配。資料夾位於10｜3D場景模型且父鏈核對，分享權限未改；ZIP排除AppleDouble隱藏中繼檔。102個受保護來源檔bytes／MD5／SHA256仍不變，既有SET01／ART03模型、舊鏡位、使用者卡與工具程式未改。原小說、地圖、V5.1及既有插畫未改，Codex沒有AI生圖。主收據不列其自身及其後報告hash，兩者獨立回讀證據寫入WORK_QUEUE。
+
+**ChatGPT本次任務：** 先讀灰模、sceneJSON、人物標註、鏡位圖、授權紀錄及包內B風格／固定人物連結，透過Drive取得所需參考，不要求Elea搬運檔案。右前景坐姿是守橋人，地圖仍捲起；忠實保持長桌長度、桌椅尺度、人物大小／位置／朝向及遮擋。畫外人物不搬進來，窗台在鏡頭身後不硬加；不展圖、不擅改透視或裁切、不加遊戲UI。依古典水彩B風格只試畫一張候選，再由Elea判斷鏡位還原、風格與流程是否可用。不要部署，不進H02，不把試做當定稿。
+
+尚未將訊息自動傳入另一個ChatGPT對話；提供給Elea可複製交接文字及已驗證資料包，無須她下載／轉傳檔案。Codex本輪交付後停止，等待試畫及Elea審核。
+
+---
+
 ## 2026-12-15｜ART-03D 導演式逐張流程生效；H01已準備，等待Elea親自取景
 
 Elea最新直接指示取代Codex批次決定最終構圖：**Elea取景 → Codex灰模簡圖 → Elea明確核准 → Codex備份交接 → ChatGPT繪畫 → Elea美術審核**。已寫入[共用協作協議](fog-valley-studio/COLLABORATION_PROTOCOL.md)與[完整導演流程](fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md)，適用第一集與未來各集。一次只做一張、一次教一步；初次取景或沉默不算核准。
