@@ -74,11 +74,10 @@ const scriptUrl = 'https://script.google.com/macros/s/AKfycbzJDMJhBm8LvfZeGn4ao4
 const title = '誰需要醒過來';
 const sutra = '如是滅度無量無數無邊眾生，實無眾生得滅度者。';
 const sutraSource = '——《金剛經》';
-const graceQuote = '有了恩典，我們唯一需要做的是站出來、願意讓生命目的透過我們而完成。';
 const healQuote = '我們的生命目的讓我們看見，要想擁有幸福快樂，還有哪些需要療癒的地方。';
 const blameQuote = '我們愈是責怪他人，就愈是顯示自己在尋求保護、迴避我們的生命目的。';
 const bookSource = '——《療癒罪咎》';
-const reactions = ['抗拒', '不服氣', '刺痛', '好笑', '鬆一口氣', '說不出來', '其他'];
+const reactions = ['抗拒', '不服氣', '懷疑', '不懂', '刺痛', '好笑', '鬆一口氣', '說不出來', '其他'];
 
 const view = document.querySelector('#view');
 const pending = new Map();
@@ -241,7 +240,7 @@ function stepForm(fields, onSubmit, label = '繼續') {
 }
 
 function eyebrow(step) {
-  return node('p', '第 ' + step + ' 步 · 共 5 步', 'eyebrow');
+  return node('p', '第 ' + step + ' 步 · 共 4 步', 'eyebrow');
 }
 
 function quote(text, source) {
@@ -404,63 +403,30 @@ function stepReaction() {
 
 /* 第 3 步：我的材料 */
 function stepMaterial() {
-  const path = field('這件「我需要明白的事」，在我這一生裡，是透過哪段經歷、哪個人、哪個傷找上我的？', 'path', {rows:4});
+  const path = field('如果是「我需要明白的事」，回想在此生，是怎樣的經歷、哪個人或是哪道傷疤，足以讓我醒過來？', 'path', {rows:4});
   const gift = field('因為走過這一段，我能給別人什麼？', 'gift', {rows:3});
   const form = stepForm([path, gift], ([pathText, giftText]) => {
     answers.path = pathText;
     answers.gift = giftText;
     record('醒-3-材料', pathText, giftText);
-    stepGrace();
+    stepExperience();
   });
   show(eyebrow(3), node('h1', '我的材料'),
     node('p', '我需要明白：' + toSelf(answers.need), 'small'),
     form, quote(healQuote, bookSource));
 }
 
-/* 第 4 步：不必一個人扛 */
-function stepGrace() {
-  const chips = node('div', '', 'chips');
-  let size = '';
-  const status = node('p', '', 'small');
-  status.setAttribute('role', 'status');
-  const options = ['是，大到做不到', '有一點', '沒有'];
-  const controls = options.map(label => {
-    const control = button(label, () => {
-      size = label;
-      controls.forEach(item => item.setAttribute('aria-pressed', String(item === control)));
-      status.textContent = '';
-    });
-    control.setAttribute('aria-pressed', 'false');
-    chips.append(control);
-    return control;
-  });
-  const willing = field('如果這件事不必靠你一個人完成，你此刻願意站出來做的是什麼？', 'willing', {rows:3});
-  const form = stepForm([willing], ([willingText]) => {
-    if (!size) {
-      status.textContent = '請先回答上面那一題。';
-      return;
-    }
-    answers.size = size;
-    answers.willing = willingText;
-    record('醒-4-恩典', size, willingText);
-    stepExperience();
-  });
-  show(eyebrow(4), node('h1', '不必一個人扛'),
-    node('p', '你心裡那件「該做的事」，是不是大到你一個人做不到？', 'lead'),
-    chips, status, form, quote(graceQuote, bookSource));
-}
-
-/* 第 5 步：這一週的體驗 */
+/* 第 4 步：這一週的體驗 */
 function stepExperience() {
   const whom = field('這一週，我選擇的那段關係（選填）', 'whom', {rows:1, required:false, placeholder:'可以是同一個人，也可以是另一個人'});
   const be = field('這次相處，我要體驗自己是＿＿＿＿。', 'be', {rows:2, placeholder:'例如：一個不急著說服別人的人'});
   const form = stepForm([whom, be], ([whomText, beText]) => {
     answers.whom = whomText;
     answers.be = beText;
-    record('醒-5-體驗', beText, whomText);
+    record('醒-4-體驗', beText, whomText);
     closing();
   });
-  show(eyebrow(5), node('h1', '這一週的體驗'),
+  show(eyebrow(4), node('h1', '這一週的體驗'),
     node('p', '不是任務，也不打分數。下週回來，只問你體驗到了什麼，不問你做到了沒有。', 'lead'), form);
 }
 
@@ -481,8 +447,6 @@ function rows() {
     ['心裡的反應', answers.reaction + (answers.reactionNote ? '\n' + answers.reactionNote : '')],
     ['找上我的經歷', answers.path],
     ['我能給的', answers.gift],
-    ['那件事有多大', answers.size],
-    ['我願意站出來做的', answers.willing],
     ['這一週', (answers.whom ? answers.whom + '：' : '') + '我要體驗自己是' + answers.be]
   ];
 }
