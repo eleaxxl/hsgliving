@@ -1,3 +1,15 @@
+## 2026-12-17｜議事廳 H01–H03 水彩候選原圖索引
+
+Elea 補提供 H01(1).png、H02(1).png，兩張原圖已上傳至 04 場景圖集，與先前 H03 一併列為正式定稿候選（尚非正式核准）。
+
+- H01 議事廳全景：[原圖](https://drive.google.com/file/d/15jC0RqIde1Da1UH3iALEYnSniF6PPIPU/view)；守橋人坐於前景、蓑衣、地圖捲起、鎮長及老倉丁在遠端。
+- H02 鎮長宣布五天糧食：[原圖](https://drive.google.com/file/d/1VvgWp28F2oGeQtOnLq03psrtK587N7Td/view)；低鏡位、前景木槌、鎮長與老倉丁。
+- H03 守橋人展圖與糧車線索：[原圖](https://drive.google.com/file/d/1YB_JmGIel-rM25u6ln7t5Ro04kFsedKf/view)；米拉雙手包紮、艾倫右手傷、老倉丁查看清單。
+
+上傳成功，尚未完成雜湊校驗；不覆蓋舊版、不部署。H01 與 H03 守橋人蓑衣／披風差異保留為連續性待核對事項。
+
+---
+
 ## 2026-12-17｜H03 正式定稿候選歸檔（Elea 指定）
 
 Elea 指定最後提供的 H03(2).png 為正式定稿候選，非正式定稿核准。原圖已由 Drive 上傳工具接受，存於「靈性工作／霧谷紀事／04 場景圖集」：[ART-03D-H03-final-candidate-20261217.png](https://drive.google.com/file/d/1YB_JmGIel-rM25u6ln7t5Ro04kFsedKf/view)，Drive ID 1YB_JmGIel-rM25u6ln7t5Ro04kFsedKf。未覆蓋舊圖；尚未做雲端位元雜湊校驗。
