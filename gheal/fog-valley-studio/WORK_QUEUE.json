@@ -39,14 +39,14 @@
   "next_task": {
     "task_id": "ART-03D",
     "owner": "Elea director / Codex staging assistant",
-    "status": "awaiting_explicit_director_preview_approval",
-    "execution": "Elea requested H02 again; current24mm camera backed up and rendered as v002; prior approved35mm v001 preserved.",
+    "status": "awaiting_director_story_state_choice",
+    "execution": "H02v002 abandoned per Elea; new H03 actual24mm live camera captured and backed up. Current staging still rolled map, asking whether to switch to open-map H03 narrative state.",
     "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
     "scope": "One shot at a time; H01 only. Elea directs real camera/actors, Codex renders gray preview after selection, explicit approval required before locked package/Drive handoff. Do not start H02.",
     "started_at": "2026-12-15T07:18:52.772Z",
-    "current_scene": "H02｜鎮長宣布五天糧食",
+    "current_scene": "H03｜守橋人與地圖",
     "story_node": "hall",
-    "current_step": 5,
+    "current_step": 2,
     "director_approval": null,
     "approved_shots": [
       {
@@ -58,15 +58,15 @@
       }
     ],
     "approved_preview": null,
-    "preview_rendered": true,
+    "preview_rendered": false,
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
     "base_model": "models/episode1-sets-v001.blend",
     "source_staging": "review/ART-03/shots/H01-v001/staging.blend",
     "source_camera": "ART03_H01",
     "working_camera": "ART03D_H01_導演調整_v001",
-    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/H02-director-work-v002.blend",
-    "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/backup/",
+    "local_workfile": null,
+    "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/backup/live-H03-selection-before.blend",
     "checks": {
       "protected_files_unchanged": 102,
       "entities_retained": 33,
@@ -75,10 +75,10 @@
       "window": "original closed south panels and sitting sills retained at original positions; behind entrance-forward camera; not forcibly moved into shot",
       "trial_preview": "Rendered 1920x1080; actual Elea camera, no UI/labels, no AI"
     },
-    "cloud_status": "v002_not_uploaded_pending_preview_approval; prior H02_v001 verified16_files remains archived and approved",
+    "cloud_status": "H03_not_uploaded; H02v002_abandoned_local_history; H02v001_verified_delivery_preserved",
     "prior_art03": "14 scenes/21 candidate views remain archived, not director-approved; prior completed task record preserved",
     "art_status": "Existing H01/H02 illustrations held for watercolor/style continuity only; not final composition restrictions or approved masters. S01/S02/S04 and ART02 held status unchanged.",
-    "stop": "Show newH02v002 actual gray preview and wait for Elea explicit approval. Priorv001 approval does not apply to v002. No H03, AI image or new handoff before approval.",
+    "stop": "Await Elea story-state choice; then prepare actual H03 gray preview and seek explicit composition approval. No autonomous camera/actor relocation or next shot.",
     "trial_handoffs": [
       {
         "task_id": "ART-03D",
@@ -232,29 +232,7 @@
         "cross_chat_delivery": "Drive package ready and handoff text supplied to Elea; no message automatically sent into another ChatGPT conversation."
       }
     ],
-    "current_preview": {
-      "scene_id": "H02",
-      "shot_id": "ART03D-H02-v002",
-      "version": "v002",
-      "status": "awaiting_explicit_director_preview_approval",
-      "local_path": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/H02-preview-gray-v002.png",
-      "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/H02-director-work-v002.blend",
-      "camera": "ART03D_H02_導演調整_v002",
-      "position_m": [
-        -7.46999979019165,
-        30.160001754760742,
-        1.2200000286102295
-      ],
-      "lens_mm": 24,
-      "shift": [
-        0.05999999865889549,
-        0
-      ],
-      "preview_sha256": "3ae4463335c53f8e193a7afff24ad714144a3539465fea78ec84210a47a3de14",
-      "staging_sha256": "ee01bc01b2025cf8f8d9faf71bd2e38dd7c61e02846f9f7696925c83e995d227",
-      "director_approval": null,
-      "cloud_status": "not_uploaded_pending_approval"
-    },
+    "current_preview": null,
     "approved_handoffs": [
       {
         "task_id": "ART-03D",
@@ -420,7 +398,50 @@
         "handoff_method": "Verified Drive package plus copyable prompt to Elea; no automatic cross-chat message."
       }
     ],
-    "latest_approved_handoff_preserved": "ART03D-H02-v001"
+    "latest_approved_handoff_preserved": "ART03D-H02-v001",
+    "abandoned_candidates": [
+      {
+        "scene_id": "H02",
+        "shot_id": "ART03D-H02-v002",
+        "version": "v002",
+        "status": "abandoned_by_Elea",
+        "local_path": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/H02-preview-gray-v002.png",
+        "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H02-director-20261215-164131/H02-director-work-v002.blend",
+        "camera": "ART03D_H02_導演調整_v002",
+        "position_m": [
+          -7.46999979019165,
+          30.160001754760742,
+          1.2200000286102295
+        ],
+        "lens_mm": 24,
+        "shift": [
+          0.05999999865889549,
+          0
+        ],
+        "preview_sha256": "3ae4463335c53f8e193a7afff24ad714144a3539465fea78ec84210a47a3de14",
+        "staging_sha256": "ee01bc01b2025cf8f8d9faf71bd2e38dd7c61e02846f9f7696925c83e995d227",
+        "director_approval": null,
+        "cloud_status": "not_uploaded_pending_approval",
+        "reason_verbatim": "這個放棄。目前我已調整到新的鏡位，這是 H03",
+        "date": "2026-12-16",
+        "note": "H02v002 only; retain local files, never uploaded. H02v001 approved delivery unchanged."
+      }
+    ],
+    "current_camera_capture": {
+      "position_m": [
+        -5.849999904632568,
+        17.80000114440918,
+        2.0899999141693115
+      ],
+      "lens_mm": 24,
+      "shift": [
+        0.05999999865889549,
+        0
+      ],
+      "source_live_camera": "ART03D_H02_導演調整_v002",
+      "note": "Director-designated H03 camera, preserve actual transform/lens despite old object name"
+    },
+    "pending_question": "Switch current rolled-map initial hall staging to H03 open-map/story state, or keep current rolled map? Preserve Elea camera either way."
   },
   "review_log": [
     {
