@@ -4,6 +4,14 @@ Elea 明確指示：「從現在開始，你要自動更新備忘錄，每當有
 
 ---
 
+## 2026-12-17｜SET-02 v002 糧倉線索修正待 Elea 驗收
+
+另存 `episode1-granary-set02-v002.blend`，保留 v001 與六個場景。S07 補清楚的帳房側橫閂、斷釘腳、側門鑰匙孔和黑手印、倒帳桌下 21.5 公分的半個小腳印、第二鐵桶桶耳與焦斷藍麻繩。重開後確認 19 個線索零件可移動，S06、S08、S08N 隱藏本次調查線索。局部圖只供驗收。取景台 V0.1.1 實測 S07A 匯出成功，場景 JSON 的舊 `model` 欄位仍寫 ART-01，正式資料包需補實際模型及場景物件資訊。外掛原始碼維持原版本。
+
+[Drive v002 成果](https://drive.google.com/drive/folders/1_u-U-Bnmwk1G_CzIjexZYJTGd7bXDIZC) · [新版工作檔](https://drive.google.com/file/d/1YhgaulZhOgUZbikzcTmLjNn-gv17fZ7D/view?usp=drivesdk) · [驗收報告](https://docs.google.com/document/d/1Ghz2bqJUcs4cOcSoUN0mUPJchpeXoz_P/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true) · [校驗收據](https://drive.google.com/file/d/1mRTlyAOU1c0zhci3vgNW_dejV_QgK_nS/view?usp=drivesdk)。工作檔、局部圖與報告已核對檔名、大小、MD5、SHA256 和父資料夾。停在 Elea 驗收與自行取景。
+
+---
+
 ## 2026-12-17｜SET-02 第一階段糧倉灰模待 Elea 驗收
 
 在 SET-01 與 ART-03 基礎上另存 `episode1-granary-set02-v001.blend`。S06、S07A/B/C、S08、S08N 可在同一個 Blender 工作檔切換，保留既有攝影機並提供六台可調相機。實際重新開檔核對六個場景、角色及相機可以操作。沿用北正門、主倉、隔牆厚木防火門、東帳房與南側門。核對 H05 歸檔候選及糧倉平面圖。補倒帳桌、抽屜、登記簿、裂桶、油灘、鎖舌和借物油燈，修正開門狀態遮擋。現有建築尺度及道具位置維持暫定，門閂與鎖舌為簡化代理。取景台 V0.1.1 匯出本輪未重測。
