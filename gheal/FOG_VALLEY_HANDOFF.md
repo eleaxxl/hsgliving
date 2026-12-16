@@ -1,3 +1,46 @@
+## 2026-12-17｜最新交接：議事廳候選完成，剩餘場景先建模再取景（SET-02 建議任務）
+
+**本節為最新進度與下一步入口，優先於下方歷史工作指令。** Elea 明確要求：「必須先讓 Codex 建模，我才能取景決定鏡位，這樣 Codex 才不會亂畫。」不得直接開始下一張插畫。
+
+### 已完成與保留
+H01–H05 五張主要議事廳插畫已歸檔為正式定稿候選，非正式定稿核准，未部署。原圖索引：
+- H01 議事廳全景：https://drive.google.com/file/d/15jC0RqIde1Da1UH3iALEYnSniF6PPIPU/view
+- H02 鎮長宣布五天糧食：https://drive.google.com/file/d/1VvgWp28F2oGeQtOnLq03psrtK587N7Td/view
+- H03 守橋人展圖與糧車線索：https://drive.google.com/file/d/1YB_JmGIel-rM25u6ln7t5Ro04kFsedKf/view
+- H04 群眾分派責任：https://drive.google.com/file/d/1431cSToTXnVYhm26OMCSjC7UVty8rGGt/view
+- H05 議事廳門口朝火後糧倉：https://drive.google.com/file/d/1xeOamFhohVj6semfjCgfuT9qubtWbeGZ/view
+- H06 選用窗台鏡位，建議省略但未經 Elea 決定；S01/S02/S04 既有定稿與 S03/S05 暫保留狀態不變。
+- 待核對：H01/H03 守橋人蓑衣與披風、H03 地圖地理及人物動作、H01/H04 地板材質、H05 糧倉外觀與正式模型、候選原圖雜湊。保留歷史灰模核准及候選圖各自狀態，不追認 H03v007 灰模。
+
+### 分工及不可跳過的流程
+ChatGPT 負責讀取正文、整理材料、建模需求、檔案索引、備份、審查意見與備忘錄；Elea 與 Codex 負責建模、取景、製圖及修正，Elea 保留核准權。先讀正式正文及世界約束 → Codex 檢查／補建可自由取景的灰模 → Elea 操作攝影機、人物及道具 → Codex 擷取實際灰模 → Elea 明確核准鏡位 → 鎖定資料包 → Elea 與 Codex 製圖 → 審查與歸檔。舊 ART-03 候選鏡位不是導演核准鏡位；不得擅自重排、補入畫外人物或改建築。每次換對話先讀本節、協作協議、工作佇列及相關原檔，不要求 Elea 重複搬運已可取得資料。
+
+### 剩餘 15 個候選鏡位與建模驗收順序
+SET-01 已有基礎灰模 models/episode1-sets-v001.blend；以下是待實際開啟 Blender 清點及補缺的需求，不代表全部尚未建模。
+| 批次 | 鏡位 | 驗收／必要補建 |
+|---|---|---|
+| 1 | S06 火後糧倉外部 | 殘屋頂、屋梁、支撐木柱、正門、濕麥袋、搬運者、井與空地；核對 H05，不提前露線索 |
+| 1 | S07A/B/C 帳房、門閂字條、反向側門；S08 麥袋區老倉丁；S08N 夜間借物 | 同一連續室內，正門→麥袋區→厚木防火門→帳房→側門／後巷；隔牆、門閂損壞釘腳、正常側門鎖舌、翻倒帳桌、抽屜、木櫃、三直立一倒下鐵桶、焦布、字條；夜間麻袋繩索油燈；獨立場景狀態 |
+| 2 | S09 晾衣竿巷；S10A/B/C 磨坊米拉 | 巷道、住宅、衣竿與三婦人；磨坊水車、西溪、屋簷石階、坐姿米拉、雙手包紮、鑰匙放置／收回、小冊子藏衣襟；A/B 是否合併未決 |
+| 3 | S12A/B 鎮長家門口／前廳 | 兩門燈只亮一盞、可開門、未點燈前廳、裡屋門縫透光；不必建整棟 |
+| 3 | S13 倉前草棚 | 棚架、草蓆、壓石、馬燈、米拉與守衛蹲姿、與井及糧倉相對位置 |
+| 3 | S14 夜間守衛室 | 五銅鉤第二鉤空、巡查圖、記錄簿、桌椅角櫃、酒罈與半碗酒；艾倫右手包紮、左手扶罈 |
+| 4 | S15 清晨北門 | 門柱、可開門、石板路與北坡；守橋人推門、守衛帶繩糧與捲圖、艾倫左手繩右手包紮、米拉落後兩步藏冊；無夜間門閂 |
+
+### 下一個 Codex 任務：SET-02（建議編號，待實際執行）
+第一階段只做批次1糧倉外部與完整室內的驗收及必要補建。先讀本備忘錄、WORK_QUEUE.json、COLLABORATION_PROTOCOL.md、CODEX_SET_01_EPISODE1_GRAYBOXES_20261215.md、config/world_constraints.json v1.2.0、正式第一集正文、糧倉平面圖及 ART-03 索引。Mac 工作根目錄 /Volumes/FLBR/FogValleyStudio/。先清點已有／欠缺／需修正，保留原模型及歷史鏡位，另存版本化 blend。人物、家具、道具可獨立選取移動、中文命名，場景狀態可切換；提供自由攝影機、外觀及室內俯視與乾淨灰模。不得改正式地圖、門鎖機制或已定案位置；H05 與模型若矛盾先報 Elea，不以候選插畫覆蓋正式幾何。不得精細美化、AI 生圖、重啟視線／時間／聲學研究或部署。備份 Drive、更新工作佇列及備忘錄，停在 Elea 建模驗收及取景，不自動推進後續批次。
+
+### 交接入口與紀錄風險
+- ART-03 取景索引：https://docs.google.com/document/d/1mDJ4QuV_XhmX_RCaTlNosS9LPIuNybO-/edit
+- 3D 取景資料：https://drive.google.com/drive/folders/1ZMqUXjOkTHb_kF9QX6hrepCsW03o8NzC
+- B 風格板：https://drive.google.com/file/d/1IJkhkt24eCeVrwdcsNEZntbMfb_rdMWP/view
+- B 完成度母圖：https://drive.google.com/file/d/1tIlXa6gHAKBr_siLA-tSzD-oHTSNqqRd/view
+- 固定人物庫：https://drive.google.com/file/d/1x6GT7tJaZq2LFDAl3glUtVAOpBWI-_Wx/view
+- WORK_QUEUE.json 仍停在 H03v007 等待核准，與 H01–H05 候選歸檔進度不同步；下一次 Codex 交接須同步，保留舊任務歷史，不虛構核准。
+- 本次只完成文件層面整理，尚未開啟 Mac Blender、未執行 SET-02、未確認任何新增建模成果、未部署。
+
+---
+
 ## 2026-12-17｜H05 正式定稿候選歸檔
 
 Elea 提供 H05(1).png，指定審查無問題後存入。視覺審查通過，列正式定稿候選（非正式定稿核准）。原圖存於靈性工作／霧谷紀事／04 場景圖集：[ART-03D-H05-final-candidate-20261217.png](https://drive.google.com/file/d/1xeOamFhohVj6semfjCgfuT9qubtWbeGZ/view)。保留原圖，不覆蓋舊版。
