@@ -187,7 +187,11 @@ async function sendRecord(payload) {
   }
 }
 
+const lastSent = {};
 function record(story, choice, reason) {
+  const key = choice + '\u0001' + reason;
+  if (lastSent[story] === key) return;
+  lastSent[story] = key;
   if (!fast) submissions.push(sendRecord({story, nickname, choice, reason}));
 }
 
@@ -220,11 +224,18 @@ function field(label, id, {rows = 2, required = true, value = '', placeholder = 
   return {wrap, input};
 }
 
-function stepForm(fields, onSubmit, label = '繼續') {
+function backButton(action) {
+  return button('← 回上一個問題', action);
+}
+
+function stepForm(fields, onSubmit, back, label = '繼續') {
   const form = node('form');
   fields.forEach(item => form.append(item.wrap));
   const submit = node('button', label, 'primary');
-  form.append(submit);
+  const actions = node('div', '', 'actions');
+  if (back) actions.append(backButton(back));
+  actions.append(submit);
+  form.append(actions);
   form.addEventListener('submit', event => {
     event.preventDefault();
     for (const item of fields) {
@@ -354,8 +365,8 @@ function meditation() {
 
 /* 第 1 步：誰需要醒過來 */
 function stepWho() {
-  const who = field('這世界上，我最希望誰能醒過來？', 'who', {rows:1, placeholder:'可以是一個人，也可以是一群人'});
-  const need = field('他需要明白什麼？', 'need', {rows:3, placeholder:'例如：他需要多為別人著想'});
+  const who = field('這世界上，我最希望誰能醒過來？', 'who', {rows:1, value:answers.who || '', placeholder:'可以是一個人，也可以是一群人'});
+  const need = field('他需要明白什麼？', 'need', {rows:3, value:answers.need || '', placeholder:'例如：他需要多為別人著想'});
   const form = stepForm([who, need], ([whoText, needText]) => {
     answers.who = whoText;
     answers.need = needText;
@@ -367,7 +378,7 @@ function stepWho() {
 }
 
 /* 第 2 步：換主詞 */
-function stepTurn() {
+function stepTurn(revisit = false) {
   const section = node('section');
   const original = node('p', '你寫的是：', 'small');
   const pair = sentences();
@@ -377,13 +388,21 @@ function stepTurn() {
   after.style.fontWeight = '600';
   const hint = node('p', '如果句子讀起來不順，在心裡自己調成通順的樣子。意思不變，只是主角換成你。', 'small');
   const instruction = node('p', '不解釋，不辯護。默念三次，看看心裡起了什麼。聽見磬聲，再繼續。', 'small');
-  section.append(eyebrow(2), node('h1', '換一個主詞'), original, before, now, after, hint, instruction);
+  const back = node('div', '', 'actions');
+  back.append(backButton(stepWho));
+  section.append(eyebrow(2), node('h1', '換一個主詞'), original, before, now, after, hint, instruction, back);
   show(section);
+  if (revisit) {
+    instruction.textContent = '不解釋，不辯護。再默念一次，看看心裡起了什麼。';
+    const next = button('繼續', stepReaction, 'primary');
+    back.append(next);
+    return;
+  }
   quiet(section, seconds, '繼續', stepReaction);
 }
 
 function stepReaction() {
-  const selected = new Set();
+  const selected = new Set(answers.reactionSet || []);
   const chips = node('div', '', 'chips');
   const other = field('其他的反應', 'reaction-other', {rows:1, required:false});
   other.wrap.hidden = true;
@@ -397,38 +416,51 @@ function stepReaction() {
       }
       status.textContent = '';
     });
-    control.setAttribute('aria-pressed', 'false');
+    control.setAttribute('aria-pressed', String(selected.has(label)));
     chips.append(control);
   });
+  other.input.value = answers.reactionOther || '';
+  other.wrap.hidden = !selected.has('其他');
   const status = node('p', '', 'small');
   status.setAttribute('role', 'status');
-  const note = field('還想記下的（選填）', 'reaction-note', {rows:2, required:false});
+  const note = field('還想記下的（選填）', 'reaction-note', {rows:2, required:false, value:answers.reactionNote || ''});
   const next = button('繼續', () => {
     if (!selected.size) {
       status.textContent = '請至少選一個。';
       return;
     }
     const list = [...selected].map(label => label === '其他' && other.input.value.trim() ? '其他：' + other.input.value.trim() : label);
+    answers.reactionSet = [...selected];
+    answers.reactionOther = other.input.value.trim();
     answers.reaction = list.join('、');
     answers.reactionNote = note.input.value.trim();
     record('醒-2-反應', answers.reaction, answers.reactionNote);
     stepMaterial();
   }, 'primary');
   const actions = node('div', '', 'actions');
-  actions.append(next);
+  actions.append(backButton(() => {
+    answers.reactionSet = [...selected];
+    answers.reactionOther = other.input.value.trim();
+    answers.reactionNote = note.input.value.trim();
+    stepTurn(true);
+  }), next);
   show(eyebrow(2), node('h1', '心裡起了什麼？'), node('p', '可以複選。', 'small'),
     chips, other.wrap, note.wrap, status, actions, quote(blameQuote, bookSource));
 }
 
 /* 第 3 步：我的材料 */
 function stepMaterial() {
-  const path = field('如果是「我需要明白的事」，回想在此生，是怎樣的經歷、哪個人或是哪道傷疤，足以讓我醒過來？', 'path', {rows:4});
-  const gift = field('因為走過這一段，我能給別人什麼？', 'gift', {rows:3});
+  const path = field('如果是「我需要明白的事」，回想在此生，是怎樣的經歷、哪個人或是哪道傷疤，足以讓我醒過來？', 'path', {rows:4, value:answers.path || ''});
+  const gift = field('因為走過這一段，我能給別人什麼？', 'gift', {rows:3, value:answers.gift || ''});
   const form = stepForm([path, gift], ([pathText, giftText]) => {
     answers.path = pathText;
     answers.gift = giftText;
     record('醒-3-材料', pathText, giftText);
     stepExperience();
+  }, () => {
+    answers.path = path.input.value.trim();
+    answers.gift = gift.input.value.trim();
+    stepReaction();
   });
   show(eyebrow(3), node('h1', '我的材料'),
     node('p', sentences().after, 'small'),
@@ -437,13 +469,17 @@ function stepMaterial() {
 
 /* 第 4 步：這一週的體驗 */
 function stepExperience() {
-  const whom = field('這一週，我選擇的那段關係（選填）', 'whom', {rows:1, required:false, placeholder:'可以是同一個人，也可以是另一個人'});
-  const be = field('這次相處，我要體驗自己是＿＿＿＿。', 'be', {rows:2, placeholder:'例如：一個不急著說服別人的人'});
+  const whom = field('這一週，我選擇的那段關係（選填）', 'whom', {rows:1, required:false, value:answers.whom || '', placeholder:'可以是同一個人，也可以是另一個人'});
+  const be = field('這次相處，我要體驗自己是＿＿＿＿。', 'be', {rows:2, value:answers.be || '', placeholder:'例如：一個不急著說服別人的人'});
   const form = stepForm([whom, be], ([whomText, beText]) => {
     answers.whom = whomText;
     answers.be = beText;
     record('醒-4-體驗', beText, whomText);
     closing();
+  }, () => {
+    answers.whom = whom.input.value.trim();
+    answers.be = be.input.value.trim();
+    stepMaterial();
   });
   show(eyebrow(4), node('h1', '這一週的體驗'),
     node('p', '不是任務，也不打分數。下週回來，只問你體驗到了什麼，不問你做到了沒有。', 'lead'), form);
