@@ -1,3 +1,13 @@
+## 2026-12-17｜Elea重新選H03鏡位，v003灰模待確認
+
+Elea要求「我重新選了H03 的鏡位」。已讀當前live新相機，24mm、(-5.82,17.80,2.87)m、shiftX0.06，保持展開地圖／米拉冊子／守橋人站圖旁的劇情配置不變。修改前先另存live備份，再複製獨立相機ART03D_H03_導演調整_v003，渲染前後完整相機矩陣、焦距及光學偏移相同。沒有替Elea調鏡頭或移人。
+
+**目前STEP5，awaiting_explicit_director_preview_approval。** 新確認圖：`review/ART-03D/H03-director-20261216-132043/H03-preview-gray-v003.png`，1920×1080，SHA256 657b32994431c1161ce1ad07b819aff611e9f156a9fd643f35aa1ba8efe9c12a；工作檔同目錄`H03-director-work-v003.blend`，SHA256 9cacee99aceb2dae3774487cd23ff14126f619a793eaac39739a251ebe2d00e5。捕捉JSON及backup/live-H03-selection-before-v003.blend亦同根目錄。
+
+先前H03v002核准及已驗證Drive交付完整保留，不能把舊核准沿用至新v003；v003尚未核准、尚未上傳或交GPT。請顯示實際灰模並問「這個鏡位、人物安排及構圖是否符合你的想法？你想調整哪些地方？」後停止等Elea確認。不自動進H04；原模型／小說／地圖／V5.1／取景台程式不改，無AI生圖。
+
+---
+
 ## 2026-12-16｜ART-03D H03 v002構圖已核准，完整資料包已備份交接
 
 **狀態：composition_approved_handoff_ready。** Elea看過H03-preview-gray-v002，得知畫面偏重桌面／地圖、站立人物上半身多被裁出畫外，並被詢問鏡位／人物／構圖是否符合想法後，明確回覆「確認」。本次核准這個實際裁切，不能抬鏡頭或補全人物來替導演改構圖。正式插畫仍待ChatGPT繪製及Elea美術審核。
