@@ -4,6 +4,14 @@ Elea 明確指示：「從現在開始，你要自動更新備忘錄，每當有
 
 ---
 
+## 2026-12-17｜SET-02 第一階段糧倉灰模待 Elea 驗收
+
+在 SET-01 與 ART-03 基礎上另存 `episode1-granary-set02-v001.blend`。S06、S07A/B/C、S08、S08N 可在同一個 Blender 工作檔切換，保留既有攝影機並提供六台可調相機。實際重新開檔核對六個場景、角色及相機可以操作。沿用北正門、主倉、隔牆厚木防火門、東帳房與南側門。核對 H05 歸檔候選及糧倉平面圖。補倒帳桌、抽屜、登記簿、裂桶、油灘、鎖舌和借物油燈，修正開門狀態遮擋。現有建築尺度及道具位置維持暫定，門閂與鎖舌為簡化代理。取景台 V0.1.1 匯出本輪未重測。
+
+[Drive 成果](https://drive.google.com/drive/folders/1shKaMBeGSdgSkYN36TnoImZqIiH7QVEG) · [工作檔 ZIP](https://drive.google.com/file/d/1eBS0pIDzUgEy0TdAoH8w2kKs0bWx_6U1/view?usp=drivesdk) · [外觀](https://drive.google.com/file/d/1Qy9C6KG_J8KiCfBOSln3npyCT1g_mEu8/view?usp=drivesdk) · [室內俯視](https://drive.google.com/file/d/1d7On6lwWzP7G2Cg0dtbF8_WYNLfMXGSF/view?usp=drivesdk) · [報告](https://docs.google.com/document/d/1HimAWr4f20OEJMNBeZdjbyB5GU1vwY5K/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true) · [校驗收據](https://drive.google.com/file/d/1y6L6ax9YyfOed7nRvT64Tjz4VsIF8KmG/view?usp=drivesdk)。封包、七張灰模及報告已回讀核對大小、MD5、SHA256 與資料夾。請 Elea 驗收並自行安排人物與鏡位，未進入製圖或後續場景。
+
+---
+
 ## 2026-12-17｜最新交接：議事廳候選完成，剩餘場景先建模再取景（SET-02 建議任務）
 
 **本節為最新進度與下一步入口，優先於下方歷史工作指令。** Elea 明確要求：「必須先讓 Codex 建模，我才能取景決定鏡位，這樣 Codex 才不會亂畫。」不得直接開始下一張插畫。
