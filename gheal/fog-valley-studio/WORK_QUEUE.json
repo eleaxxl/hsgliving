@@ -2187,7 +2187,7 @@
   },
   "set02_phase1": {
     "task_id": "SET-02",
-    "status": "running",
+    "status": "ready_for_review",
     "scope": [
       "S06",
       "S07A",
@@ -2199,6 +2199,90 @@
     "base_model": "episode1-sets-v001.blend via art03-layout-v003.blend",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "started_at": "2026-12-16T21:35:38.470Z",
-    "director_approval": "pending"
+    "director_approval": "pending",
+    "local_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/SET-02-v001/episode1-granary-set02-v001.blend",
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/1shKaMBeGSdgSkYN36TnoImZqIiH7QVEG",
+      "receipt": "https://drive.google.com/file/d/1y6L6ax9YyfOed7nRvT64Tjz4VsIF8KmG/view?usp=drivesdk",
+      "files": {
+        "SET-02-v001.zip": {
+          "size": 4707246,
+          "md5": "11c1f75661b33e3ccc98cfee16ea23e2",
+          "sha256": "a171068f078475e21a18a94acc70e323f7a36bc412dfd94af5cb2b7140b5920f",
+          "id": "1eBS0pIDzUgEy0TdAoH8w2kKs0bWx_6U1",
+          "url": "https://drive.google.com/file/d/1eBS0pIDzUgEy0TdAoH8w2kKs0bWx_6U1/view?usp=drivesdk"
+        },
+        "S06.png": {
+          "size": 1610494,
+          "md5": "1d116595ed9388ca236435a81d3cbf9e",
+          "sha256": "e96948e08c626e8a1588ee6e54c4c806e55abf7aaecd6f8485ccdda07a2e6a66",
+          "id": "1Qy9C6KG_J8KiCfBOSln3npyCT1g_mEu8",
+          "url": "https://drive.google.com/file/d/1Qy9C6KG_J8KiCfBOSln3npyCT1g_mEu8/view?usp=drivesdk"
+        },
+        "S07A.png": {
+          "size": 1522084,
+          "md5": "4415ba8ae72d121f63cabdae973819ce",
+          "sha256": "293e1eaf5ee4cf787bc38c763c056c447f512675a1562b4bcbfde3f3f04755e1",
+          "id": "1nJDNF2sa1ftcqY6hEIw230nalsa22oKj",
+          "url": "https://drive.google.com/file/d/1nJDNF2sa1ftcqY6hEIw230nalsa22oKj/view?usp=drivesdk"
+        },
+        "S07B.png": {
+          "size": 1426608,
+          "md5": "c1053768b49945e6433349a36d8ed020",
+          "sha256": "68abaf01f443f032242ffc69d0ca20276b66e425d887cefd15f367ba4de001ae",
+          "id": "16tbz83E9iYg_4fzl_GA9Nb9H4VwtNkYR",
+          "url": "https://drive.google.com/file/d/16tbz83E9iYg_4fzl_GA9Nb9H4VwtNkYR/view?usp=drivesdk"
+        },
+        "S07C.png": {
+          "size": 1548583,
+          "md5": "65e0940fca3c6d8672c576914298972e",
+          "sha256": "364c90acada49e04b4434d809254c9bcbafeaab8bd448840ba95176572f54071",
+          "id": "1rCLP06_7-81xQEETI45w1ME4IyvVNX-e",
+          "url": "https://drive.google.com/file/d/1rCLP06_7-81xQEETI45w1ME4IyvVNX-e/view?usp=drivesdk"
+        },
+        "S08.png": {
+          "size": 1587071,
+          "md5": "d5b6dbb9ce7c69a3fef0a5746d9d7dab",
+          "sha256": "746123e0f151336debfa65d817a9a8ec81af954b64e82295850af716d44c883c",
+          "id": "1qpupwWDILxHlonxGo453vsLlAV_Q2CKY",
+          "url": "https://drive.google.com/file/d/1qpupwWDILxHlonxGo453vsLlAV_Q2CKY/view?usp=drivesdk"
+        },
+        "S08N.png": {
+          "size": 1511976,
+          "md5": "a8b1b33d4f7d7bdab475b0737be4cee6",
+          "sha256": "4f4d94fa5efd752b44f87912f99d593f2e1e98e573e40aa78ef96b9f3188a8c4",
+          "id": "1Mi8T4iygQL1thIxuluMoNEs-X2HY62xX",
+          "url": "https://drive.google.com/file/d/1Mi8T4iygQL1thIxuluMoNEs-X2HY62xX/view?usp=drivesdk"
+        },
+        "granary-plan.png": {
+          "size": 1209534,
+          "md5": "c44fe9ec54038bb42fe0a64b1f9d8563",
+          "sha256": "ff5b59e063f60ffd933d2f10f58e07fd9fe803f8ee449352302a716d61ef290c",
+          "id": "1d7On6lwWzP7G2Cg0dtbF8_WYNLfMXGSF",
+          "url": "https://drive.google.com/file/d/1d7On6lwWzP7G2Cg0dtbF8_WYNLfMXGSF/view?usp=drivesdk"
+        },
+        "REPORT.md": {
+          "size": 2875,
+          "md5": "c66060b3eb59e7485a9c4d99ff487158",
+          "sha256": "af8cd80d92531c81944b3aeeffedbb5a1071be008b0d3408bf4d26f8d48c1519",
+          "id": "1HimAWr4f20OEJMNBeZdjbyB5GU1vwY5K",
+          "url": "https://docs.google.com/document/d/1HimAWr4f20OEJMNBeZdjbyB5GU1vwY5K/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true"
+        },
+        "review-summary.json": {
+          "size": 1855,
+          "md5": "a5a259fd3ce5ea2efa92bcf5717ceba1",
+          "sha256": "231e7d23be35f958eeb8c98dbde96d85ed0dcd71e5311ffb70eaf4cde4ed0b20",
+          "id": "17gVXDRssv4UqIPHyLa3H-F2x3TkJU0i8",
+          "url": "https://drive.google.com/file/d/17gVXDRssv4UqIPHyLa3H-F2x3TkJU0i8/view?usp=drivesdk"
+        }
+      }
+    },
+    "checks": "Six scenes reopened in Blender, movable cameras and named actor roots tested; clues isolated from daytime and night",
+    "stop": "Elea 模型驗收與親自取景；等待鏡位確認。後續磨坊等場景未啟動。",
+    "review_notes": [
+      "現有空間比例維持暫定",
+      "五金與家具為取景簡模",
+      "取景台 V0.1.1 匯出本輪未重測"
+    ]
   }
 }
