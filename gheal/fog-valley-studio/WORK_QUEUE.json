@@ -39,15 +39,31 @@
   "next_task": {
     "task_id": "ART-03D",
     "owner": "Elea director / Codex staging assistant",
-    "status": "awaiting_explicit_director_preview_approval",
-    "execution": "Elea authorized existing open-map H03 story state while retaining actual camera. Existing H03 standing bridgekeeper, open map and Mira notebook enabled; clean gray preview v002 output. Await composition approval.",
+    "status": "composition_approved_handoff_ready",
+    "execution": "H03v002 explicitly approved by Elea; exact preview and frozen staging complete, verified16-file Drive package ready for ChatGPT.",
     "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
     "scope": "One shot at a time; H01 only. Elea directs real camera/actors, Codex renders gray preview after selection, explicit approval required before locked package/Drive handoff. Do not start H02.",
     "started_at": "2026-12-15T07:18:52.772Z",
     "current_scene": "H03｜守橋人與地圖",
-    "story_node": "hall",
-    "current_step": 5,
-    "director_approval": null,
+    "story_node": "cart_confirm",
+    "current_step": 7,
+    "director_approval": {
+      "by": "Elea",
+      "comment_verbatim": "確認",
+      "context": "Confirmed displayed H03-preview-gray-v002 after explicit camera/staging approval question and explanation that upper bodies are largely out of frame",
+      "preview_version": "H03-preview-gray-v002.png",
+      "preview_sha256": "113e1510690ceab694ce0d700f8338d2dc27f8b931ef5567977d67f9daec091a",
+      "record": {
+        "id": "1SPBkSpL06rA1mQl0njwef8Ab6N4QyePx",
+        "url": "https://drive.google.com/file/d/1SPBkSpL06rA1mQl0njwef8Ab6N4QyePx/view?usp=drivesdk",
+        "bytes": 1654,
+        "md5": "b6365b448175837f334c4020b4dd22d5",
+        "sha256": "c6533a279c25e50bdb725f755039ede90a3ee1bd7ae031d405c9a867edc963be",
+        "verified": true
+      },
+      "final_composition_approved": true,
+      "final_illustration_approved": false
+    },
     "approved_shots": [
       {
         "scene_id": "H02",
@@ -55,30 +71,38 @@
         "preview": "https://drive.google.com/file/d/184_tAZTD1ZJZfE-5Zpp6nzEMtogsas-d/view?usp=drivesdk",
         "approval_record": "https://drive.google.com/file/d/1esn2zIbTnnUWL_TXB8uOVl_ddwX4cq7Y/view?usp=drivesdk",
         "status": "composition_approved_illustration_pending"
+      },
+      {
+        "scene_id": "H03",
+        "shot_id": "ART03D-H03-v002",
+        "preview": "https://drive.google.com/file/d/1cQx8YulIJmMM5pTl5rY_GLQyJDv1sdNQ/view?usp=drivesdk",
+        "approval_record": "https://drive.google.com/file/d/1SPBkSpL06rA1mQl0njwef8Ab6N4QyePx/view?usp=drivesdk",
+        "status": "composition_approved_illustration_pending"
       }
     ],
-    "approved_preview": null,
+    "approved_preview": "https://drive.google.com/file/d/1cQx8YulIJmMM5pTl5rY_GLQyJDv1sdNQ/view?usp=drivesdk",
     "preview_rendered": true,
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
     "base_model": "models/episode1-sets-v001.blend",
-    "source_staging": "review/ART-03/shots/H01-v001/staging.blend",
-    "source_camera": "ART03_H01",
-    "working_camera": "ART03D_H01_導演調整_v001",
+    "source_staging": "review/ART-03D/H03-director-20261216-132043/H03-director-work-v002.blend",
+    "source_camera": "Elea actual24mm live selection",
+    "working_camera": "ART03D_H03_導演調整_v001",
     "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v002.blend",
     "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/backup/live-H03-selection-before.blend",
     "checks": {
       "protected_files_unchanged": 102,
       "entities_retained": 33,
-      "source_camera": "Original H01 preserved. Elea adjusted duplicate to actual24mm camera; frozen preview/staging copied unchanged for trial.",
+      "source_camera": "H03 actual24mm matrix/lens/shift retained and equals approved capture",
       "viewfinder": "existing V0.1.1 working via live bpy despite addon status config-module error; no tool code changes",
-      "window": "original closed south panels and sitting sills retained at original positions; behind entrance-forward camera; not forcibly moved into shot",
-      "trial_preview": "Rendered 1920x1080; actual Elea camera, no UI/labels, no AI"
+      "window": "Original building/windows/sills retained; no cuts or relocation",
+      "trial_preview": "Rendered 1920x1080; actual Elea camera, no UI/labels, no AI",
+      "h03_preview": "Exact v002 image; table/map focus and cropped upper bodies accepted explicitly by Elea"
     },
-    "cloud_status": "H03_v002_not_uploaded_pending_approval; H02v002_abandoned_and_H02v001_approved_handoff_preserved",
+    "cloud_status": "H03v002_verified16_files; earlier approved H02v001 and abandoned H02v002 histories preserved",
     "prior_art03": "14 scenes/21 candidate views remain archived, not director-approved; prior completed task record preserved",
     "art_status": "Existing H01/H02 illustrations held for watercolor/style continuity only; not final composition restrictions or approved masters. S01/S02/S04 and ART02 held status unchanged.",
-    "stop": "Show H03 actual gray preview and ask Elea whether camera/staging/composition matches intent. Await explicit approval before locked delivery. No H04.",
+    "stop": "H03 handoff complete; await ChatGPT illustration and Elea art review. No H04, deployment, or Codex AI image.",
     "trial_handoffs": [
       {
         "task_id": "ART-03D",
@@ -236,7 +260,7 @@
       "scene_id": "H03",
       "shot_id": "ART03D-H03-v002",
       "version": "v002",
-      "status": "awaiting_explicit_director_preview_approval",
+      "status": "composition_approved",
       "local_path": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-preview-gray-v002.png",
       "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v002.blend",
       "camera": "ART03D_H03_導演調整_v001",
@@ -253,10 +277,11 @@
       ],
       "preview_sha256": "113e1510690ceab694ce0d700f8338d2dc27f8b931ef5567977d67f9daec091a",
       "staging_sha256": "cb8bfe8f01e97327cfde78bd610ff336243bf981594f107b82658d96d9968978",
-      "director_approval": null,
-      "cloud_status": "not_uploaded_pending_approval",
+      "director_approval": "Elea: 確認",
+      "cloud_status": "verified",
       "composition_note": "Exact director camera retained; current view emphasizes table/map/near ground, standing actors upper bodies partially outside frame. Show as-is for director review; do not adjust camera automatically.",
-      "history": "v001 internal output retained; v002 corrected shot-collection isolation; no camera change."
+      "history": "v001 internal output retained; v002 corrected shot-collection isolation; no camera change.",
+      "url": "https://drive.google.com/file/d/1cQx8YulIJmMM5pTl5rY_GLQyJDv1sdNQ/view?usp=drivesdk"
     },
     "approved_handoffs": [
       {
@@ -421,9 +446,174 @@
         ],
         "stop": "H02 handoff complete; await ChatGPT illustration and Elea art review. No H03, deployment, AI image by Codex or further task.",
         "handoff_method": "Verified Drive package plus copyable prompt to Elea; no automatic cross-chat message."
+      },
+      {
+        "task_id": "ART-03D",
+        "scene_id": "H03",
+        "scene_name": "守橋人展圖與糧車線索",
+        "shot_id": "ART03D-H03-v002",
+        "status": "composition_approved_handoff_ready",
+        "director_approval": {
+          "by": "Elea",
+          "comment_verbatim": "確認",
+          "context": "Confirmed displayed H03-preview-gray-v002 after explicit camera/staging approval question and explanation that upper bodies are largely out of frame",
+          "preview_version": "H03-preview-gray-v002.png",
+          "preview_sha256": "113e1510690ceab694ce0d700f8338d2dc27f8b931ef5567977d67f9daec091a",
+          "record": {
+            "id": "1SPBkSpL06rA1mQl0njwef8Ab6N4QyePx",
+            "url": "https://drive.google.com/file/d/1SPBkSpL06rA1mQl0njwef8Ab6N4QyePx/view?usp=drivesdk",
+            "bytes": 1654,
+            "md5": "b6365b448175837f334c4020b4dd22d5",
+            "sha256": "c6533a279c25e50bdb725f755039ede90a3ee1bd7ae031d405c9a867edc963be",
+            "verified": true
+          },
+          "final_composition_approved": true,
+          "final_illustration_approved": false
+        },
+        "artifacts": {
+          "folder": "https://drive.google.com/drive/folders/1__vK508IADnlQJVq6cm266a5sap1YI2F",
+          "approved_preview": {
+            "id": "1cQx8YulIJmMM5pTl5rY_GLQyJDv1sdNQ",
+            "url": "https://drive.google.com/file/d/1cQx8YulIJmMM5pTl5rY_GLQyJDv1sdNQ/view?usp=drivesdk",
+            "bytes": 1819318,
+            "md5": "59b9e410e12a152640245f04b55bb4a2",
+            "sha256": "113e1510690ceab694ce0d700f8338d2dc27f8b931ef5567977d67f9daec091a",
+            "verified": true
+          },
+          "clean": {
+            "id": "1r9Of9yz8XuNTsociq3R2m03NO824n17N",
+            "url": "https://drive.google.com/file/d/1r9Of9yz8XuNTsociq3R2m03NO824n17N/view?usp=drivesdk",
+            "bytes": 1819318,
+            "md5": "59b9e410e12a152640245f04b55bb4a2",
+            "sha256": "113e1510690ceab694ce0d700f8338d2dc27f8b931ef5567977d67f9daec091a",
+            "verified": true
+          },
+          "composition_reference": {
+            "id": "1eZdP5bWg1qU0lurwuFr1BvDxEDL10bbb",
+            "url": "https://drive.google.com/file/d/1eZdP5bWg1qU0lurwuFr1BvDxEDL10bbb/view?usp=drivesdk",
+            "bytes": 1600820,
+            "md5": "1ee770560e7f7106773e43e1e1108641",
+            "sha256": "e7f37cc164e2ef616e41510c9dc843a8eff96543aee5cf273f6541155ba7e691",
+            "verified": true
+          },
+          "camera_map": {
+            "id": "1PwIw_6P6HZxqpVxc2d2U_9xDDfgQ5Jcs",
+            "url": "https://drive.google.com/file/d/1PwIw_6P6HZxqpVxc2d2U_9xDDfgQ5Jcs/view?usp=drivesdk",
+            "bytes": 1687695,
+            "md5": "f0c744695cae23ea5554494679d21e35",
+            "sha256": "ebb024081cc0fae386d1718e8604aae415e01e6e1fe4257382c3f5b3ea892d87",
+            "verified": true
+          },
+          "ui_preview": {
+            "id": "1X3ZU9RbfFIJgNApPST_hx1R0yazrl6Oh",
+            "url": "https://drive.google.com/file/d/1X3ZU9RbfFIJgNApPST_hx1R0yazrl6Oh/view?usp=drivesdk",
+            "bytes": 1281352,
+            "md5": "9da7190ba6ab834218dbd55cbe8a76ba",
+            "sha256": "e994e1a43ee635017977ab264b0094274326a1fc0971642138b518a41899b932",
+            "verified": true
+          },
+          "scene_json": {
+            "id": "1Yyz6BBK2twr6LXQg78dK-tZuppZREaye",
+            "url": "https://drive.google.com/file/d/1Yyz6BBK2twr6LXQg78dK-tZuppZREaye/view?usp=drivesdk",
+            "bytes": 1304417,
+            "md5": "f6133f08c51b9093943d1487cc10efc6",
+            "sha256": "6408e3034bbf5a54cf3f2f386c058abe9939dd28dd9c37218abecda905bfd978",
+            "verified": true
+          },
+          "readme": {
+            "id": "1qbt72GCB2W6U1vcpWikFCThdSMmd-01k",
+            "url": "https://docs.google.com/document/d/1qbt72GCB2W6U1vcpWikFCThdSMmd-01k/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "bytes": 3673,
+            "md5": "819a14bd58748bfe31ce904773c88705",
+            "sha256": "4d7f48066979c5f6d76cc680099b86426024feb8962e2c4bd86bcd8143507c3d",
+            "verified": true
+          },
+          "staging": {
+            "id": "1DQGt3jxyqHNEcaBMTSAPdWEQMv_n_Amk",
+            "url": "https://drive.google.com/file/d/1DQGt3jxyqHNEcaBMTSAPdWEQMv_n_Amk/view?usp=drivesdk",
+            "bytes": 39345518,
+            "md5": "9b12e9132d7ab83c261f263e21f78d45",
+            "sha256": "cb8bfe8f01e97327cfde78bd610ff336243bf981594f107b82658d96d9968978",
+            "verified": true
+          },
+          "zip": {
+            "id": "11St68MCnpUJBBz09vKHQRV4Oet8koFSx",
+            "url": "https://drive.google.com/file/d/11St68MCnpUJBBz09vKHQRV4Oet8koFSx/view?usp=drivesdk",
+            "bytes": 14453283,
+            "md5": "880aed8a467b4668fdc94f45790b8e97",
+            "sha256": "9a5ca7b1c3414b7ce01d515ece493fbbc0594101c8756e4cbfdd051c7894b9c9",
+            "verified": true
+          },
+          "manifest": {
+            "id": "1fdlO9PUCu_mTPX-xNUDikw9al17b0Pzn",
+            "url": "https://drive.google.com/file/d/1fdlO9PUCu_mTPX-xNUDikw9al17b0Pzn/view?usp=drivesdk",
+            "bytes": 2832,
+            "md5": "1c95277430670dff05106b6f87731893",
+            "sha256": "6bbcfde28cb69f21bf1ba57a21dddafad96593585c6e777c0ed9c75844baacd9",
+            "verified": true
+          },
+          "summary": {
+            "id": "1aHIBCpDhbd1YYNgYdr6d8NUFWQ6N8IhP",
+            "url": "https://drive.google.com/file/d/1aHIBCpDhbd1YYNgYdr6d8NUFWQ6N8IhP/view?usp=drivesdk",
+            "bytes": 1384,
+            "md5": "36ce214a7a5b4b640942157ebd072731",
+            "sha256": "15f07fa2fafd768538aebe400b08fec539ce770e4e23838702adf0dd201b327b",
+            "verified": true
+          },
+          "receipt": {
+            "bytes": 5597,
+            "md5": "be80db3e3036e1e15b0dce275cdf725b",
+            "sha256": "8f56d72db7c1cefc08a9c93d767074ff3eecfc76776aa8d0f34433b58b96334a",
+            "id": "1_9zYLvYE2eH43ngXlJfikdhOn5wiooGd",
+            "url": "https://drive.google.com/file/d/1_9zYLvYE2eH43ngXlJfikdhOn5wiooGd/view?usp=drivesdk",
+            "verified": true
+          },
+          "report": {
+            "bytes": 5319,
+            "md5": "48ba16197efd2febe8b64c271509ba54",
+            "sha256": "16c2b3c5fe44b1c48759729f50edb7f7a873c155f79fd4f3ebd5c87f299eb859",
+            "id": "1waKA8lsjc9CEU-hdKxlxvmj9tbjQyb7v",
+            "url": "https://docs.google.com/document/d/1waKA8lsjc9CEU-hdKxlxvmj9tbjQyb7v/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+            "verified": true
+          },
+          "verified_files": 16,
+          "verification": "14 main files + receipt + report verified by Drive name,bytes,MD5,SHA256,parent readback. Folder parent10 verified. ZIP13 entries CRC pass, hidden files/AppleDouble excluded. No sharing changes."
+        },
+        "camera": {
+          "name": "ART03D_H03_導演調整_v001",
+          "position_m": [
+            -5.849999904632568,
+            17.80000114440918,
+            2.0899999141693115
+          ],
+          "lens_mm": 24,
+          "shift": [
+            0.05999999865889549,
+            0
+          ],
+          "staging_sha256": "cb8bfe8f01e97327cfde78bd610ff336243bf981594f107b82658d96d9968978",
+          "view_layer": "ART03D_H03_展圖核對運單",
+          "source": "Elea actual camera retained. Approved preview and staging copied byte-identically, no re-render/crop or actor rearrangement after approval."
+        },
+        "checks": {
+          "preview_clean_identical": true,
+          "staging_equals_frozen_workfile": true,
+          "current_visible_entity_transforms_match_capture": true,
+          "source_files_protected_unchanged": 102,
+          "map_open": true,
+          "mira_book_open": true,
+          "rolled_map_hidden": true
+        },
+        "painting_notes": [
+          "Preserve approved downward table/map/ground/empty chair framing. Actors upper bodies are largely cropped; Elea explicitly accepted this shown image.",
+          "Do not raise/recompose camera, add complete heads/bodies, put people into empty chair or move offscreen/occluded roles into frame.",
+          "Large thin rectangle is unfolded oilpaper map; small one is Mira open notebook; keep exact scale/placement.",
+          "Fixed character clothing and classical watercolor B style only for visible parts; no labels/UI or new geography/story revelations."
+        ],
+        "stop": "H03 handoff complete; await ChatGPT illustration and Elea art review. No H04, deployment, or Codex AI image.",
+        "handoff_method": "Verified Drive package plus copyable prompt; no automatic cross-chat message."
       }
     ],
-    "latest_approved_handoff_preserved": "ART03D-H02-v001",
     "abandoned_candidates": [
       {
         "scene_id": "H02",
@@ -453,6 +643,7 @@
       }
     ],
     "current_camera_capture": {
+      "name": "ART03D_H03_導演調整_v001",
       "position_m": [
         -5.849999904632568,
         17.80000114440918,
@@ -463,8 +654,9 @@
         0.05999999865889549,
         0
       ],
-      "source_live_camera": "ART03D_H02_導演調整_v002",
-      "note": "Director-designated H03 camera, preserve actual transform/lens despite old object name"
+      "staging_sha256": "cb8bfe8f01e97327cfde78bd610ff336243bf981594f107b82658d96d9968978",
+      "view_layer": "ART03D_H03_展圖核對運單",
+      "source": "Elea actual camera retained. Approved preview and staging copied byte-identically, no re-render/crop or actor rearrangement after approval."
     },
     "current_story_state": {
       "state": "open_map_cart_clue",
@@ -478,7 +670,14 @@
       "open_map": true,
       "mira_book_open": true,
       "rolled_map_hidden": true
-    }
+    },
+    "story_nodes": [
+      "hall_map",
+      "cartclue",
+      "cart_confirm"
+    ],
+    "previous_approved_handoff_preserved": "ART03D-H02-v001",
+    "latest_approved_handoff": "ART03D-H03-v002"
   },
   "review_log": [
     {
