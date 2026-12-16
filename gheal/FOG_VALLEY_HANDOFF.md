@@ -1,3 +1,24 @@
+## 2026-12-16｜ART-03D H03 v002構圖已核准，完整資料包已備份交接
+
+**狀態：composition_approved_handoff_ready。** Elea看過H03-preview-gray-v002，得知畫面偏重桌面／地圖、站立人物上半身多被裁出畫外，並被詢問鏡位／人物／構圖是否符合想法後，明確回覆「確認」。本次核准這個實際裁切，不能抬鏡頭或補全人物來替導演改構圖。正式插畫仍待ChatGPT繪製及Elea美術審核。
+
+- [H03完整成果資料夾](https://drive.google.com/drive/folders/1__vK508IADnlQJVq6cm266a5sap1YI2F)
+- [Elea實際核准灰模](https://drive.google.com/file/d/1cQx8YulIJmMM5pTl5rY_GLQyJDv1sdNQ/view?usp=drivesdk)｜[乾淨底圖](https://drive.google.com/file/d/1r9Of9yz8XuNTsociq3R2m03NO824n17N/view?usp=drivesdk)
+- [人物道具標註](https://drive.google.com/file/d/1eZdP5bWg1qU0lurwuFr1BvDxEDL10bbb/view?usp=drivesdk)｜[鏡位位置朝向圖](https://drive.google.com/file/d/1PwIw_6P6HZxqpVxc2d2U_9xDDfgQ5Jcs/view?usp=drivesdk)｜[閱讀區檢查](https://drive.google.com/file/d/1X3ZU9RbfFIJgNApPST_hx1R0yazrl6Oh/view?usp=drivesdk)
+- [scene.json](https://drive.google.com/file/d/1Yyz6BBK2twr6LXQg78dK-tZuppZREaye/view?usp=drivesdk)｜[核准紀錄](https://drive.google.com/file/d/1SPBkSpL06rA1mQl0njwef8Ab6N4QyePx/view?usp=drivesdk)｜[中文繪畫說明](https://docs.google.com/document/d/1qbt72GCB2W6U1vcpWikFCThdSMmd-01k/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true)
+- [完整獨立ZIP](https://drive.google.com/file/d/11St68MCnpUJBBz09vKHQRV4Oet8koFSx/view?usp=drivesdk)｜[完整staging.blend](https://drive.google.com/file/d/1DQGt3jxyqHNEcaBMTSAPdWEQMv_n_Amk/view?usp=drivesdk)
+- [逐檔雲端收據](https://drive.google.com/file/d/1_9zYLvYE2eH43ngXlJfikdhOn5wiooGd/view?usp=drivesdk)｜[最後交付報告](https://docs.google.com/document/d/1waKA8lsjc9CEU-hdKxlxvmj9tbjQyb7v/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true)
+
+**鎖定內容與驗證：** 24mm、(-5.85,17.80,2.09)m、shiftX0.06，完整相機與可見物件矩陣符合原捕捉。核准後沒有重拍、裁切或搬人。director-approved-preview.png、clean-clay.png與原H03-preview-gray-v002.png完全相同，SHA256 113e1510690ceab694ce0d700f8338d2dc27f8b931ef5567977d67f9daec091a；staging.blend即H03-director-work-v002.blend，SHA256 cb8bfe8f01e97327cfde78bd610ff336243bf981594f107b82658d96d9968978。較早blend內待核准字樣保留為捕捉歷史，現在核准以director-approval.json為準。sceneJSON指向真正SET01／ART03D H03模型／雜湊／View Layer（ART03D_H03_展圖核對運單）／相機（ART03D_H03_導演調整_v001），包含34個對應人物／道具及可見幾何；原ART03 H03候選攝影機不適用。
+
+14主檔＋收據＋最後報告共16檔均回讀Drive名稱、bytes、MD5、SHA256、父目錄匹配，資料夾父鏈在10｜3D場景模型，分享權限未改。ZIP13正式項目CRC測試通過，排除AppleDouble；主檔／封包凍結不再改。收據不列自己或其後報告hash，兩者獨立回讀證據列於WORK_QUEUE。102份原模型／卡／鏡位／工具等受保護來源檔bytes／MD5／SHA256不變；H01、H02v001既有交付和H02v002放棄歷史保留，核准狀態不互相套用。
+
+**ChatGPT繪畫重點：** H03採展開油紙地圖、米拉打開小冊子、守橋人站在圖旁的糧車線索狀態。大薄矩形是地圖、小矩形是冊子，保持紙面尺度與位置。保留桌面／地圖／近端地面／前景空椅及局部人物的實際比例；**人物上半身／頭部在畫外就不補，不抬鏡頭、不搬人，不為講完整故事改成全身或全景**，左下空椅也不添加坐人。標註只是投影／局部幾何邊界提示，不保證未被遮擋或完整人物必須出現。依固定人物服裝與古典水彩B風格繪製實際可見部位，不改地理、不提前揭露劇情資訊、不加標籤或閱讀UI。透過Drive讀核准圖、sceneJSON、標註、鏡位、核准紀錄及參考來源，不要求Elea搬運檔案。
+
+構圖已核准，正式插畫未核准。Codex沒有AI生圖、不進H04、不部署，不改小說／地圖／V5.1／取景台程式，無研究加測或core-v004。本次提供已驗證資料包與可複製交接文字，沒有自動向另一個ChatGPT對話傳送訊息；交付後停止等待Elea美術審核及下一步指示。
+
+---
+
 ## 2026-12-16｜H03已切展開地圖／糧車線索狀態，原鏡位灰模待Elea確認
 
 Elea明確指示：「對，改成展開地圖、討論糧車線索的狀態，保留我現在的鏡位，輸出灰模給我確認。」已先備份live狀態，保留24mm、(-5.85,17.80,2.09)m、shiftX0.06及完整相機矩陣，切換既有ART03_H03人物／道具配置：守橋人站到展開油紙地圖旁、米拉的小冊子打開，初段捲圖及其他鏡位代理隱藏。建築與長桌未移動，未自行新增人物站位或改鏡頭。
