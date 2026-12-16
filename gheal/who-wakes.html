@@ -249,16 +249,34 @@ function quote(text, source) {
   return box;
 }
 
-function stripLead(text) {
-  return text.replace(/^\s*(他們|她們|祂們|他|她|祂|你)?\s*(需要|應該|要)?\s*明白\s*[，,：:、]?\s*/, '');
+const LEAD_PRONOUN = /^\s*(他們|她們|祂們|你們|他|她|祂|它|你)\s*/;
+const KEEP = ['他人', '其他', '利他', '他處', '他方', '他鄉', '吉他', '迷你'];
+
+function swapPronouns(text) {
+  let out = text;
+  KEEP.forEach((word, i) => { out = out.split(word).join('\u0000' + i + '\u0000'); });
+  out = out
+    .replace(/(他們|她們|祂們|你們)/g, '我們')
+    .replace(/[他她祂你]/g, '我');
+  KEEP.forEach((word, i) => { out = out.split('\u0000' + i + '\u0000').join(word); });
+  return out;
 }
 
-function toSelf(text) {
-  return stripLead(text)
-    .replace(/(他們|她們|祂們|他們家)/g, '我們')
-    .replace(/[他她祂]/g, '我')
-    .replace(/你們/g, '我們')
-    .replace(/你/g, '我');
+/* 回傳 {before, after}：原句（主角是對方）與換成「我」的句子 */
+function sentences() {
+  const who = answers.who;
+  const raw = answers.need.trim().replace(/[。.]+$/, '');
+  const framed = raw.match(/^\s*(他們|她們|祂們|你們|他|她|祂|它|你)?\s*(需要|應該|要)?\s*明白\s*[，,：:、]?\s*(.+)$/);
+  if (framed) {
+    const body = framed[3];
+    return {before: who + '，需要明白：' + body, after: '我，需要明白：' + swapPronouns(body)};
+  }
+  const led = raw.match(LEAD_PRONOUN);
+  if (led) {
+    const rest = raw.slice(led[0].length);
+    return {before: who + rest, after: '我' + swapPronouns(rest)};
+  }
+  return {before: who + '，需要明白：' + raw, after: '我，需要明白：' + swapPronouns(raw)};
 }
 
 /* 開始 */
@@ -337,7 +355,7 @@ function meditation() {
 /* 第 1 步：誰需要醒過來 */
 function stepWho() {
   const who = field('這世界上，我最希望誰能醒過來？', 'who', {rows:1, placeholder:'可以是一個人，也可以是一群人'});
-  const need = field('他需要明白什麼？', 'need', {rows:3, placeholder:'例如：不是每件事都要照他的意思'});
+  const need = field('他需要明白什麼？', 'need', {rows:3, placeholder:'例如：他需要多為別人著想'});
   const form = stepForm([who, need], ([whoText, needText]) => {
     answers.who = whoText;
     answers.need = needText;
@@ -352,9 +370,10 @@ function stepWho() {
 function stepTurn() {
   const section = node('section');
   const original = node('p', '你寫的是：', 'small');
-  const before = node('p', answers.who + '，需要明白：' + stripLead(answers.need), 'lead');
+  const pair = sentences();
+  const before = node('p', pair.before, 'lead');
   const now = node('p', '現在，把主詞換成自己：', 'small');
-  const after = node('p', '我，需要明白：' + toSelf(answers.need), 'lead');
+  const after = node('p', pair.after, 'lead');
   after.style.fontWeight = '600';
   const hint = node('p', '如果句子讀起來不順，在心裡自己調成通順的樣子。意思不變，只是主角換成你。', 'small');
   const instruction = node('p', '不解釋，不辯護。默念三次，看看心裡起了什麼。聽見磬聲，再繼續。', 'small');
@@ -412,7 +431,7 @@ function stepMaterial() {
     stepExperience();
   });
   show(eyebrow(3), node('h1', '我的材料'),
-    node('p', '我需要明白：' + toSelf(answers.need), 'small'),
+    node('p', sentences().after, 'small'),
     form, quote(healQuote, bookSource));
 }
 
@@ -442,8 +461,8 @@ function closing() {
 function rows() {
   return [
     ['我最希望醒過來的', answers.who],
-    ['他需要明白', stripLead(answers.need)],
-    ['換成我', '我，需要明白：' + toSelf(answers.need)],
+    ['他需要明白', sentences().before],
+    ['換成我', sentences().after],
     ['心裡的反應', answers.reaction + (answers.reactionNote ? '\n' + answers.reactionNote : '')],
     ['找上我的經歷', answers.path],
     ['我能給的', answers.gift],
