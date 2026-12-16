@@ -40,7 +40,7 @@
     "task_id": "ART-03D",
     "owner": "Elea director / Codex staging assistant",
     "status": "awaiting_explicit_director_preview_approval",
-    "execution": "Elea reselected H03 camera; backed up live state, retained approved v002, rendered new v003 with unchanged existing open-map/notebook story staging.",
+    "execution": "Added one director-requested neutral standing proxy before near short edge of table; all existing object local transforms and camera unchanged; H03v004 actual gray preview ready for review.",
     "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
     "scope": "One shot at a time; H01 only. Elea directs real camera/actors, Codex renders gray preview after selection, explicit approval required before locked package/Drive handoff. Do not start H02.",
     "started_at": "2026-12-15T07:18:52.772Z",
@@ -69,10 +69,10 @@
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
     "base_model": "models/episode1-sets-v001.blend",
-    "source_staging": "review/ART-03D/H03-director-20261216-132043/H03-director-work-v003.blend",
+    "source_staging": "review/ART-03D/H03-director-20261216-132043/H03-director-work-v004.blend",
     "source_camera": "Elea actual24mm live selection",
     "working_camera": "ART03D_H03_導演調整_v003",
-    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v003.blend",
+    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v004.blend",
     "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/backup/live-H03-selection-before.blend",
     "checks": {
       "protected_files_unchanged": 102,
@@ -83,10 +83,10 @@
       "trial_preview": "Rendered 1920x1080; actual Elea camera, no UI/labels, no AI",
       "h03_preview": "Exact v002 image; table/map focus and cropped upper bodies accepted explicitly by Elea"
     },
-    "cloud_status": "H03v003_not_uploaded_pending_approval;H03v002_verified_approved_handoff_preserved",
+    "cloud_status": "H03v004_not_uploaded_pending_approval;v002_approved_handoff_preserved",
     "prior_art03": "14 scenes/21 candidate views remain archived, not director-approved; prior completed task record preserved",
     "art_status": "Existing H01/H02 illustrations held for watercolor/style continuity only; not final composition restrictions or approved masters. S01/S02/S04 and ART02 held status unchanged.",
-    "stop": "Show H03v003 actual gray image; wait for explicit director preview approval before new handoff. No H04 or autonomous re-composition.",
+    "stop": "Show actual H03v004 preview and await Elea explicit composition approval. New figure identity unassigned, do not invent a named character. No new handoff or H04 yet.",
     "trial_handoffs": [
       {
         "task_id": "ART-03D",
@@ -242,11 +242,11 @@
     ],
     "current_preview": {
       "scene_id": "H03",
-      "shot_id": "ART03D-H03-v003",
-      "version": "v003",
+      "shot_id": "ART03D-H03-v004",
+      "version": "v004",
       "status": "awaiting_explicit_director_preview_approval",
-      "local_path": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-preview-gray-v003.png",
-      "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v003.blend",
+      "local_path": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-preview-gray-v004.png",
+      "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v004.blend",
       "camera": "ART03D_H03_導演調整_v003",
       "view_layer": "ART03D_H03_展圖核對運單",
       "position_m": [
@@ -259,11 +259,29 @@
         0.05999999865889549,
         0
       ],
-      "preview_sha256": "657b32994431c1161ce1ad07b819aff611e9f156a9fd643f35aa1ba8efe9c12a",
-      "staging_sha256": "9cacee99aceb2dae3774487cd23ff14126f619a793eaac39739a251ebe2d00e5",
+      "preview_sha256": "b8e46e87448d04c96f1ba316114d31c80561e3feb883e369113613eb030e7565",
+      "staging_sha256": "9379348a6c7f8875dd7c096c41727d37e88b4772ed7b26b0dce724bda65cde09",
       "director_approval": null,
       "cloud_status": "not_uploaded_pending_approval",
-      "previous_approved_version": "ART03D-H03-v002 remains archived; its approval does not apply to v003"
+      "added_entities": [
+        {
+          "id": "ART03D.H03.短邊前人形_v004",
+          "identity": "未指定人物",
+          "identity_status": "not_assigned_by_director",
+          "kind": "actor",
+          "pose": "stand",
+          "position_m": [
+            -6.5,
+            19.100000381469727,
+            0.10000000149011612
+          ],
+          "rotation_z_rad": 3.141592653589793,
+          "height_m": 1.76,
+          "relation": "Near short table edge, faces north toward table"
+        }
+      ],
+      "request_verbatim": "我要在桌子短邊前，多一個人形",
+      "previous_versions": "v003 and earlier preserved; v002 prior approved handoff unchanged"
     },
     "approved_handoffs": [
       {
