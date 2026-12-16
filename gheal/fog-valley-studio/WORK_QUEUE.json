@@ -2184,5 +2184,21 @@
     ],
     "date": "2026-12-15",
     "current_workflow": "existing export and Codex upload"
+  },
+  "set02_phase1": {
+    "task_id": "SET-02",
+    "status": "running",
+    "scope": [
+      "S06",
+      "S07A",
+      "S07B",
+      "S07C",
+      "S08",
+      "S08N"
+    ],
+    "base_model": "episode1-sets-v001.blend via art03-layout-v003.blend",
+    "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
+    "started_at": "2026-12-16T21:35:38.470Z",
+    "director_approval": "pending"
   }
 }
