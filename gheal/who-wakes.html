@@ -371,10 +371,34 @@ function stepWho() {
     answers.who = whoText;
     answers.need = needText;
     record('醒-1-誰', whoText, needText);
-    stepTurn();
+    snowMeditation();
   });
   show(eyebrow(1), node('h1', '誰需要醒過來'),
     node('p', '寫得越真越好。不必客氣，也不必公平。', 'lead'), form);
+}
+
+/* 第 1 步與第 2 步之間：冰雪中的靜心 */
+function snowMeditation(revisit = false) {
+  const section = node('section', '', 'quiet');
+  const guide = node('p', '閉上眼睛。想像你站在一片冰天雪地裡，四周白茫茫，風很冷。你身上穿著一件厚厚的羽絨衣。環境是冷的，頭腦是冷的，只有身體跟心是暖的。靜靜待在那份暖裡。聽見磬聲，再睜開眼。', 'lead');
+  section.append(node('h1', '靜心'), guide);
+  show(section);
+  const reveal = () => {
+    guide.remove();
+    const question = node('p', '如果該醒的是我自己呢？');
+    question.style.cssText = 'font-size:clamp(28px,7vw,44px);line-height:1.4;font-weight:600;margin:28px 0 8px';
+    const actions = node('div', '', 'actions');
+    const next = button('繼續', () => stepTurn(), 'primary');
+    actions.append(backButton(stepWho), next);
+    section.replaceChildren(question, actions);
+    next.focus();
+  };
+  if (revisit) { reveal(); return; }
+  const ring = node('div', '', 'ring');
+  ring.setAttribute('aria-hidden', 'true');
+  section.append(ring);
+  if (!fast && seconds !== -99) primeBowl();
+  afterQuiet(seconds, reveal);
 }
 
 /* 第 2 步：換主詞 */
@@ -389,7 +413,7 @@ function stepTurn(revisit = false) {
   const hint = node('p', '如果句子讀起來不順，在心裡自己調成通順的樣子。意思不變，只是主角換成你。', 'small');
   const instruction = node('p', '不解釋，不辯護。默念三次，看看心裡起了什麼。聽見磬聲，再繼續。', 'small');
   const back = node('div', '', 'actions');
-  back.append(backButton(stepWho));
+  back.append(backButton(() => snowMeditation(true)));
   section.append(eyebrow(2), node('h1', '換一個主詞'), original, before, now, after, hint, instruction, back);
   show(section);
   if (revisit) {
