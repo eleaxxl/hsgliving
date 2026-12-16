@@ -39,14 +39,14 @@
   "next_task": {
     "task_id": "ART-03D",
     "owner": "Elea director / Codex staging assistant",
-    "status": "room_arrangement_editing_pending_review",
-    "execution": "Corrected10 reversed side chairs, added4 neutral figures, prepared33 Chinese-named movable actor roots, native movement/rotation tests passed; wait for Elea arrangement trial.",
+    "status": "awaiting_explicit_director_preview_approval",
+    "execution": "Elea finished rearranging room actors and requested recapture. Saved exact current camera/33 actor poses with corrected chairs as H03v007; clean1920x1080 gray image awaiting explicit approval.",
     "instruction_path": "gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md",
     "scope": "One shot at a time; H01 only. Elea directs real camera/actors, Codex renders gray preview after selection, explicit approval required before locked package/Drive handoff. Do not start H02.",
     "started_at": "2026-12-15T07:18:52.772Z",
     "current_scene": "H03｜守橋人與地圖",
     "story_node": "cart_confirm",
-    "current_step": 3,
+    "current_step": 5,
     "director_approval": null,
     "approved_shots": [
       {
@@ -69,10 +69,10 @@
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
     "script_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
     "base_model": "models/episode1-sets-v001.blend",
-    "source_staging": "review/ART-03D/H03-director-20261216-132043/H03-director-work-v006-ui.blend",
+    "source_staging": "review/ART-03D/H03-director-20261216-132043/H03-director-work-v007.blend",
     "source_camera": "Elea actual24mm live selection",
     "working_camera": "ART03D_H03_導演調整_v003",
-    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v006-ui.blend",
+    "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v007.blend",
     "local_backup": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/backup/live-H03-selection-before.blend",
     "checks": {
       "protected_files_unchanged": 102,
@@ -83,10 +83,10 @@
       "trial_preview": "Rendered 1920x1080; actual Elea camera, no UI/labels, no AI",
       "h03_preview": "Exact v002 image; table/map focus and cropped upper bodies accepted explicitly by Elea"
     },
-    "cloud_status": "v006_ui_local_editing; earlier approved handoffs retained",
+    "cloud_status": "H03v007_not_uploaded_pending_approval;old_approved_handoffs_preserved",
     "prior_art03": "14 scenes/21 candidate views remain archived, not director-approved; prior completed task record preserved",
     "art_status": "Existing H01/H02 illustrations held for watercolor/style continuity only; not final composition restrictions or approved masters. S01/S02/S04 and ART02 held status unchanged.",
-    "stop": "Assist Elea one step at a time moving figures. After she finishes arrangement, render exact current state for explicit approval before new Drive handoff. No H04, illustration, addon feature development or research.",
+    "stop": "Show H03v007 actual current arrangement gray preview and ask Elea whether camera/people/composition match intent. Await explicit approval before locked Drive handoff; no H04 or AI images.",
     "trial_handoffs": [
       {
         "task_id": "ART-03D",
@@ -242,11 +242,11 @@
     ],
     "current_preview": {
       "scene_id": "H03",
-      "shot_id": "ART03D-H03-v006",
-      "version": "v006",
-      "status": "room_arrangement_editing_pending_review",
-      "local_path": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-preview-gray-v006.png",
-      "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v006-ui.blend",
+      "shot_id": "ART03D-H03-v007",
+      "version": "v007",
+      "status": "awaiting_explicit_director_preview_approval",
+      "local_path": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-preview-gray-v007.png",
+      "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v007.blend",
       "camera": "ART03D_H03_導演調整_v003",
       "view_layer": "ART03D_H03_展圖核對運單",
       "position_m": [
@@ -259,10 +259,13 @@
         0.05999999865889549,
         0
       ],
-      "preview_sha256": "2ad5b9c490b8e0f43d97fc1462892a3caf607ed01d159afd340497e9c0acc01b",
+      "preview_sha256": "65aef7bc0ecb6530541745875b1ab4a2c4aa75a97dd26a8f98db10ca40839e60",
+      "staging_sha256": "28409c7c88f1d2600d5f4571fdbb884e9da7737d560877e71889d4e7b2558be5",
+      "actor_count": 33,
+      "actor_metadata": "H03-preview-state-v007 actors[] includes current transforms, Chinese root names, source IDs and unspecified extras; do not restore old ART03 actor positions.",
       "director_approval": null,
-      "cloud_status": "not_uploaded_room_arrangement_in_progress",
-      "entity_metadata": "Use actors[] in H03-preview-state-v006 and art03d_source_id mapping. Root names changed to Chinese and four new actors added; legacy ART03.H03 object-name lookup alone is insufficient."
+      "cloud_status": "not_uploaded_pending_approval",
+      "capture_checks": "Camera and all current actor world transforms exactly unchanged during render; corrected chair orientations, map and notebook retained."
     },
     "approved_handoffs": [
       {
@@ -659,7 +662,7 @@
     "latest_approved_handoff": "ART03D-H03-v002",
     "room_editing_session": {
       "version": "v006-ui",
-      "status": "room_arrangement_editing_pending_review",
+      "status": "arrangement_captured_as_v007_pending_review",
       "authorization": "Elea directly requested reverse misoriented chairs, add more people and provide a way to move them.",
       "local_workfile": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v006-ui.blend",
       "local_workfile_sha256": "7e0f6b4ff89ee75a47660b5d70b987ea6a466360422aa5873082ad4d16fa9083",
@@ -710,7 +713,8 @@
         "ui_sidebar_auto_expand": "Automatic native sidebar header clicks did not visibly expand people panel; actor-list/root and native transform route prepared and verified instead.",
         "reopen_without_addon": "Native actor list/root parenting/locks work from saved blend; V0.1.1 sidebar requires existing normal activation if restarted."
       },
-      "history": "Old frozen SET01/ART03 and H01/H02/H03 approved handoffs retained. Chair correction is local room staging override explicitly requested, no edits to original models/map/novel/game; no new general tool feature."
+      "history": "Old frozen SET01/ART03 and H01/H02/H03 approved handoffs retained. Chair correction is local room staging override explicitly requested, no edits to original models/map/novel/game; no new general tool feature.",
+      "latest_capture": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v007.blend"
     }
   },
   "review_log": [
