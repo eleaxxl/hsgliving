@@ -1,0 +1,140 @@
+{
+ "N-D1 北牆原位、鎮長家北移 35 m": {
+  "walled_m2": 79608,
+  "ew_m": 461,
+  "ns_m": 207,
+  "ratio": 2.23,
+  "houses_inside": 248,
+  "zones": {
+   "T01": 25,
+   "T02": 65,
+   "T03": 116,
+   "T04": 7,
+   "T05": 35
+  },
+  "north_gate": [
+   -40,
+   161.04
+  ],
+  "mayor_house_center": [
+   -1,
+   106
+  ],
+  "mayor_property": [
+   -20,
+   20,
+   94,
+   147
+  ],
+  "property_to_wall_clear_m": 11.0,
+  "mayor_outbound_m": 170,
+  "mayor_cases": [
+   {
+    "speed": 2.0,
+    "after_alarm_s": 126,
+    "after_guard_s": 101
+   },
+   {
+    "speed": 1.6,
+    "after_alarm_s": 152,
+    "after_guard_s": 127
+   }
+  ],
+  "guard_to_clinic_clear_m": 15.25,
+  "clinic_to_property_clear_m": 39.5,
+  "side_door_to_mill_m_approx": 256,
+  "guard_11min_route_m_approx": 608
+ },
+ "N-D2 北牆外推、鎮長家北移 45 m": {
+  "walled_m2": 89145,
+  "ew_m": 461,
+  "ns_m": 231,
+  "ratio": 2.0,
+  "houses_inside": 279,
+  "zones": {
+   "T01": 29,
+   "T02": 74,
+   "T03": 134,
+   "T04": 7,
+   "T05": 35
+  },
+  "north_gate": [
+   -40,
+   185
+  ],
+  "mayor_house_center": [
+   -1,
+   116
+  ],
+  "mayor_property": [
+   -20,
+   20,
+   104,
+   170
+  ],
+  "property_to_wall_clear_m": 12.0,
+  "mayor_outbound_m": 180,
+  "mayor_cases": [
+   {
+    "speed": 2.0,
+    "after_alarm_s": 131,
+    "after_guard_s": 106
+   },
+   {
+    "speed": 1.6,
+    "after_alarm_s": 158,
+    "after_guard_s": 133
+   }
+  ],
+  "guard_to_clinic_clear_m": 15.25,
+  "clinic_to_property_clear_m": 49.5,
+  "side_door_to_mill_m_approx": 256,
+  "guard_11min_route_m_approx": 608
+ },
+ "N-D3 ＝D2＋東西各內收（概念）": {
+  "walled_m2": 75986,
+  "ew_m": 399,
+  "ns_m": 231,
+  "ratio": 1.73,
+  "houses_inside": 234,
+  "zones": {
+   "T01": 29,
+   "T02": 61,
+   "T03": 109,
+   "T04": 7,
+   "T05": 28
+  },
+  "north_gate": [
+   -40,
+   185
+  ],
+  "mayor_house_center": [
+   -1,
+   116
+  ],
+  "mayor_property": [
+   -20,
+   20,
+   104,
+   170
+  ],
+  "property_to_wall_clear_m": 12.0,
+  "mayor_outbound_m": 180,
+  "mayor_cases": [
+   {
+    "speed": 2.0,
+    "after_alarm_s": 131,
+    "after_guard_s": 106
+   },
+   {
+    "speed": 1.6,
+    "after_alarm_s": 158,
+    "after_guard_s": 133
+   }
+  ],
+  "guard_to_clinic_clear_m": 15.25,
+  "clinic_to_property_clear_m": 49.5,
+  "side_door_to_mill_m_approx": 221,
+  "guard_11min_route_m_approx": 614
+ }
+}
