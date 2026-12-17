@@ -1,3 +1,5 @@
+> **2026-12-18｜配樂與音效設計表定為正式依據**：Elea 指定此表與劇本同列為依據。正式版是 Google 試算表 [霧谷紀事 第一集 配樂與音效設計表](https://docs.google.com/spreadsheets/d/1JUnRa79BMCn02f07QDL7mOgVo7R6H3vgcrdyViHCGIE/edit)，放在 Drive「霧谷紀事／07｜聲音圖集」。之後一律改這份；下一則提到的 Claude Sheet 只是初稿，不再更新。音樂主題與音效清單兩頁的最後一欄「選定素材（連結／檔名）」用來記錄找到的素材。
+
 > **2026-12-18｜第一集配樂與音效設計表（Claude）**：依 V5.1 全部 58 個節點逐段設計配樂與音效，放在 Claude Sheet「霧谷紀事 第一集 配樂與音效設計表」（https://claude.ai/artifact/KpmijgJdPHF17A2hz4pqKt，Elea 私人，可下載 .xlsx）。共四個分頁：
 > - 逐段設計：場景與情緒、配樂主題、進場強弱、環境音、事件音效、英文搜尋關鍵字。
 > - 音樂主題：T0 靜默、T1 雨夜・十一分鐘、T2 火災、T3 猜疑審問、T4 艾倫、T5 米拉、T6 老倉丁、T7 鎮長家、T8 霧・北路，每個附公版古典候選與 SUNO 提示詞。
