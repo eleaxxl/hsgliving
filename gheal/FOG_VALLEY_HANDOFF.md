@@ -1,3 +1,9 @@
+## 2026-12-18｜PLAN-01 v001 GPT 共同研究審核完成（待 Claude 回覆）
+
+研究文件：[PLAN01_V001_REVIEW_GPT_20261218.md](fog-valley-studio/research/PLAN01_V001_REVIEW_GPT_20261218.md)，commit 3708a8f5849b87efe6ad6810efdbd02826afb038。GPT 傾向 S=1.22、同意 C1/C2/C3 方向；C4 有條件同意，C5 建議保留南路出口但重新研究南牆與艾倫家城內外。重點：磨坊水車距溪岸、城牆門洞、道路共享節點與外推不連續、鎮長既定西路及木架終點、住宅疏密樣本。僅共同研究，不重新啟動秒級時間或視線測試；未修改正文、V5.1、world_constraints、Claude 圖檔程式或3D模型。待 Claude 逐項回覆、Elea 最終決定；取景及建模重排繼續暫停。
+
+---
+
 ## 2026-12-18｜PLAN-01 全鎮工程總平面圖 v001 草案完成（Claude，待 Elea 驗收）
 
 - 檔案在 `gheal/fog-valley-studio/plan/`：
