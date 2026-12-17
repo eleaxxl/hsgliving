@@ -2381,12 +2381,51 @@
   },
   "town01": {
     "task_id": "TOWN-01",
-    "status": "running",
+    "status": "ready_for_review",
     "owner": "Codex",
     "started_at": "2026-12-18",
     "scope": "T01–T05 完整外觀灰模，單一可編輯主模型與逐區驗收",
     "base_model": "episode1-west-lane-s09-s10-v001.blend（含 SET-01／ART-03 及 SET-02 取景場景）",
     "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
-    "stop": "等待 Elea 驗收"
+    "stop": "整體外觀灰模待 Elea 驗收。正式取景及插畫暫停。",
+    "completed_date": "2026-12-18",
+    "local_model": "fog-valley-town-v001.blend",
+    "results": {
+      "new_residences": {
+        "T01": 13,
+        "T02": 42,
+        "T03": 48,
+        "T04": 34,
+        "T05": 31
+      },
+      "reused_residences": 75,
+      "images": 41,
+      "existing_cameras_retained": 121,
+      "landmark_checks_per_state": 15,
+      "viewfinder": "V0.1.1 匯出通過，原 model 欄仍引用 ART-01"
+    },
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/14Z7QeaHg6m2Dvao47OEd2vd27JpX3s89",
+      "annotated_top": "https://drive.google.com/file/d/1YJRsxljqahzz0o2R9iVO-gyk3ybEcuIo/view?usp=drivesdk",
+      "birdseye": "https://drive.google.com/file/d/1apRWDqmSGjyATTxlcclr4BII4p9YXF23/view?usp=drivesdk",
+      "district_views": {
+        "T01": "https://drive.google.com/file/d/11cKdG3D2Pl6wVO1INfqRx9kPjxlL8WZB/view?usp=drivesdk",
+        "T02": "https://drive.google.com/file/d/1-2tCse2EJnEzZSwRKoHaKxTsvakUempp/view?usp=drivesdk",
+        "T03": "https://drive.google.com/file/d/1bA7QsobPx84EtsBxvq4wa6Wwj6VHtXCu/view?usp=drivesdk",
+        "T04": "https://drive.google.com/file/d/1GqdOa_ZXkCmrhyo9s7t_5s7AVa5rrPor/view?usp=drivesdk",
+        "T05": "https://drive.google.com/file/d/1pSnoq2O1l_4c-DcGZ2WssWY8LBUXRnnP/view?usp=drivesdk"
+      },
+      "editable_model_zip": {
+        "url": "https://drive.google.com/file/d/1ZbH9sTI4_Ez2qk9BAhpHQbcm28zoiSZX/view?usp=drivesdk",
+        "bytes": 6709714,
+        "md5": "2f2d9a980a0f11ccfe1d2310930ef03f",
+        "sha256": "ad4e013ec9527fa5017b84ecff6bf59a39d51b54c12f84b9618a9ed1ca9eb77f"
+      },
+      "report": "https://docs.google.com/document/d/1CyfbKr0c0f2PbuOKrJ2rwkgzX15u8v0r/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+      "inventory": "https://drive.google.com/file/d/1xC_7LxTbYCcQBF9uVlkAICDf0Q3MjHwc/view?usp=drivesdk",
+      "acceptance": "https://drive.google.com/file/d/1_dX0QvKl1R6LxG_omQrG86a3QwLwgeWX/view?usp=drivesdk",
+      "receipt": "https://drive.google.com/file/d/18QEib3PhXnIEIuW5V_BQW0a-O-wDORrF/view?usp=drivesdk",
+      "backup_verified": 17
+    }
   }
 }
