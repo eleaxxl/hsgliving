@@ -4,7 +4,7 @@ Elea 確認 S08N.webp 存入歸檔，列正式定稿候選：[原圖](https://dr
 
 ---
 
-> **2026-12-18｜配樂與音效設計表定為正式依據**：Elea 指定此表與劇本同列為依據。正式版是 Google 試算表 [霧谷紀事 第一集 配樂與音效設計表](https://docs.google.com/spreadsheets/d/1JUnRa79BMCn02f07QDL7mOgVo7R6H3vgcrdyViHCGIE/edit)，放在 Drive「霧谷紀事／07｜聲音圖集」。之後一律改這份；下一則提到的 Claude Sheet 只是初稿，不再更新。音樂主題與音效清單兩頁的最後一欄「選定素材（連結／檔名）」用來記錄找到的素材。
+> **2026-12-18｜配樂與音效設計表定為正式依據**：Elea 指定此表與劇本同列為依據。正式版是 Google 試算表 [霧谷紀事 第一集 配樂與音效設計表](https://docs.google.com/spreadsheets/d/1JUnRa79BMCn02f07QDL7mOgVo7R6H3vgcrdyViHCGIE/edit)，放在 Drive「霧谷紀事／07｜聲音圖集」。之後一律改這份；下一則提到的 Claude Sheet 只是初稿，不再更新。音樂主題與音效清單兩頁的最後一欄「選定素材（連結／檔名）」用來記錄找到的素材。12/18 新增「候選素材」分頁，第一批是鐘聲、雨聲、T1〈雨滴〉、T5〈吉姆諾佩迪〉，附連結與授權；由 Elea 試聽、下載後交 Claude 剪輯。
 
 > **2026-12-18｜第一集配樂與音效設計表（Claude）**：依 V5.1 全部 58 個節點逐段設計配樂與音效，放在 Claude Sheet「霧谷紀事 第一集 配樂與音效設計表」（https://claude.ai/artifact/KpmijgJdPHF17A2hz4pqKt，Elea 私人，可下載 .xlsx）。共四個分頁：
 > - 逐段設計：場景與情緒、配樂主題、進場強弱、環境音、事件音效、英文搜尋關鍵字。
