@@ -2352,5 +2352,31 @@
         ]
       }
     }
+  },
+  "s09_s10_environment": {
+    "task_id": "S09-S10",
+    "scope": "西側巷道及磨坊周邊灰模",
+    "version": "v001",
+    "status": "ready_for_review",
+    "updated_date": "2026-12-18",
+    "base_model": "S09-director-work-v003.blend",
+    "workfile": "episode1-west-lane-s09-s10-v001.blend",
+    "artifacts": {
+      "folder": "https://drive.google.com/drive/folders/12n-dvZEjxycqZZesXWyzkNYalTRSBdxd",
+      "full_route": "https://drive.google.com/file/d/1iEprqTj4IQd8lzLNAM8AMAeUVsXhabdM/view?usp=drivesdk",
+      "alley": "https://drive.google.com/file/d/1hJIxv766cM8fM7nJnZelS4XKffqj0Rwk/view?usp=drivesdk",
+      "mill": "https://drive.google.com/file/d/1JbI_e7Umbti9bhEMMCnnK3Y2PGBwM6_1/view?usp=drivesdk",
+      "mill_overhead": "https://drive.google.com/file/d/1oUiJWKnj84iBnZPdP-siByfOkeDORYC3/view?usp=drivesdk",
+      "guide": "https://docs.google.com/document/d/13nbPYm99Op_lU9rzPqHEU0ERPCslqNEV/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+      "checks": "https://drive.google.com/file/d/1iKYinFqgCmFpZa8iF_ziOzzS-2EX805p/view?usp=drivesdk",
+      "receipt": "https://drive.google.com/file/d/1ss97et8QRfCuov8c6lEK3jGFD2z8N2RY/view?usp=drivesdk",
+      "zip": {
+        "url": "https://drive.google.com/file/d/1DfFnnynFPsVUArBDxbKwpdMelygzWokD/view?usp=drivesdk",
+        "bytes": 11624474,
+        "md5": "cca15198170860daf0b4f83c4bbb2e43",
+        "sha256": "fdba8b9b3537c0de171e8b08ceef4a9f109d678bd3424a25ba215190baa9c3e4"
+      }
+    },
+    "stop": "待 Elea 驗收，S09 插畫及正式取景暫停。TOWN-01 尚未完成。"
   }
 }
