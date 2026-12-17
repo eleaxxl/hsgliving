@@ -2378,5 +2378,15 @@
       }
     },
     "stop": "待 Elea 驗收，S09 插畫及正式取景暫停。TOWN-01 尚未完成。"
+  },
+  "town01": {
+    "task_id": "TOWN-01",
+    "status": "running",
+    "owner": "Codex",
+    "started_at": "2026-12-18",
+    "scope": "T01–T05 完整外觀灰模，單一可編輯主模型與逐區驗收",
+    "base_model": "episode1-west-lane-s09-s10-v001.blend（含 SET-01／ART-03 及 SET-02 取景場景）",
+    "constraints_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
+    "stop": "等待 Elea 驗收"
   }
 }
