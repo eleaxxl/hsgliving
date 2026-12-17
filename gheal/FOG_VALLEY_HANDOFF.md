@@ -1,3 +1,9 @@
+## 2026-12-18｜S08N 夜間糧倉插畫確認歸檔
+
+Elea 確認 S08N.webp 存入歸檔，列正式定稿候選：[原圖](https://drive.google.com/file/d/1DlDRQnmb4mrwzHSMw_X_ZP1gEOgkutkV/view?usp=drivesdk)，靈性工作／霧谷紀事／04 場景圖集，Drive 回讀大小 83632 bytes，未獨立校驗雜湊。對應 end_act「C｜為了眼前急難：老倉丁」，議事廳當晚、出發前夜。老倉丁低頭紮麥袋，守衛肩扛空麻袋，地上繩索、微弱油燈、火後積水，兩人不對視；繩索尚未拾起屬可接受瞬間。依修訂正文稱老師傅，V5.1 遊戲檔仍待同步。S06、S07、S08A/B、S08N 五張已歸檔。未部署，下一場待導演指示。
+
+---
+
 > **2026-12-18｜配樂與音效設計表定為正式依據**：Elea 指定此表與劇本同列為依據。正式版是 Google 試算表 [霧谷紀事 第一集 配樂與音效設計表](https://docs.google.com/spreadsheets/d/1JUnRa79BMCn02f07QDL7mOgVo7R6H3vgcrdyViHCGIE/edit)，放在 Drive「霧谷紀事／07｜聲音圖集」。之後一律改這份；下一則提到的 Claude Sheet 只是初稿，不再更新。音樂主題與音效清單兩頁的最後一欄「選定素材（連結／檔名）」用來記錄找到的素材。
 
 > **2026-12-18｜第一集配樂與音效設計表（Claude）**：依 V5.1 全部 58 個節點逐段設計配樂與音效，放在 Claude Sheet「霧谷紀事 第一集 配樂與音效設計表」（https://claude.ai/artifact/KpmijgJdPHF17A2hz4pqKt，Elea 私人，可下載 .xlsx）。共四個分頁：
