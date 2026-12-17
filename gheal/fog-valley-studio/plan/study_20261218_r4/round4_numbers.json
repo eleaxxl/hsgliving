@@ -1,0 +1,174 @@
+{
+ "v001": {
+  "walled_m2": 79608,
+  "ew_m": 461,
+  "ns_m": 207,
+  "ratio": 2.23,
+  "nonres_m2": 3821,
+  "main_road_m2": 3411,
+  "residential_m2": 72395,
+  "zones": {
+   "T01": {
+    "res_m2": 10100,
+    "houses": 30
+   },
+   "T02": {
+    "res_m2": 26436,
+    "houses": 63
+   },
+   "T03": {
+    "res_m2": 24099,
+    "houses": 116
+   },
+   "T04": {
+    "res_m2": 1839,
+    "houses": 7
+   },
+   "T05": {
+    "res_m2": 9769,
+    "houses": 35
+   }
+  },
+  "houses_inside": 251,
+  "north_gate": [
+   -40,
+   161.04
+  ],
+  "bridgekeeper_house": [
+   -55,
+   148.04
+  ],
+  "council_to_north_gate_m": 163,
+  "mayor_compound_to_wall_clear_m": 72.2
+ },
+ "N-A 局部內凹": {
+  "walled_m2": 72523,
+  "ew_m": 461,
+  "ns_m": 200,
+  "ratio": 2.31,
+  "nonres_m2": 3821,
+  "main_road_m2": 3227,
+  "residential_m2": 65493,
+  "zones": {
+   "T01": {
+    "res_m2": 5395,
+    "houses": 16
+   },
+   "T02": {
+    "res_m2": 25116,
+    "houses": 60
+   },
+   "T03": {
+    "res_m2": 23298,
+    "houses": 112
+   },
+   "T04": {
+    "res_m2": 1839,
+    "houses": 7
+   },
+   "T05": {
+    "res_m2": 9769,
+    "houses": 35
+   }
+  },
+  "houses_inside": 230,
+  "north_gate": [
+   -40,
+   125
+  ],
+  "bridgekeeper_house": [
+   -55,
+   112
+  ],
+  "council_to_north_gate_m": 128,
+  "mayor_compound_to_wall_clear_m": 13.8
+ },
+ "N-B 整段收攏": {
+  "walled_m2": 67637,
+  "ew_m": 461,
+  "ns_m": 174,
+  "ratio": 2.65,
+  "nonres_m2": 3821,
+  "main_road_m2": 3235,
+  "residential_m2": 60600,
+  "zones": {
+   "T01": {
+    "res_m2": 7023,
+    "houses": 21
+   },
+   "T02": {
+    "res_m2": 21192,
+    "houses": 51
+   },
+   "T03": {
+    "res_m2": 20701,
+    "houses": 99
+   },
+   "T04": {
+    "res_m2": 1839,
+    "houses": 7
+   },
+   "T05": {
+    "res_m2": 9769,
+    "houses": 35
+   }
+  },
+  "houses_inside": 213,
+  "north_gate": [
+   -40,
+   125
+  ],
+  "bridgekeeper_house": [
+   -55,
+   112
+  ],
+  "council_to_north_gate_m": 128,
+  "mayor_compound_to_wall_clear_m": 37.8
+ },
+ "N-C 整段收攏＋鎮長家後院北延": {
+  "walled_m2": 67637,
+  "ew_m": 461,
+  "ns_m": 174,
+  "ratio": 2.65,
+  "nonres_m2": 5121,
+  "main_road_m2": 3235,
+  "residential_m2": 59301,
+  "zones": {
+   "T01": {
+    "res_m2": 5724,
+    "houses": 17
+   },
+   "T02": {
+    "res_m2": 21192,
+    "houses": 51
+   },
+   "T03": {
+    "res_m2": 20701,
+    "houses": 99
+   },
+   "T04": {
+    "res_m2": 1839,
+    "houses": 7
+   },
+   "T05": {
+    "res_m2": 9769,
+    "houses": 35
+   }
+  },
+  "houses_inside": 209,
+  "north_gate": [
+   -40,
+   125
+  ],
+  "bridgekeeper_house": [
+   -55,
+   112
+  ],
+  "council_to_north_gate_m": 128,
+  "mayor_compound_to_wall_clear_m": 11.3
+ },
+ "outer_belt": {
+  "houses": "10–15（沿牆第一排 6–8，外側零散 4–7）"
+ },
+ "density_basis": "毛密度：街廓含四周各半條路（B1 66×50 → 48.5、B2 66×56 → 24.4、B3 56×46 → 42.7 戶/ha）。只另扣主路（R1、R2）路面與逐項列出的公共用地，不再另扣 12% 道路。"
+}
