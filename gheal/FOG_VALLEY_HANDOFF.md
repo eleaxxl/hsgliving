@@ -1,3 +1,9 @@
+## 2026-12-18｜S07 帳房調查原圖歸檔
+
+Elea 指示存入 S07.webp，正式定稿候選已備份至靈性工作／霧谷紀事／04 場景圖集：[S07 原圖](https://drive.google.com/file/d/13i-L37xL8TQSRXLAmLgBsisXMKsTQpGV/view?usp=drivesdk)。Drive 回讀確認父資料夾及大小 248968 bytes，未獨立校驗雜湊。採單張插畫，S07A/B/C 不另製作，灰模保留；老倉丁靠近防火門的站位已獲導演允許，其他線索由正文呈現。S06、S07、S08A/B 均已歸檔。未部署。
+
+---
+
 ## 2026-12-18｜S08A、S08B 原圖歸檔
 
 Elea 指示存入兩張正式定稿候選原圖，已備份至靈性工作／霧谷紀事／04 場景圖集，Drive 回讀確認父資料夾及大小：[S08A 搶救麥袋](https://drive.google.com/file/d/1LanMK_c3srg9KvRXSrQIU-B3qVobqAkg/view)（276688 bytes）、[S08B 老倉丁打結](https://drive.google.com/file/d/1FeyfIAr0g9GcFti0s648O124rAoJPvRq/view)（219782 bytes）。同一閱讀節點依 A→B 順序切換，播放器尚未實作，不部署。未獨立校驗雜湊。S07 原圖仍待歸檔。
