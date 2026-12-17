@@ -1,3 +1,13 @@
+## 2026-12-18｜TOWN-01 霧谷鎮完整城鎮外觀 v001｜待 Elea 驗收
+
+五區已整合到 `fog-valley-town-v001.blend`。T01–T05 新增暫定住宅依序為 13、42、48、34、31 棟，共 168 棟；沿用 28 棟 SET-01 住宅與 47 棟西側住宅。補齊住宅前後街廓、門窗屋簷、短巷、院落、城牆、南門和西溪周邊地面，沿用既有地標、道路、室內、火前火後及歷史鏡位。維持新增配置與尺寸暫定。
+
+已重開工作檔，兩種外觀檢視各核對 15 組既有地標及道路，原取景台 V0.1.1 在隔離場景通過匯出。輸出 41 張原始驗收圖及五區圖組，Drive 備份已回讀核對。Elea 待審街坊疏密、院落、南門及水車附近城牆與溪岸關係。正式取景及插畫暫停。
+
+[Drive 成果](https://drive.google.com/drive/folders/14Z7QeaHg6m2Dvao47OEd2vd27JpX3s89) · [全鎮俯視](https://drive.google.com/file/d/1YJRsxljqahzz0o2R9iVO-gyk3ybEcuIo/view?usp=drivesdk) · [全鎮四向鳥瞰](https://drive.google.com/file/d/1apRWDqmSGjyATTxlcclr4BII4p9YXF23/view?usp=drivesdk) · [主模型](https://drive.google.com/file/d/1ZbH9sTI4_Ez2qk9BAhpHQbcm28zoiSZX/view?usp=drivesdk) · [建築清冊](https://drive.google.com/file/d/1xC_7LxTbYCcQBF9uVlkAICDf0Q3MjHwc/view?usp=drivesdk) · [驗收報告](https://docs.google.com/document/d/1CyfbKr0c0f2PbuOKrJ2rwkgzX15u8v0r/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true) · [備份校驗](https://drive.google.com/file/d/18QEib3PhXnIEIuW5V_BQW0a-O-wDORrF/view?usp=drivesdk)
+
+---
+
 ## 2026-12-18｜Elea 定案：TOWN-01 完整城鎮建模（優先於取景）
 
 給 Codex：現在不是為取景建模，而是打造完整可持續使用的霧谷鎮。五區均須完成建物模型：T01 中央區（鎮長家到議事廳）；T02 西側住宅（含守橋人家）；T03 東側住宅；T04 東南區（糧倉、老倉丁家、南門、艾倫家）；T05 西南區（晾衣竿巷、磨坊）。依唯一正式城鎮地圖，保留其他既有地標、道路、西溪、室內模型及歷史鏡位。新增住宅仍暫定，須整體驗收。GPT 建議執行規格：共用世界座標與地形、完整四面外觀及屋頂門窗、自然街廓與院落、角色住宅獨立命名、分區可編輯且整合單一 Blender 主模型；普通民宅暫不做室內及精細材質。各區交付俯視、四方向鳥瞰、行人視角、建築清單，最後全鎮驗收。先盤點既有資產與缺項，保留歷史版本，不擅改正式地圖或固定地標。S09/S10 正式取景與插畫暫停。此為任務方向定案，不代表模型驗收通過。
