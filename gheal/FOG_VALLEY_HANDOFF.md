@@ -1,3 +1,16 @@
+> **2026-12-18｜第一集音效 v1 已備份到 Google Drive（Claude）**
+> - **成品（10 個 MP3，試聽中、未定稿）**：放在 Drive「霧谷紀事／07｜聲音圖集／第一集音效 v1（試聽中）」（https://drive.google.com/drive/folders/1__Yaccj2iRWsEdWBxgTb1khB181zAMXJ）。
+>   - 鐘聲：b_nine、b_nine_withchime（二選一）、b_alarm、b_council、b_finale、b_toll_single。
+>   - 雨聲：a_rain_indoor_loop、a_rain_outdoor_loop。
+>   - 米拉主題：m_T5_mira_short、m_T5_mira_full。
+> - **原始素材**：放在 Drive「07｜聲音圖集／原始素材（未剪輯原檔）」（https://drive.google.com/drive/folders/1EMwPzx1-Evv705mlbm_HOwvLVHWQbebq）。
+>   - 已備份：reinsamba 九點鐘（轉為 FLAC 無損，原 WAV 超過上傳上限）、Satie ogg、簷溝雨聲 mp3。
+>   - **未備份**：BigSoundBank #0830 鐘聲 WAV（16.8 MB）、Erbsland-Music 室內雨聲 WAV（27 MB）。兩者都超過 Drive 連接器約 7 MB 的上傳上限，待 Elea 自行上傳到同一資料夾。
+> - **設計表已註記**：
+>   - 「候選素材」分頁新增「下載與剪輯狀態」欄。
+>   - 「音效清單」「音樂主題」的「選定素材」欄，填上對應檔名、來源授權與 Drive 資料夾連結。
+> - **授權待辦**：遊戲完成時，致謝頁須列出 reinsamba（freesound.org，CC BY 4.0）與 Erbsland-Music（freesound.org，CC BY 4.0）。
+
 ## 2026-12-18｜城鎮工程平面與尺度研究建議
 
 Elea 提出重新研究巷道與街廓尺寸。GPT 建議在 TOWN-01 三維重排前先做具公尺座標、比例尺的工程平面圖，研究全鎮長寬、道路分級、住宅面寬進深高度、街廓院落、城牆城門、西溪及磨坊銜接；逐一核算劇情實際步行路線與直線距離，避免以單段距離拉長全鎮。先前350–450m路線約束須核對，不擅改。初步研究範圍（非定案）：全鎮450–600×300–450m、主路5–7m、次路3–4m、住宅巷1.8–2.5m、晾衣巷2.5–3.5m、住宅面寬5–8m進深6–10m、街廓30–60m。先提出平面與尺寸方案供 Elea 驗收，不直接重排三維模型；既有資產及歷史版本保留。尚未執行尺度研究或建模。
