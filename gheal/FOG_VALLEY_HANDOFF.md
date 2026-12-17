@@ -1,3 +1,11 @@
+## 2026-12-18｜S09／S10 西側巷道及磨坊灰模 v001｜待 Elea 驗收
+
+現有 S09 工作檔另存 `episode1-west-lane-s09-s10-v001.blend`。依正式城鎮底圖補建糧倉往磨坊沿途及磨坊周邊 43 棟暫定灰模，保留原有四棟巷口民宅、道路、磨坊、西溪及相機。七處晾衣配置可分別移動 14 根木竿、7 條繩及 21 件衣物。已重開檔案核對 S09 原鏡位、S10 場景與道具操作。Elea 暫停 S09 插畫，待驗收環境後再正式取景。此為西側局部工作，TOWN-01 全鎮驗收仍待辦。
+
+[成果資料夾](https://drive.google.com/drive/folders/12n-dvZEjxycqZZesXWyzkNYalTRSBdxd) · [全段俯視](https://drive.google.com/file/d/1iEprqTj4IQd8lzLNAM8AMAeUVsXhabdM/view?usp=drivesdk) · [S09 巷內原鏡位](https://drive.google.com/file/d/1hJIxv766cM8fM7nJnZelS4XKffqj0Rwk/view?usp=drivesdk) · [S10 磨坊入口](https://drive.google.com/file/d/1JbI_e7Umbti9bhEMMCnnK3Y2PGBwM6_1/view?usp=drivesdk) · [磨坊街廓俯視](https://drive.google.com/file/d/1oUiJWKnj84iBnZPdP-siByfOkeDORYC3/view?usp=drivesdk) · [雲端校驗](https://drive.google.com/file/d/1ss97et8QRfCuov8c6lEK3jGFD2z8N2RY/view?usp=drivesdk)
+
+---
+
 ## 2026-12-18｜TOWN-01 全鎮外觀灰模補全（優先，待 Codex 執行）
 
 Elea 指示暫停 S09/S10 取景，先完成全鎮外觀。GPT 已對照正式城鎮底圖、SET-01 全鎮俯視、14項外觀總覽及 set-catalog.json。確認 SET-01 僅沿用28個一般住宅量體補門窗，未增加住宅位置；東西長直道路兩側住宅稀疏，晾衣巷空曠，核心區周邊及北門路線缺少街廓，城牆連續性、南側住宅、溪岸及地形背景待實檔清點。既有主要建築、磨坊水車、城門、藥棚、草棚及室內保留。GPT 未開啟全部本機 blend，不能宣稱逐物件驗收。
