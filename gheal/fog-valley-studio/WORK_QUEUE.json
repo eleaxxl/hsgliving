@@ -2567,6 +2567,15 @@
         "date": "2026-12-19",
         "decision": "S10 也一樣，重新思考，我會重新依照現有模型取景",
         "scope": "S10A/B/C 舊構圖退出正式取景基準，保留歷史資產；Elea 依現有 TOWN-02 v002 模型重新導演取景。磨坊實體局部修正與其他城鎮驗收事項不視為已核准。"
+      },
+      "s09_final_art": {
+        "status": "approved_final",
+        "date": "2026-12-19",
+        "source": "Elea supplied illustration from TOWN-02 v002; GPT visual review accepted under Elea conditional approval",
+        "drive_file_id": "1hwHywUz89ed54tl5nrBThCu8shKIw2zs",
+        "url": "https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view?usp=drivesdk",
+        "game_integration": "pending",
+        "camera_match": "not independently verified"
       }
     }
   },
