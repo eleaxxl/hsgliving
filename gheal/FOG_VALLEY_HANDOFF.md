@@ -1,3 +1,9 @@
+## 2026-12-19｜S09 晾衣竿巷新版插畫定案
+
+Elea 提供依 TOWN-02 v002 新模型取景的 S09.webp，授權視覺審核無問題即可定案。GPT 檢視：守衛左前景、三婦女低語、其中一人回望、雨中石板巷及晾衣竿，構圖與敘事氛圍合理，接受定案。原圖已存入 Drive「定稿圖」：[ART-03D-S09-final-town-v002-20261219.webp](https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view?usp=drivesdk)。舊構圖仍為歷史備份。未獨立比對 Blender 相機參數；未修改小說、V5.1 或部署，遊戲整合待辦。S10 仍待新取景／插畫。
+
+---
+
 ## 2026-12-19｜ART-03D S09／S10 新導演工作檔已準備，等待 Elea 選鏡
 
 遵循 Elea 最新授權：舊 S09、S10A/B/C 構圖全部退出正式流程；保留歷史相機與場景。已從 GitHub main 讀取指定八份文件（讀取時 main commit aa3021f5c8286d5ca0e77c8b5e88f327cd18cf32；目前會話目錄非 Git checkout，git pull 未成功，改由 GitHub 直接讀取 main）。從原 TOWN-02 v002 主模型建立兩個獨立完整城鎮工作檔，主模型前後 SHA256 均為 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`。
