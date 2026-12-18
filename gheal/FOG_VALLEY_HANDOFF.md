@@ -1,3 +1,20 @@
+## 2026-12-18｜PLAN-01 Elea 核准 N-D3 方向
+
+- **Elea 核准**：
+  1. 以 N-D3 作為主要方向。
+  2. 鎮長家北移 45 m，建物中心 (−1, 116)。
+  3. 北門移到 (−40, 185)，守橋人家移到 (−56, 170)。
+  4. 磨坊東移 35 m、東門西移 27 m、藥棚在東門外約 90 m。
+- **Elea 原則**：讀者看不到平面圖，城鎮仍然是讀者的想像。平面圖最主要是合理，不必墨守成規。後續研究以「大致合理、可畫、可建模」為準，不追求細節精確，也不為格式或數字反覆修正。
+- **依據文件**：[PLAN01_ROUND6_MASTER_ND3_CLAUDE_20261218.md](fog-valley-studio/research/PLAN01_ROUND6_MASTER_ND3_CLAUDE_20261218.md) 與 `plan/study_20261218_r6/`。
+- **下一步**：
+  1. GPT 只做一次精簡互審，限於明顯錯誤或建模會卡住的地方。
+  2. 互審後凍結為 v002，屆時才同步 world_constraints。
+  3. 之後逐區做細部，再交 Codex 重排模型。
+- **未改的東西**：正文、V5.1、world_constraints、3D 模型都沒有動；沒有交 Codex。
+
+---
+
 ## 2026-12-18｜PLAN-01 第六輪：SC＋N-D3 完整研究總圖（Claude，待 Elea 與 GPT 審）
 
 - **研究文件**：[PLAN01_ROUND6_MASTER_ND3_CLAUDE_20261218.md](fog-valley-studio/research/PLAN01_ROUND6_MASTER_ND3_CLAUDE_20261218.md)。
