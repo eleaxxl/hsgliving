@@ -12,10 +12,15 @@ houses_u = unary_union([h["poly"] for h in H])
 yards_u = unary_union([h["yard"] for h in H if not h["yard"].is_empty]).difference(houses_u).difference(roads_all)
 land = INNER.difference(PUBLIC_U).difference(roads_all).difference(unary_union(list(SQUARES.values())))
 left = land.difference(houses_u).difference(yards_u)
-garden = left.intersection(unary_union([box(-1000, -1000, -22, 1000), box(-22, 104, 60, 1000), box(60, 100, 1000, 1000)]))
+garden = left.intersection(box(-1000, -1000, -22, 1000))   # Elea 12/18：東邊缺水，菜圃集中西側
 court = left.difference(garden)
 s.geom(garden, None, pattern="garden"); s.geom(court, None, pattern="court")
 s.geom(yards_u, "#f6efdf", "#cdbf9f", 0.15)
+# 東北角（Elea 12/18）：小水塘＋牲口圍欄＋草料車棚，不作菜圃
+POND = Point(150, 114).buffer(7); PADDOCK = box(134, 125, 162, 152).intersection(INNER); HAYSHED = box(155, 101, 163, 107)
+s.geom(PADDOCK, "#e8dcc0", "#8a6a3a", 0.3, dash="1.2 0.8")
+s.geom(POND, "#9cc3d9", "#5f97b8", 0.3)
+s.geom(HAYSHED, "#9b7b55", "#4a3a2a", 0.2)
 # 公共空間
 PUBC = {"倉前空地與糧倉": "#f1d98a", "議事廳鐘樓前庭": "#f1d98a", "守衛室前庭": "#f1d98a", "診療所": "#f1d98a", "鎮長宅院": "#d8e6c4",
         "城牆內側綠帶": "#a7c88a", "磨坊與磨坊院": "#f1d98a", "老倉丁家院": "#efe3c4"}
@@ -55,7 +60,7 @@ s.text(-48, 8.4, "S09 保護區（晾衣竿巷口）", 2.2, fill="#d62828", weig
 cnt = json.load(open("town02_layout_v001.json", encoding="utf-8"))["by_zone"]
 ZL = {"T01": (60, 175, "T01 中央公共區", "公共核心、北門路小鋪、鎮長宅與綠帶"),
       "T02": (-150, 140, "T02 西側住宅", "疏落住宅、果園菜圃、柴棚；北門往採石場"),
-      "T03": (150, 125, "T03 東側住宅與市街", "主街前店後住、密集街坊；東北菜園；東南作坊"),
+      "T03": (88, 150, "T03 東側住宅與市街", "主街前店後住、密集街坊；東北水塘與牲口圍欄；東南作坊"),
       "T04": (45, -5, "T04 糧運區", "糧倉、卸貨、搬運工住宅"),
       "T05": (-110, -47, "T05 磨坊生活區", "晾衣竿巷、磨坊院、洗衣槽")}
 for k, (x, y, a, b) in ZL.items():
@@ -64,6 +69,7 @@ for k, (pts, w, nm) in LANES.items():
     m = LineString(pts).interpolate(0.5, normalized=True); s.text(m.x + 2, m.y, f"{k} {nm}", 1.9, anchor="start", fill="#7a5c2e")
 for k, g in SQUARES.items():
     c = g.centroid; s.text(c.x, c.y + 9.5, k, 2.0, fill="#7a5c2e", weight="bold")
+s.text(150, 160, "東北：小水塘（雨水、防火、牲口飲水）＋牲口圍欄＋草料車棚 H-G", 2.2, fill="#2a5f7a", weight="bold")
 s.text(160, -13, "東南作坊（鐵匠、車匠、木工）", 2.4, fill="#7a2e1e", weight="bold")
 s.text(-150, 20, "磨坊路作坊（麵包坊候選）", 2.2, fill="#7a2e1e", weight="bold", rot=-28)
 s.text(0, -95, f"城外住宅帶（含艾倫家 {len(V['outer_belt_houses'])+1} 戶）", 2.6, fill="#8a6a1e", weight="bold")
@@ -73,7 +79,7 @@ s.text(-12, -31, "南路口", 2.0, weight="bold", anchor="end")
 # 圖例
 lg = [(TYPES["H-D"][3], "住商混合 H-D（前店後住）"), (TYPES["H-C"][3], "沿街連棟 H-C"), (TYPES["H-B"][3], "一般住宅 H-B"), (TYPES["H-A"][3], "小型獨立宅 H-A"),
       (TYPES["H-E"][3], "院落作坊宅 H-E"), (TYPES["H-F"][3], "城外倚牆宅 H-F"), ("#8f7a62", "既有地標建物"), ("#f6efdf", "住家院落（含廁所、柴棚、水桶位）"),
-      ("url(#garden)", "菜圃／果園（使用中土地）"), ("url(#court)", "作坊院／後院空地"), ("#f1d98a", "公共空間"), ("#a7c88a", "綠帶"),
+      ("url(#garden)", "菜圃／果園（集中西側，近水）"), ("url(#court)", "作坊院／後院空地"), ("#f1d98a", "公共空間"), ("#a7c88a", "綠帶"), ("#9cc3d9", "水塘（雨水、防火）"),
       ("#2a6f97", "糧車動線（虛線）；其餘為步行"), ("#d62828", "既有場景保護區")]
 lx, ly = -280, 262
 s.o.append(f'<rect x="{lx-2}" y="{-ly-3}" width="78" height="{len(lg)*4.6+6}" fill="#fbf8f1" stroke="#4a4036" stroke-width="0.3"/>')
