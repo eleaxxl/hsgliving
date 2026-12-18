@@ -1,3 +1,9 @@
+## 2026-12-19｜插畫管理機制正式建立
+
+依 Elea 授權，建立唯一插畫索引 [ILLUSTRATION_MANIFEST.json](fog-valley-studio/ILLUSTRATION_MANIFEST.json) 與 [管理規範](fog-valley-studio/ILLUSTRATION_MANAGEMENT.md)。直接清點 Drive 14 張：4 張定稿分類（S01/S02/S04 沿用既有分類、S09 明確核准），10 張歸檔候選（H01–H05、S06/S07/S08A/B/N），不得自動追認。GPT 管理歸檔，Elea 核准，Codex 製作，Claude 核對正文節點；每次更新索引、工作佇列、備忘錄並讀回。只允許正式核准圖進遊戲，S08A/B 切換組須雙圖核准。未知模型、相機、雜湊及節點待補；S03/S05 未確認、S10 重拍、H06 選用未定。既有檔案原位保留，未移動、改名、刪除或部署，未修改小說、模型或 V5.1。
+
+---
+
 ## 2026-12-19｜S09 晾衣竿巷新版插畫定案
 
 Elea 提供依 TOWN-02 v002 新模型取景的 S09.webp，授權視覺審核無問題即可定案。GPT 檢視：守衛左前景、三婦女低語、其中一人回望、雨中石板巷及晾衣竿，構圖與敘事氛圍合理，接受定案。原圖已存入 Drive「定稿圖」：[ART-03D-S09-final-town-v002-20261219.webp](https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view?usp=drivesdk)。舊構圖仍為歷史備份。未獨立比對 Blender 相機參數；未修改小說、V5.1 或部署，遊戲整合待辦。S10 仍待新取景／插畫。
