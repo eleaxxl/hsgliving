@@ -1,3 +1,9 @@
+## 2026-12-18｜TOWN-02 實檔核對觸發停止條件，待 Elea 決定
+
+Codex 直接核對核准 f90fcaa 及原 Blender v001。磨坊、東門實際座標與交接的指定平移量不一致；磨坊原入口為北側而凍結圖為東側；鐘樓實際位置與「原位不動」目標不一致；S09 四棟保護宅的原外框不能以單一平移符合 v003，艾倫家舊占地按新版位置會侵入南牆。依交接 §10 暫停，尚未執行 L1–L4、無 v002 模型。請 Elea 確認是否以凍結絕對座標為準並允許必要局部調整門窗、保護組屋型及艾倫家外牆。原始 v001 SHA256 與 TOWN-01 紀錄相同；正文、V5.1、PLAN-01 v002 保留。完整數據與待決項目：[實檔核對及停止報告](fog-valley-studio/research/TOWN02_PREFLIGHT_BLOCKERS_20261218.md)。
+
+---
+
 ## 2026-12-18｜TOWN-02 交接包 Elea 核准，可交 Codex 建模
 
 - **Elea 核准**：[CODEX_TOWN02_LIVING_TOWN_BUILD_20261218.md](fog-valley-studio/CODEX_TOWN02_LIVING_TOWN_BUILD_20261218.md) 與 town02_modelling_handoff_v003.json。
