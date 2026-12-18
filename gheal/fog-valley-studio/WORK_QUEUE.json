@@ -2545,7 +2545,7 @@
       },
       "exceptions_requiring_elea_acknowledgement": [
         "OB-H009 shift west 2.8m",
-        "S09/S10 final visual continuity and S10 east doorway group rotation",
+        "S10 final visual continuity and east doorway group rotation",
         "Mayor house additional wing and porch",
         "Allen house southern wall-shell adjustment",
         "Granary yard fence opening 3.65m"
@@ -2557,7 +2557,12 @@
       ],
       "approval_owner": "Elea",
       "approval_granted": false,
-      "proposed_next_task": "ART/TOWN-03 shot and scene integration after Elea confirms; do not start automatically"
+      "proposed_next_task": "S09 fresh shot selection on TOWN-02 v002, pending Elea direction and remaining town acceptance; previous S09 framing retired",
+      "elea_s09_decision": {
+        "date": "2026-12-19",
+        "decision": "S09 重來，之前的取景放棄",
+        "scope": "舊S09構圖不再作為新取景驗收基準；歷史資產保留，不刪除。以TOWN-02 v002重新選鏡，待Elea導演確認。S10及其他驗收事項未因此定案。"
+      }
     }
   }
 }
