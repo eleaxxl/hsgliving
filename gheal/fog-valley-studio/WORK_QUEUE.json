@@ -2445,14 +2445,8 @@
       "實際四條糧車路線及兩院迴車",
       "雲端檔名大小 MD5 SHA256 校驗"
     ],
-    "blockers": [
-      "磨坊實際 (-347,-12) 至目標 (-187,-25) 需 (+160,-13)，交接指定 (+35,0)；舊北入口 vs 新東入口",
-      "東門實際 (330,12.5) 至目標需 (-130.08,0)，交接指定 (-27,0)",
-      "鐘樓實際 (-12,31) 與凍結 (-9,40) 不同但交接要求原位",
-      "S09 四棟保護住宅舊占地與 v003 不同，不能單純整組平移",
-      "艾倫家實際深 7m，目標 6m，照目標移動北緣侵入南牆約 0.5m"
-    ],
-    "report": "https://github.com/eleaxxl/hsgliving/blob/main/gheal/fog-valley-studio/research/TOWN02_PREFLIGHT_BLOCKERS_20261218.md",
+    "blockers": [],
+    "report": "https://docs.google.com/document/d/1drpD565-9ZMqJFpnmfVP6iQe1fhhuYjh/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
     "model_v002_created": true,
     "drive_backup": "verified",
     "stop": "等 Elea 整體驗收；取景、插畫、遊戲及部署暫停。",
@@ -2506,6 +2500,14 @@
       "acceptance": "https://drive.google.com/file/d/1Hf7rnvdllsDS_Fg8K92yOG0Mb0iv-4rR/view?usp=drivesdk",
       "receipt": "https://drive.google.com/file/d/1ikzfGwfVeko3OAs1i3AaI9grz4oymHpe/view?usp=drivesdk",
       "verified_files": 18
-    }
+    },
+    "resolved_preflight_blockers": [
+      "磨坊實際 (-347,-12) 至目標 (-187,-25) 需 (+160,-13)，交接指定 (+35,0)；舊北入口 vs 新東入口",
+      "東門實際 (330,12.5) 至目標需 (-130.08,0)，交接指定 (-27,0)",
+      "鐘樓實際 (-12,31) 與凍結 (-9,40) 不同但交接要求原位",
+      "S09 四棟保護住宅舊占地與 v003 不同，不能單純整組平移",
+      "艾倫家實際深 7m，目標 6m，照目標移動北緣侵入南牆約 0.5m"
+    ],
+    "preflight_report": "https://github.com/eleaxxl/hsgliving/blob/main/gheal/fog-valley-studio/research/TOWN02_PREFLIGHT_BLOCKERS_20261218.md"
   }
 }
