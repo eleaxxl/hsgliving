@@ -1,3 +1,9 @@
+## 2026-12-19｜Elea 定案：S09 重新取景
+
+Elea 指示：「S09 重來，之前的取景放棄」。舊 S09 構圖不再作為驗收或新取景基準；歷史相機、模型及圖像保留供追溯，不刪除。後續以 TOWN-02 v002 城鎮重新選鏡，由 Elea 導演確認，不要求重現舊構圖。本決定僅涉及 S09 取景，不代表 S10 或其餘 TOWN-02 驗收事項已定案；不改凍結地圖、小說、V5.1 或 Blender 模型。本次未開始新取景。
+
+---
+
 ## 2026-12-19｜TOWN-02 v002 GPT 最終審核：有條件通過，待 Elea 正式驗收
 
 完整獨立審核：[TOWN02_V002_FINAL_ACCEPTANCE_GPT_20261219.md](fog-valley-studio/research/TOWN02_V002_FINAL_ACCEPTANCE_GPT_20261219.md)，commit 815ff726e1ace5efd55a55e4a6e0efe995fb2c16。依 main 凍結 PLAN-01 v002、核准 TOWN-02 v003、world_constraints v1.3.2、Codex acceptance.json／報告／CSV、八張 GitHub 預覽圖，並以 Drive 連接器確認成果資料夾及主要檔案存在、雜湊 metadata。GPT 直接比對235個 handoff 住宅 ID 與235個實模外框 ID 完全相符；3 H-G 棚另計；檢視全鎮疊圖、鳥瞰、五區街景及 S09/S10 新舊對照，確認整體城鎮大致合理、可自由取景、灰模達現階段目的。Codex 在 Blender 測得18條路和地標座標、原121相機/10歷史場景、三開口淨寬、前門可達、0碰撞、四條兩輪車身路線與兩院迴車均通過；**這些實測為 Codex 報告，不是 GPT 獨立運行 Blender**。車行驗收未包含牲口隊列。Drive ZIP 與原 blend SHA256 不同：原 blend 記錄555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81；GPT 未自行重算模型雜湊。
