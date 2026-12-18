@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-19",
+  "scope": "EP01 illustrations",
+  "policy": "ILLUSTRATION_MANAGEMENT.md",
+  "folders": {
+    "archive": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+    "final": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+    "candidate": "1RAY5GipSMTkP1vnFHZq1-4ORUajeSxWn"
+  },
+  "assets": [
+    {
+      "id": "H01",
+      "title": "議事廳全景",
+      "status": "archived_final_candidate",
+      "drive_id": "15jC0RqIde1Da1UH3iALEYnSniF6PPIPU",
+      "filename": "ART-03D-H01-final-candidate-20261217.png",
+      "drive_url": "https://drive.google.com/file/d/15jC0RqIde1Da1UH3iALEYnSniF6PPIPU/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "H02",
+      "title": "鎮長宣布五天糧食",
+      "status": "archived_final_candidate",
+      "drive_id": "1VvgWp28F2oGeQtOnLq03psrtK587N7Td",
+      "filename": "ART-03D-H02-final-candidate-20261217.png",
+      "drive_url": "https://drive.google.com/file/d/1VvgWp28F2oGeQtOnLq03psrtK587N7Td/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "H03",
+      "title": "守橋人展圖與糧車線索",
+      "status": "archived_final_candidate",
+      "drive_id": "1YB_JmGIel-rM25u6ln7t5Ro04kFsedKf",
+      "filename": "ART-03D-H03-final-candidate-20261217.png",
+      "drive_url": "https://drive.google.com/file/d/1YB_JmGIel-rM25u6ln7t5Ro04kFsedKf/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "H04",
+      "title": "群眾分派責任",
+      "status": "archived_final_candidate",
+      "drive_id": "1431cSToTXnVYhm26OMCSjC7UVty8rGGt",
+      "filename": "ART-03D-H04-final-candidate-20261217.png",
+      "drive_url": "https://drive.google.com/file/d/1431cSToTXnVYhm26OMCSjC7UVty8rGGt/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "H05",
+      "title": "議事廳門口朝火後糧倉",
+      "status": "archived_final_candidate",
+      "drive_id": "1xeOamFhohVj6semfjCgfuT9qubtWbeGZ",
+      "filename": "ART-03D-H05-final-candidate-20261217.png",
+      "drive_url": "https://drive.google.com/file/d/1xeOamFhohVj6semfjCgfuT9qubtWbeGZ/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "S01",
+      "title": "雨夜霧谷鎮",
+      "status": "approved_final",
+      "drive_id": "18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8",
+      "filename": "EP01-S01-雨夜霧谷鎮.png",
+      "drive_url": "https://drive.google.com/file/d/18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Existing final folder classification; original approval record not reverified",
+      "game_integration": "unverified",
+      "release_allowed": true,
+      "sha256": null
+    },
+    {
+      "id": "S02",
+      "title": "糧倉失火",
+      "status": "approved_final",
+      "drive_id": "1Rdzn76u9nK-ad1B3OlikxvXyoIinE24I",
+      "filename": "EP01-S02-糧倉失火.png",
+      "drive_url": "https://drive.google.com/file/d/1Rdzn76u9nK-ad1B3OlikxvXyoIinE24I/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Existing final folder classification; original approval record not reverified",
+      "game_integration": "unverified",
+      "release_allowed": true,
+      "sha256": null
+    },
+    {
+      "id": "S04",
+      "title": "守衛室",
+      "status": "approved_final",
+      "drive_id": "1T7hXGT_ebPOCjEJryuXU1TqcNpWjve2r",
+      "filename": "EP01-S04-守衛室.png",
+      "drive_url": "https://drive.google.com/file/d/1T7hXGT_ebPOCjEJryuXU1TqcNpWjve2r/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Existing final folder classification; original approval record not reverified",
+      "game_integration": "unverified",
+      "release_allowed": true,
+      "sha256": null
+    },
+    {
+      "id": "S06",
+      "title": "火後糧倉外部",
+      "status": "archived_final_candidate",
+      "drive_id": "1K3Fcg7Qk9OG8CR97SzhbFT2YyTR51-d1",
+      "filename": "ART-03D-S06-final-candidate-20261217.webp",
+      "drive_url": "https://drive.google.com/file/d/1K3Fcg7Qk9OG8CR97SzhbFT2YyTR51-d1/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "S07",
+      "title": "帳房調查（單圖）",
+      "status": "archived_final_candidate",
+      "drive_id": "13i-L37xL8TQSRXLAmLgBsisXMKsTQpGV",
+      "filename": "ART-03D-S07-final-candidate-20261218.webp",
+      "drive_url": "https://drive.google.com/file/d/13i-L37xL8TQSRXLAmLgBsisXMKsTQpGV/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "S08A",
+      "title": "老倉丁 A",
+      "status": "archived_final_candidate",
+      "drive_id": "1LanMK_c3srg9KvRXSrQIU-B3qVobqAkg",
+      "filename": "ART-03D-S08A-final-candidate-20261218.webp",
+      "drive_url": "https://drive.google.com/file/d/1LanMK_c3srg9KvRXSrQIU-B3qVobqAkg/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "S08B",
+      "title": "老倉丁 B",
+      "status": "archived_final_candidate",
+      "drive_id": "1FeyfIAr0g9GcFti0s648O124rAoJPvRq",
+      "filename": "ART-03D-S08B-final-candidate-20261218.webp",
+      "drive_url": "https://drive.google.com/file/d/1FeyfIAr0g9GcFti0s648O124rAoJPvRq/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "S08N",
+      "title": "夜間糧倉借物",
+      "status": "archived_final_candidate",
+      "drive_id": "1DlDRQnmb4mrwzHSMw_X_ZP1gEOgkutkV",
+      "filename": "ART-03D-S08N-final-candidate-20261218.webp",
+      "drive_url": "https://drive.google.com/file/d/1DlDRQnmb4mrwzHSMw_X_ZP1gEOgkutkV/view",
+      "model_version": null,
+      "camera_record": null,
+      "approval_basis": "Handoff archived candidate; final approval not inferred",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "sha256": null
+    },
+    {
+      "id": "S09",
+      "title": "晾衣竿巷",
+      "status": "approved_final",
+      "drive_id": "1hwHywUz89ed54tl5nrBThCu8shKIw2zs",
+      "filename": "ART-03D-S09-final-town-v002-20261219.webp",
+      "drive_url": "https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view",
+      "model_version": "TOWN-02 v002",
+      "camera_record": null,
+      "approval_basis": "Elea conditional authorization and GPT visual acceptance 2026-12-19",
+      "game_integration": "unverified",
+      "release_allowed": true,
+      "sha256": null
+    }
+  ],
+  "pending": [
+    {
+      "id": "S03",
+      "status": "unverified"
+    },
+    {
+      "id": "S05",
+      "status": "unverified"
+    },
+    {
+      "id": "S10",
+      "status": "reshoot_pending",
+      "retired": [
+        "S10A",
+        "S10B",
+        "S10C"
+      ]
+    },
+    {
+      "id": "H06",
+      "status": "optional_not_decided"
+    }
+  ],
+  "switch_groups": [
+    {
+      "ids": [
+        "S08A",
+        "S08B"
+      ],
+      "mode": "automatic_switch",
+      "timing": "pending",
+      "release_gate": "both approved_final"
+    }
+  ],
+  "rules": {
+    "unknown_fields": null,
+    "release_only": "approved_final",
+    "historical_assets": "retain",
+    "approval_owner": "Elea"
+  }
+}
