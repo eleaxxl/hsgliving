@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""TOWN-02 T05 西南區（磨坊生活區）細部研究 v001｜Claude 2026-12-18｜1:500。以 PLAN-01 v002 為底，示意配置。"""
+"""TOWN-02 T05 西南區（磨坊生活區）細部研究 v002｜Claude 2026-12-18｜1:500。以 PLAN-01 v002 為底，示意配置。"""
 import json, math, random
 from town02lib import *
 from svgkit import Svg, PATTERNS
@@ -13,6 +13,11 @@ blockers = unary_union([road_buf(0.3), PUBLIC_U, LAUNDRY_COURT.buffer(0.3), MILL
 H = []
 def go(pts, w, side, t, **kw): return place_along(pts, side, w, t, rng, H, blockers, **kw)
 r7 = rpts("R7")
+# Elea 12/18：石子路南側要有小鋪（住商混合，前店後住；後門開向晾衣竿巷）
+shops = go([(-60, 12.5), (-118, 12.5)], 6, +1, "H-D", gap=(0, 1.0), trim=(0, 0), tag="石子路小鋪", yard=(2, 4), max_n=4)
+# 磨坊路：作坊宅（麵包坊候選）與住宅
+go([(-122, 12.5), (-140, 8), (-160, -6), (-171, -17)], 6, +1, "H-E", gap=(2, 4), trim=(5, 6), tag="磨坊路作坊", yard=(5, 8), max_n=2)
+
 # S09：巷口原有四棟（R7 東端兩側各兩棟，連棟、緊鄰巷口）
 s09 = go(r7, 3, +1, "H-C", gap=(0, 0.3), trim=(3, 0), tag="S09 既有", max_n=2) + go(r7, 3, -1, "H-C", gap=(0, 0.3), trim=(3, 0), tag="S09 既有", max_n=2)
 # 晾衣竿巷兩側：連棟與一般住宅交錯，留晾衣空檔
@@ -20,8 +25,6 @@ go(r7, 3, +1, "H-B", gap=(2.5, 6), trim=(17, 6), tag="晾衣竿巷南側", yard=
 go(r7, 3, -1, "H-C", gap=(1, 4), passage_every=3, passage_w=3, trim=(17, 6), tag="晾衣竿巷北側", yard=(4, 7))
 # 石子路南側（T05 北緣）：面向主街，背對晾衣竿巷北排
 go([(-22, 12.5), (-122, 12.5)], 6, +1, "H-B", gap=(4, 8), trim=(5, 5), tag="石子路南側", yard=(3, 5))
-# 磨坊路：作坊宅（麵包坊候選）與住宅
-go([(-122, 12.5), (-140, 8), (-160, -6), (-171, -17)], 6, +1, "H-E", gap=(2, 4), trim=(5, 6), tag="磨坊路作坊", yard=(5, 8), max_n=2)
 # R9 南段兩側、R14 兩側
 go([(-122, 12.5), (-122, -12.4)], 3.5, +1, "H-A", gap=(2, 4), trim=(5, 4), tag="R9 南段")
 go([(-122, 12.5), (-122, -12.4)], 3.5, -1, "H-A", gap=(2, 4), trim=(5, 4), tag="R9 南段")
@@ -40,15 +43,15 @@ print("T05 houses", len(H), bytype)
 LAUNDRY = [((-31, 3.6), (-31, -1.6)), ((-40, 3.2), (-40, -2.6)), ((-49, 2.0), (-49, -3.8)),
            ((-100, -6.5), (-100, -12)), ((-139, -11.5), (-139, -17.5)),
            ((-90, -16), (-80, -16)), ((-90, -22), (-80, -22))]
-json.dump({"zone": "T05", "houses_total": len(H), "by_type": bytype, "s09_existing": len(s09),
+json.dump({"zone": "T05", "houses_total": len(H), "by_type": bytype, "s09_existing": len(s09), "shops_on_R1": len(shops),
            "houses": [{"type": h["type"], "tag": h["tag"], "footprint": [[round(a, 2), round(b, 2)] for a, b in list(h["poly"].exterior.coords)[:4]],
                        "door": [round(h["door"][0], 2), round(h["door"][1], 2)], "frontage_m": h["frontage"], "depth_m": h["depth"]} for h in H],
            "laundry_rigs": LAUNDRY, "laundry_court": list(LAUNDRY_COURT.exterior.coords), "wash_trough_candidate": list(WASH.exterior.coords),
            "cart_turn_radius_m": 5.5, "areas_m2": {"T05_inside_wall": round(T05.area), "yards": round(yards_u.area), "gardens": round(gardens.area)}},
-          open("t05_detail_v001.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open("t05_detail_v002.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # ---------------- 繪圖 1:500 ----------------
-s = Svg(-212, -12, -62, 22, 500); s.defs(PATTERNS); s.grid(5, 10)
+s = Svg(-212, -12, -65, 22, 500); s.defs(PATTERNS); s.grid(5, 10)
 for x in range(-210, -11, 10): s.text(x, 20.5, f"{x}", 1.1, fill="#8a7f6a", halo=False)
 for y in range(-60, 21, 10): s.text(-211, y + 0.4, f"{y}", 1.1, anchor="start", fill="#8a7f6a", halo=False)
 s.line(V["creek"]["centerline"], "#9cc3d9", 8, cap="butt"); s.line(V["creek"]["centerline"], "#5f97b8", 0.2, dash="2 1.5")
@@ -90,6 +93,7 @@ for h in H:
     s.rect(mx, my, 1.0, 0.5, "#7a2e1e", "none")
     if h["tag"] == "S09 既有": s.text(c.x, c.y - 0.5, "既有", 1.0, fill="#7a2e1e", weight="bold")
     elif h["type"] == "H-E": s.text(c.x, c.y - 0.5, "作坊", 1.1, fill="#fff", weight="bold", halo=False)
+    elif h["type"] == "H-D": s.text(c.x, c.y - 0.5, "小鋪", 1.1, fill="#fff", weight="bold", halo=False)
 for (p, q) in LAUNDRY:
     s.line([p, q], "#7a5c2e", 0.15); s.circle(p[0], p[1], 0.25, "#4a3a2a"); s.circle(q[0], q[1], 0.25, "#4a3a2a")
 # 保護區
@@ -112,14 +116,14 @@ s.text(-130, -38, "菜圃與後院（使用中土地）", 1.4, fill="#4a6b35", w
 s.text(-60, -34.3, "南牆（高 3.2 m）", 1.2, fill="#4a4036")
 # 圖例與標題
 lx, ly = -150, -49
-items = [(TYPES["H-B"][3], "一般住宅 H-B"), (TYPES["H-C"][3], "沿街連棟 H-C"), (TYPES["H-A"][3], "小型獨立宅 H-A"), (TYPES["H-E"][3], "院落作坊宅 H-E"),
+items = [(TYPES["H-D"][3], "石子路小鋪 H-D（前店後住）"), (TYPES["H-B"][3], "一般住宅 H-B"), (TYPES["H-C"][3], "沿街連棟 H-C"), (TYPES["H-A"][3], "小型獨立宅 H-A"), (TYPES["H-E"][3], "院落作坊宅 H-E"),
          ("#c9a77c", "S09 既有巷口民宅"), ("#f6efdf", "住家院落（木籬）"), ("url(#garden)", "菜圃"), ("#7a2e1e", "門")]
 for i, (c, t) in enumerate(items):
-    yy = ly - (i % 4) * 2.6; xx = lx + (i // 4) * 26
+    yy = ly - (i % 5) * 2.6; xx = lx + (i // 5) * 26
     s.o.append(f'<rect x="{xx}" y="{-yy-0.8}" width="3" height="1.6" fill="{c}" stroke="#4a4036" stroke-width="0.1"/>'); s.text(xx + 4, yy - 0.5, t, 1.2, anchor="start", halo=False)
 s.line([(lx + 54, ly), (lx + 58, ly)], "#2a6f97", 0.5, dash="2 1"); s.text(lx + 59, ly - 0.5, "糧車動線", 1.2, anchor="start", halo=False)
 s.line([(lx + 54, ly - 2.6), (lx + 58, ly - 2.6)], "#c0392b", 0.3, dash="1.2 0.8"); s.text(lx + 59, ly - 3.1, "艾倫扶米拉路線（劇情參考）", 1.2, anchor="start", halo=False)
 s.line([(lx + 54, ly - 5.2), (lx + 58, ly - 5.2)], "#7a5c2e", 0.15); s.text(lx + 59, ly - 5.7, "晾衣竿（共 7 處）", 1.2, anchor="start", halo=False)
-s.text(-112, -60.6, f"T05 西南區（磨坊生活區）細部研究 v001｜1:500｜住宅 {len(H)} 戶（含 S09 既有 {len(s09)} 棟）｜Claude 2026-12-18｜示意配置，待 Elea 審定", 1.7, weight="bold")
+s.text(-112, -63.4, f"T05 西南區（磨坊生活區）細部研究 v002｜1:500｜住宅 {len(H)} 戶（含 S09 既有 {len(s09)} 棟、石子路小鋪 {len(shops)} 間）｜Claude 2026-12-18｜示意配置，待 Elea 審定", 1.7, weight="bold")
 s.north(-17, 13, 2.6); s.scalebar(-45, -55.5, 20, 5, 0.6)
-s.save("t05_detail_v001.svg")
+s.save("t05_detail_v002.svg")
