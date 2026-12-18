@@ -1,3 +1,15 @@
+## 2026-12-19｜階段成果與續作交接總覽（Elea 要求）
+
+本節為目前續作入口；下方逐次紀錄保留歷史，不以舊停止點覆蓋本節最新狀態。
+
+- 世界底盤：PLAN-01 v002 凍結，235戶住宅及3棚配置已定案；TOWN-02 v002 灰模經 GPT 有條件通過，仍待 Elea 確認磨坊實體調整、鎮長翼屋前廊、艾倫家南牆銜接、OB-H009 西移2.8m、倉前卸貨口。原 S09/S10 構圖一致性已取消為城鎮驗收條件。技術驗收數據依 Codex 報告，GPT 未獨立開啟 Blender。完整審核見 [報告](fog-valley-studio/research/TOWN02_V002_FINAL_ACCEPTANCE_GPT_20261219.md)。
+- 導演取景：S09 與 S10A/B/C 舊構圖退出正式流程，歷史資產保留。Codex 已備妥獨立 v002 導演工作檔及既有 Viewfinder。S09 新版插畫已由 Elea 授權 GPT 審核定案，[原圖](https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view)。S09 插畫製作結案，遊戲整合未完成；相機參數未獨立核對。下一個創作任務為 Elea 依現有模型重新取景 S10，鏡位數量不預設，待核准再製圖。
+- 插畫清點：Drive 已登錄14張。S01/S02/S04 沿用既有定稿分類（原核准證據待補），S09 明確定稿；H01–H05、S06/S07/S08A/S08B/S08N 共10張為歸檔定稿候選，不擅自追認。S03/S05 待查，H06 選用未定。S07 為單張；S08A/B 兩張保留供自動切換，切換時點待定。
+- 資產管理：以 [ILLUSTRATION_MANIFEST.json](fog-valley-studio/ILLUSTRATION_MANIFEST.json) 為唯一正式索引（commit 01cc9019），[ILLUSTRATION_MANAGEMENT.md](fog-valley-studio/ILLUSTRATION_MANAGEMENT.md) 為規範（d041ba62），[WORK_QUEUE.json](fog-valley-studio/WORK_QUEUE.json) 已登錄機制（11394a78）。Drive [場景圖集](https://drive.google.com/drive/folders/15ce_osS_D1zPrXU1aNPwhengd_lAGdi9)、[定稿圖](https://drive.google.com/drive/folders/1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy) 為原圖存放處。GPT 負責歸檔與清冊；Elea 最終核准；Claude 核對正文與節點；Codex 製作與整合。每次新增、替換或核准均同步清冊、佇列、備忘錄並讀回。舊圖不覆寫或刪除。正式整合前補齊節點、模型、相機、雜湊及核准證據；S08A/B 須雙圖核准。現為文件規範與機讀清冊，尚無自動驗證程式。
+- 續作優先序：先完成 S10 取景與插畫；並整理10張候選的正式核准證據及缺漏欄位；其後依 Elea 授權整合遊戲。TOWN-02 剩餘實體驗收另待 Elea 定案。本次僅彙整已存在成果，不改模型、凍結地圖、小說、V5.1，不部署、不移動或改名圖檔。
+
+---
+
 ## 2026-12-19｜插畫管理機制正式建立
 
 依 Elea 授權，建立唯一插畫索引 [ILLUSTRATION_MANIFEST.json](fog-valley-studio/ILLUSTRATION_MANIFEST.json) 與 [管理規範](fog-valley-studio/ILLUSTRATION_MANAGEMENT.md)。直接清點 Drive 14 張：4 張定稿分類（S01/S02/S04 沿用既有分類、S09 明確核准），10 張歸檔候選（H01–H05、S06/S07/S08A/B/N），不得自動追認。GPT 管理歸檔，Elea 核准，Codex 製作，Claude 核對正文節點；每次更新索引、工作佇列、備忘錄並讀回。只允許正式核准圖進遊戲，S08A/B 切換組須雙圖核准。未知模型、相機、雜湊及節點待補；S03/S05 未確認、S10 重拍、H06 選用未定。既有檔案原位保留，未移動、改名、刪除或部署，未修改小說、模型或 V5.1。
