@@ -2427,5 +2427,29 @@
       "receipt": "https://drive.google.com/file/d/18QEib3PhXnIEIuW5V_BQW0a-O-wDORrF/view?usp=drivesdk",
       "backup_verified": 17
     }
+  },
+  "town02": {
+    "task_id": "TOWN-02",
+    "owner": "Codex",
+    "status": "blocked",
+    "version": "v002",
+    "approval_commit": "f90fcaa2c646ebb98326cf2d4bc182ba48ae3015",
+    "source_model": "fog-valley-town-v001.blend",
+    "source_sha256": "a44386163001bcbc0857bfba7567d0f9e5ead44ecdfb23e3254a30337ca795e7",
+    "completed": [
+      "核准文件與全鎮五區配置核對",
+      "Blender v001 實際地標與 S09/S10 保護組唯讀核對"
+    ],
+    "blockers": [
+      "磨坊實際 (-347,-12) 至目標 (-187,-25) 需 (+160,-13)，交接指定 (+35,0)；舊北入口 vs 新東入口",
+      "東門實際 (330,12.5) 至目標需 (-130.08,0)，交接指定 (-27,0)",
+      "鐘樓實際 (-12,31) 與凍結 (-9,40) 不同但交接要求原位",
+      "S09 四棟保護住宅舊占地與 v003 不同，不能單純整組平移",
+      "艾倫家實際深 7m，目標 6m，照目標移動北緣侵入南牆約 0.5m"
+    ],
+    "report": "https://github.com/eleaxxl/hsgliving/blob/main/gheal/fog-valley-studio/research/TOWN02_PREFLIGHT_BLOCKERS_20261218.md",
+    "model_v002_created": false,
+    "drive_backup": "尚無新版模型",
+    "stop": "依交接 §10 等待 Elea 核准處理原則；原始模型與正式凍結檔保留"
   }
 }
