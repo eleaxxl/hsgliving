@@ -20,7 +20,14 @@ class Svg:
         if g.is_empty: return
         for p in getattr(g, "geoms", [g]):
             if p.geom_type != "Polygon": continue
-            s.poly(list(p.exterior.coords), fill, stroke, sw, op, dash, pattern)
+            if not p.interiors:
+                s.poly(list(p.exterior.coords), fill, stroke, sw, op, dash, pattern); continue
+            dpath = ""
+            for ring in [p.exterior] + list(p.interiors):
+                cs = list(ring.coords); dpath += "M" + " L".join(f"{x:.2f},{-y:.2f}" for x, y in cs) + " Z "
+            ds = f' stroke-dasharray="{dash}"' if dash else ""
+            f = f"url(#{pattern})" if pattern else fill
+            s.o.append(f'<path d="{dpath}" fill="{f}" fill-rule="evenodd" fill-opacity="{op}" stroke="{stroke}" stroke-width="{sw}"{ds}/>')
     def rect(s, cx, cy, w, d, fill, stroke="#2e2620", sw=0.3, op=1, dash=None):
         ds = f' stroke-dasharray="{dash}"' if dash else ""
         s.o.append(f'<rect x="{cx-w/2:.2f}" y="{-cy-d/2:.2f}" width="{w}" height="{d}" fill="{fill}" fill-opacity="{op}" stroke="{stroke}" stroke-width="{sw}"{ds}/>')

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "霧谷紀事｜Codex world constraints v1.3",
+    "title": "霧谷紀事｜Codex world constraints v1.3.1",
     "author": "Claude research / ChatGPT consolidation / Elea decisions",
     "date": "2026-12-18",
     "status": "narrative_review_closed_illustration_modelling",
@@ -23,7 +23,7 @@
       "scaling": "topology only; preserve relative placement and connectivity; core architectural scale approximately 120 x 100 m (provisional); stretch outer residential quarters toward east gate and west mill; no uniform image scaling",
       "red_arrows": "obsolete camera markings, not routes"
     },
-    "version": "1.3.0",
+    "version": "1.3.1",
     "source_blobs": {
       "FOG_VALLEY_HANDOFF.md": "75d959f6dc50b8c625c18f3d4ccebde97b52d113",
       "FOG_VALLEY_SPATIAL_RESEARCH_CLAUDE_20261214.md": "d71f14f176eb0701bfc16e286767866a45e5ec6f",
@@ -34,20 +34,26 @@
     "second_episode_scope": "reference only; do not construct episode 2 geography from this draft",
     "narrative_edit_permission": "none; existing V5.1 finish patch preserved",
     "revision": {
-      "previous_version": "1.2.0",
-      "previous_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
+      "previous_version": "1.3.0",
+      "previous_blob": "181bc0b8bc97ab32d60e782edadeb200576e005a",
       "date": "2026-12-18",
-      "geometry_baseline": "PLAN-01 v002",
-      "target_phase": "TOWN-02 living town layout",
-      "note": "Synced to frozen PLAN-01 v002 (Claude). v002 fields added to locations; provisional fields retained as history; new locations town_wall, timber_rack, green_belt, outer_belt; single-segment east-gate ranges retired.",
+      "note": "Marked superseded provisional values as historical; added precedence_rule and town02_living_layer reference.",
       "history": {
-        "previous_version": "1.1.0",
-        "previous_blob": "5f9af06b9087ab65aa1e1e2b8409a7cfcbcf4dad",
-        "decision_queue_blob": "5d767790f83bf438bab9debdb49c6f9b146923de",
-        "decision_handoff_blob": "e05bc30342613e6a2f8cf29bc3b04eed0fea307a",
-        "date": "2026-12-14",
-        "geometry_baseline": "core-v003",
-        "target_phase": "illustration art development"
+        "previous_version": "1.2.0",
+        "previous_blob": "e1ce726eb35785c24e80729c6b0360feb31a159a",
+        "date": "2026-12-18",
+        "geometry_baseline": "PLAN-01 v002",
+        "target_phase": "TOWN-02 living town layout",
+        "note": "Synced to frozen PLAN-01 v002 (Claude). v002 fields added to locations; provisional fields retained as history; new locations town_wall, timber_rack, green_belt, outer_belt; single-segment east-gate ranges retired.",
+        "history": {
+          "previous_version": "1.1.0",
+          "previous_blob": "5f9af06b9087ab65aa1e1e2b8409a7cfcbcf4dad",
+          "decision_queue_blob": "5d767790f83bf438bab9debdb49c6f9b146923de",
+          "decision_handoff_blob": "e05bc30342613e6a2f8cf29bc3b04eed0fea307a",
+          "date": "2026-12-14",
+          "geometry_baseline": "core-v003",
+          "target_phase": "illustration art development"
+        }
       }
     },
     "plan_v002": "plan/v002/town_plan_v002.json"
@@ -448,7 +454,8 @@
         ],
         "moved": "north 45 m from building centre y=71 (Elea 2026-12-18)"
       },
-      "v002_status": "approved (PLAN-01 v002)"
+      "v002_status": "approved (PLAN-01 v002)",
+      "provisional_distance_from_tower_status": "historical — superseded by PLAN-01 v002 (v002 building centre (-1,116))"
     },
     {
       "id": "clinic",
@@ -541,7 +548,7 @@
       "name": "磨坊",
       "relation": "west of town on west creek; water wheel; stone steps with eaves",
       "status": "provisional",
-      "note": "farthest from granary side door on final map",
+      "note": "HISTORICAL note 'farthest from granary side door' retained as topology; v002 position (-187,-25)",
       "topology_status": "approved",
       "v002": {
         "center": [
@@ -582,7 +589,7 @@
       ],
       "status": "provisional",
       "night_bar": false,
-      "note": "illustration draws it too close; stretch east quarter",
+      "note": "HISTORICAL: 'stretch east quarter' retired; v002 east gate at (199.92, 12.5)",
       "topology_status": "approved",
       "night_bar_status": "approved",
       "v002": {
@@ -593,7 +600,8 @@
         "clear_width": 3.6,
         "moved": "west 27 m"
       },
-      "v002_status": "approved (PLAN-01 v002)"
+      "v002_status": "approved (PLAN-01 v002)",
+      "provisional_walk_from_guardroom_status": "historical — superseded by PLAN-01 v002"
     },
     {
       "id": "medicine_shed",
@@ -736,7 +744,7 @@
         120,
         100
       ],
-      "note": "keep architectural scale; stretch outer quarters instead of scaling the illustration uniformly",
+      "note": "keep architectural scale; stretch outer quarters instead of scaling the illustration uniformly | HISTORICAL stretching guidance retired by v002",
       "status": "provisional",
       "topology_status": "approved"
     },
@@ -1070,7 +1078,7 @@
         350
       ],
       "via": "stone_road",
-      "status": "provisional",
+      "status": "historical — superseded by PLAN-01 v002",
       "measurement": "actual traversable path length unless specifically a sightline or acoustic separation",
       "research_range": [
         250,
@@ -1103,8 +1111,9 @@
       ],
       "via": "rear_alley west, laundry_lane",
       "note": "revised from 200-300 m per final map",
-      "status": "provisional",
-      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+      "status": "historical — superseded by PLAN-01 v002",
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation",
+      "v002_measured_m": 222
     },
     {
       "from": "clinic",
@@ -1113,8 +1122,9 @@
         80,
         150
       ],
-      "status": "provisional",
-      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation"
+      "status": "historical — superseded by PLAN-01 v002",
+      "measurement": "actual traversable path length unless specifically a sightline or acoustic separation",
+      "v002_measured_m": 76
     },
     {
       "from": "mayor_house",
@@ -1123,10 +1133,11 @@
         120,
         250
       ],
-      "status": "provisional",
+      "status": "historical — superseded by PLAN-01 v002",
       "measurement": "actual traversable path length unless specifically a sightline or acoustic separation",
       "via": "bell tower/council hall north-south lane south → cross stone road → west edge of yard → rear alley east → side door",
-      "note": "West outbound approved; 120–250 m remains provisional; remeasure, do not use prior east route 127 m as current result."
+      "note": "West outbound approved; 120–250 m remains provisional; remeasure, do not use prior east route 127 m as current result.",
+      "v002_measured_m": 198
     },
     {
       "from": "west_eaves",
@@ -1250,8 +1261,8 @@
       ],
       "status": "provisional",
       "segments": {
-        "to_guardroom_and_back": "east route, measured 72.10m each way in core-v003",
-        "side_door_to_mill_supporting_mira": "350–450m provisional reference; measured 384m; no duration cap",
+        "to_guardroom_and_back": "east route, measured 72.10m each way in core-v003 | v002: 169 m round trip",
+        "side_door_to_mill_supporting_mira": "HISTORICAL (350–450 m / 384 m from core-v003 era). v002: 222 m",
         "mill_dwell_seconds": 0,
         "alone_back_to_well": "immediately after setting Mira down; before guard encounters Allen at well",
         "alarm_heard_on_the_way": "historical research expectation; no further test"
@@ -1853,15 +1864,15 @@
     "council_hall": "provisional",
     "bell_tower_height": "provisional",
     "town_width_ew": "v002: 399 m (wall centreline)",
-    "core_cluster": "provisional",
+    "core_cluster": "historical — superseded by PLAN-01 v002 (was: provisional)",
     "side_door_to_mill": "v002 measured 222 m (Elea C2)",
     "firebreak_door_width": "provisional",
     "granary_side_door_width": "provisional",
     "well_diameter": "provisional",
     "west_eaves_depth": "provisional",
     "guardroom_to_well": "provisional",
-    "mayor_house_to_bell_tower": "provisional",
-    "clinic_to_grain_yard": "provisional",
+    "mayor_house_to_bell_tower": "historical — superseded by PLAN-01 v002 (was: provisional)",
+    "clinic_to_grain_yard": "historical — superseded by PLAN-01 v002 (was: provisional)",
     "guardroom_to_east_gate_research": "retired by v002 (use full 11-minute route length 550–700 m; v002 = 628 m)",
     "guardroom_to_east_gate_test": "retired by v002 (use full 11-minute route length 550–700 m; v002 = 628 m)",
     "granary_side_door_to_guardroom": "provisional",
@@ -2207,5 +2218,20 @@
     ],
     "supersedes": "provisional_center values of listed locations; earlier dimension ranges marked retired",
     "unchanged": "text, V5.1, topology, Q1–Q5, D1–D5 narrative order"
+  },
+  "precedence_rule": "PLAN-01 v002 (plan/v002/town_plan_v002.json and the v002 fields here) takes precedence over every provisional value, research range or note in this file. Items marked 'historical' are kept for traceability only and must not be used as current instructions.",
+  "town02_living_layer": {
+    "file": "plan/town02/town02_living_plan_v002.json",
+    "status": "research — awaiting joint review and Elea approval",
+    "date": "2026-12-18",
+    "elea_decisions_20261218": [
+      "Two neighbourhood wells (east R11/R12, west R9/R10) and the mill-yard wash trough approved",
+      "Lanes LB, LC, LD, LF approved",
+      "Module H-G workshop/cart shed approved",
+      "Small shops on the south side of R1 in T05",
+      "East is dry: wells for daily life only; vegetable gardens in the west; heavy water use in the east relies only on the NE rain pond",
+      "NE corner: small rain pond (fire reserve, animal water), livestock paddock, H-G hay/cart shed"
+    ],
+    "note": "Living layer does not alter the frozen v002 geometry."
   }
 }

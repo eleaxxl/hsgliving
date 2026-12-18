@@ -59,7 +59,7 @@ def place_along(pts, side, road_w, htype, rng, houses, blockers, gap=(0, 0), pas
         a = (p0.x + nx * off, p0.y + ny * off); b = (p1.x + nx * off, p1.y + ny * off)
         c = (b[0] + nx * d, b[1] + ny * d); e = (a[0] + nx * d, a[1] + ny * d)
         h = Polygon([a, b, c, e])
-        ok = INNER.contains(h) and not h.intersects(blockers) and all(not h.buffer(-0.05).intersects(o["poly"]) for o in houses[-60:] + out)
+        ok = INNER.contains(h) and not h.intersects(blockers) and all(not h.buffer(-0.05).intersects(o["poly"]) for o in houses + out)
         if skip is not None and h.intersects(skip): ok = False
         if ok:
             yd = rng.uniform(*yard)
