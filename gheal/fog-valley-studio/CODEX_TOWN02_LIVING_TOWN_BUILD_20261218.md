@@ -1,6 +1,6 @@
-# CODEX｜TOWN-02 霧谷鎮生活城鎮建模交接（草案）
+# CODEX｜TOWN-02 霧谷鎮生活城鎮建模交接
 
-**狀態**：草案，**待 Elea 核准後才交 Codex 執行**。
+**狀態**：**Elea 已核准（2026-12-18），可交 Codex 執行。**
 **日期**：2026-12-18｜作者：Claude｜依據：GPT 統一審核 [TOWN02_FINAL_REVIEW_GPT_20261218.md](research/TOWN02_FINAL_REVIEW_GPT_20261218.md)
 
 ## 0. 目標（請先讀）

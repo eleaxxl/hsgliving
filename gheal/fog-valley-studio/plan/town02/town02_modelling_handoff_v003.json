@@ -2,7 +2,7 @@
  "version": "TOWN-02 modelling handoff data v003",
  "date": "2026-12-18",
  "author": "Claude",
- "status": "configuration finalizable (GPT final review 2026-12-18); handoff awaiting Elea approval — not yet for Codex",
+ "status": "APPROVED by Elea 2026-12-18 — handoff to Codex authorized",
  "base": {
   "plan": "plan/v002/town_plan_v002.json (frozen)",
   "world_constraints": "config/world_constraints.json v1.3.2",

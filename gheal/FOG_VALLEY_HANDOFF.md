@@ -1,3 +1,12 @@
+## 2026-12-18｜TOWN-02 交接包 Elea 核准，可交 Codex 建模
+
+- **Elea 核准**：[CODEX_TOWN02_LIVING_TOWN_BUILD_20261218.md](fog-valley-studio/CODEX_TOWN02_LIVING_TOWN_BUILD_20261218.md) 與 town02_modelling_handoff_v003.json。
+- **狀態同步**：交接文件、v003 JSON、world_constraints 的 town02_living_layer 都改為「已核准」。
+- **下一步**：Codex 依交接文件建立 `fog-valley-town-v002.blend`，另存新檔，不覆蓋 TOWN-01；完成後依第 9 節驗收標準交付截圖與報告；遇到第 10 節的停止條件就停下回報。
+- **未改的東西**：正文、V5.1、PLAN-01 v002 都沒有動。
+
+---
+
 ## 2026-12-18｜TOWN-02 局部修正完成＋Codex 建模交接包（Claude，待 Elea 審定，暫不交 Codex）
 
 - **研究文件**：[TOWN02_FINAL_FIXES_CLAUDE_20261218.md](fog-valley-studio/research/TOWN02_FINAL_FIXES_CLAUDE_20261218.md)。

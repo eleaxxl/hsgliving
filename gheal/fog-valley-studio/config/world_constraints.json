@@ -2229,7 +2229,7 @@
   "precedence_rule": "PLAN-01 v002 (plan/v002/town_plan_v002.json and the v002 fields here) takes precedence over every provisional value, research range or note in this file. Items marked 'historical' are kept for traceability only and must not be used as current instructions.",
   "town02_living_layer": {
     "file": "plan/town02/town02_modelling_handoff_v003.json",
-    "status": "configuration finalizable (GPT final review 2026-12-18); modelling handoff awaiting Elea approval — not yet for Codex",
+    "status": "APPROVED by Elea 2026-12-18; Codex build authorized per CODEX_TOWN02_LIVING_TOWN_BUILD_20261218.md",
     "date": "2026-12-18",
     "elea_decisions_20261218": [
       "Two neighbourhood wells (east R11/R12, west R9/R10) and the mill-yard wash trough approved",
