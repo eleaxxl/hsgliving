@@ -1,3 +1,16 @@
+## 2026-12-19｜ART-03D S09／S10 新導演工作檔已準備，等待 Elea 選鏡
+
+遵循 Elea 最新授權：舊 S09、S10A/B/C 構圖全部退出正式流程；保留歷史相機與場景。已從 GitHub main 讀取指定八份文件（讀取時 main commit aa3021f5c8286d5ca0e77c8b5e88f327cd18cf32；目前會話目錄非 Git checkout，git pull 未成功，改由 GitHub 直接讀取 main）。從原 TOWN-02 v002 主模型建立兩個獨立完整城鎮工作檔，主模型前後 SHA256 均為 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`。
+
+- S09：`/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S09/S09-director-town-v002-v001.blend`；SHA256 `f560b360633525486f8e5b028c32c4ae3d945b0ac41090ce3ac6d60edfff95e7`。已在 Blender 4.5.17 LTS 開啟，左側平面俯視，右側工作相機和既有繁中 Viewfinder V0.1.1 面板。三名婦人及守衛各有獨立中文根物件，衣繩及周邊住宅沿用新版城鎮。工作相機僅為行人高度自由探索起點，人物／鏡位尚未由 Elea 決定。
+- S10：`/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S10/S10-director-town-v002-v001.blend`；SHA256 `5921897a3333eca7e56867938684814d68c84cc8240d132ccaab5471693d6f27`。已備妥完整磨坊環境、米拉、守衛、候選鎮民與按揭露時點分組的道具；候選與後段道具初始隱藏。待 S09 導演取景完成且 Elea 指示後才切換。
+- 相機視角對齊、焦距修改、人物移動與旋轉已做可復原實測，亦完成 1920×1080 無介面 Workbench 技術輸出；該圖僅為操作驗證，沒有新核准鏡位。測試記錄：`/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S09/town-v002-environment-test/environment-check.json`。
+- 使用既有 ART-03D 工作目錄，原取景台程式、TOWN-02 主模型、凍結地圖、小說、V5.1 及歷史資產皆保留。TOWN-02 的有條件通過狀態不變。正式鏡位明確核准後再備份 Drive；本次未上傳未核准的試圖。
+
+**停止點：S09 自由探索。** Elea 自行調整視角與人物，再指示 Codex 擷取實際相機參數及輸出候選灰模；等待明確批准後才鎖定、備份或安排插畫。S10 尚未開始正式取景。
+
+---
+
 ## 2026-12-19｜Elea 定案：S10 同 S09，依現有模型重新取景
 
 Elea 指示：「S10 也一樣，重新思考，我會重新依照現有模型取景」。S09 與 S10A/B/C 舊構圖均退出正式取景及城鎮構圖驗收基準；保留歷史相機、模型、圖像供追溯，不刪除。以現有 TOWN-02 v002 為取景底盤，由 Elea 重新思考並親自選鏡，不為重現舊畫面改動城鎮。此決定不等於其餘城鎮實體局部修正已正式驗收。未開始新取景，未改模型、凍結地圖、小說或 V5.1。
