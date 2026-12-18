@@ -2545,7 +2545,7 @@
       },
       "exceptions_requiring_elea_acknowledgement": [
         "OB-H009 shift west 2.8m",
-        "S10 final visual continuity and east doorway group rotation",
+        "Mill east doorway physical adjustment and S10 group rotation (old framing no longer an acceptance criterion)",
         "Mayor house additional wing and porch",
         "Allen house southern wall-shell adjustment",
         "Granary yard fence opening 3.65m"
@@ -2557,11 +2557,16 @@
       ],
       "approval_owner": "Elea",
       "approval_granted": false,
-      "proposed_next_task": "S09 fresh shot selection on TOWN-02 v002, pending Elea direction and remaining town acceptance; previous S09 framing retired",
+      "proposed_next_task": "Fresh S09 and S10 shot selection by Elea on existing TOWN-02 v002; previous framing retired; pending remaining town acceptance.",
       "elea_s09_decision": {
         "date": "2026-12-19",
         "decision": "S09 重來，之前的取景放棄",
         "scope": "舊S09構圖不再作為新取景驗收基準；歷史資產保留，不刪除。以TOWN-02 v002重新選鏡，待Elea導演確認。S10及其他驗收事項未因此定案。"
+      },
+      "elea_s10_decision": {
+        "date": "2026-12-19",
+        "decision": "S10 也一樣，重新思考，我會重新依照現有模型取景",
+        "scope": "S10A/B/C 舊構圖退出正式取景基準，保留歷史資產；Elea 依現有 TOWN-02 v002 模型重新導演取景。磨坊實體局部修正與其他城鎮驗收事項不視為已核准。"
       }
     }
   }
