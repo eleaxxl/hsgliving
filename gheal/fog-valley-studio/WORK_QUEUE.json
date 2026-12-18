@@ -2585,7 +2585,7 @@
     "owner": "Elea director / Codex staging assistant",
     "status": "awaiting_Elea_free_exploration",
     "updated_date": "2026-12-19",
-    "current_scene": "S09｜晾衣竿巷",
+    "current_scene": "S10｜磨坊",
     "current_step": 1,
     "director_approval": null,
     "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
@@ -2593,7 +2593,7 @@
     "source_unchanged_verified": true,
     "source_docs_main_commit": "aa3021f5c8286d5ca0e77c8b5e88f327cd18cf32",
     "S09": {
-      "status": "open_in_Blender_waiting_for_Elea",
+      "status": "approved_final_by_GPT_under_Elea_authorization",
       "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S09/S09-director-town-v002-v001.blend",
       "sha256": "f560b360633525486f8e5b028c32c4ae3d945b0ac41090ce3ac6d60edfff95e7",
       "scene": "S09｜晾衣竿巷・自由取景",
@@ -2604,22 +2604,58 @@
         "婦人 3",
         "守衛"
       ],
-      "initial_camera": "neutral exploration only; no new approved shot"
+      "initial_camera": "neutral exploration only; no new approved shot",
+      "final_image": "https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view",
+      "integration": "pending",
+      "reference": "latest handoff and illustration manifest"
     },
     "S10": {
-      "status": "prepared_waiting_for_Elea_after_S09",
-      "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S10/S10-director-town-v002-v001.blend",
-      "sha256": "5921897a3333eca7e56867938684814d68c84cc8240d132ccaab5471693d6f27",
-      "scene": "S10｜磨坊・自由取景",
-      "work_camera": "S10｜自由探索工作相機",
+      "task_id": "ART-03D",
+      "scene": "S10｜磨坊",
+      "status": "awaiting_Elea_free_exploration",
+      "current_step": 1,
+      "updated_date": "2026-12-19",
+      "director_approval": null,
+      "director_decision": "守衛與米拉坐在磨坊屋簷下的石階上對話；S10A/B/C 舊構圖退休；攝影機、人物距離及畫面數量由 Elea 決定",
+      "source_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S10/S10-director-town-v002-v001.blend",
+      "source_sha256": "5921897a3333eca7e56867938684814d68c84cc8240d132ccaab5471693d6f27",
+      "backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S10/S10-director-town-v002-v001-before-seated-backup.blend",
+      "backup_sha256": "5921897a3333eca7e56867938684814d68c84cc8240d132ccaab5471693d6f27",
+      "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S10/S10-director-town-v002-v002.blend",
+      "sha256": "2d165d8a0d499ab4cd7a67975ba3add54e140e02e4fd6d1fb8ad59d43e94237b",
+      "source_town_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "source_town_unchanged": true,
       "actor_roots": [
-        "米拉",
-        "守衛",
-        "候選鎮民 1",
-        "候選鎮民 2",
-        "候選鎮民 3"
+        "人物01｜米拉（1.52m，雙手白布、坐姿）",
+        "人物02｜守衛（1.76m，坐姿）"
       ],
-      "props": "鑰匙、小冊子、手持鑰匙及候選鎮民／水盆各依敘事分組，初始隱藏"
+      "options_initially_excluded": [
+        "人物03｜端水盆的婦人",
+        "人物04｜路過鎮民甲",
+        "人物05｜路過鎮民乙",
+        "道具01｜糧倉正門鑰匙",
+        "道具02｜煙燻小冊子",
+        "道具03｜乾淨白布",
+        "道具04｜水盆"
+      ],
+      "checks": {
+        "reopened": true,
+        "complete_town_geometry": 10748,
+        "seat_z_m": 0.3,
+        "shoe_sole_z_m": 0.2,
+        "all_seat_and_shoe_corner_contacts_pass": true,
+        "independent_actor_roots": true,
+        "optional_group_toggles": 7,
+        "viewfinder": "V0.1.1",
+        "camera_move_lens_and_align": true,
+        "left": "正交透視穿透顯示，中文可選取控制圈",
+        "right": "工作相機及取景台",
+        "render": "1920x1080 無介面技術輸出",
+        "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S10/v002-environment-check/environment-check.json"
+      },
+      "manifest_status": "reshoot_pending; no illustration created",
+      "cloud_status": "no_approved_shot",
+      "stop": "Blender 已開啟 S10 v002，等待 Elea 親自安排人物及相機；選鏡後才輸出候選灰模。"
     },
     "checks": {
       "complete_town": true,
@@ -2629,9 +2665,52 @@
       "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S09/town-v002-environment-test/environment-check.json"
     },
     "local_sync_note": "目前會話目錄非 Git checkout，git pull 未執行成功；八份文件均透過 GitHub main 連接器直接讀取。",
-    "cloud_status": "no_new_approved_shot; formal backup deferred until director approval",
+    "cloud_status": "S09 final archived by GPT; S10 no approved shot",
     "town02_acceptance": "unchanged_conditional_pass_awaiting_Elea",
-    "stop": "現在停在 S09 自由探索。Elea 選鏡後才依原相機參數出無介面灰模候選；明確批准後鎖定及備份。S10 僅備妥，不開始新取景。"
+    "stop": "Blender 已開啟 S10 v002，等待 Elea 親自安排人物及相機；選鏡後才輸出候選灰模。",
+    "preparation_v001": {
+      "status": "awaiting_Elea_free_exploration",
+      "current_scene": "S09｜晾衣竿巷",
+      "current_step": 1,
+      "S09": {
+        "status": "open_in_Blender_waiting_for_Elea",
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S09/S09-director-town-v002-v001.blend",
+        "sha256": "f560b360633525486f8e5b028c32c4ae3d945b0ac41090ce3ac6d60edfff95e7",
+        "scene": "S09｜晾衣竿巷・自由取景",
+        "work_camera": "S09｜自由探索工作相機",
+        "actor_roots": [
+          "婦人 1",
+          "婦人 2",
+          "婦人 3",
+          "守衛"
+        ],
+        "initial_camera": "neutral exploration only; no new approved shot"
+      },
+      "S10": {
+        "status": "prepared_waiting_for_Elea_after_S09",
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S10/S10-director-town-v002-v001.blend",
+        "sha256": "5921897a3333eca7e56867938684814d68c84cc8240d132ccaab5471693d6f27",
+        "scene": "S10｜磨坊・自由取景",
+        "work_camera": "S10｜自由探索工作相機",
+        "actor_roots": [
+          "米拉",
+          "守衛",
+          "候選鎮民 1",
+          "候選鎮民 2",
+          "候選鎮民 3"
+        ],
+        "props": "鑰匙、小冊子、手持鑰匙及候選鎮民／水盆各依敘事分組，初始隱藏"
+      },
+      "checks": {
+        "complete_town": true,
+        "historical_cameras_preserved": true,
+        "historical_scenes_preserved": true,
+        "viewfinder": "V0.1.1，沿用原程式；實測相機視角對齊、焦距、人物移動與旋轉；1920×1080 Workbench 技術試圖；Blender GUI 已目視確認左俯視、右工作相機、原取景台面板",
+        "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S09/town-v002-environment-test/environment-check.json"
+      },
+      "cloud_status": "no_new_approved_shot; formal backup deferred until director approval",
+      "stop": "現在停在 S09 自由探索。Elea 選鏡後才依原相機參數出無介面灰模候選；明確批准後鎖定及備份。S10 僅備妥，不開始新取景。"
+    }
   },
   "illustration_management": {
     "manifest": "gheal/fog-valley-studio/ILLUSTRATION_MANIFEST.json",
