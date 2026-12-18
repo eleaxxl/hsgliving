@@ -2632,5 +2632,16 @@
     "cloud_status": "no_new_approved_shot; formal backup deferred until director approval",
     "town02_acceptance": "unchanged_conditional_pass_awaiting_Elea",
     "stop": "現在停在 S09 自由探索。Elea 選鏡後才依原相機參數出無介面灰模候選；明確批准後鎖定及備份。S10 僅備妥，不開始新取景。"
+  },
+  "illustration_management": {
+    "manifest": "gheal/fog-valley-studio/ILLUSTRATION_MANIFEST.json",
+    "policy": "gheal/fog-valley-studio/ILLUSTRATION_MANAGEMENT.md",
+    "owner": "GPT archive; Elea approval; Codex implementation; Claude narrative mapping",
+    "counts": {
+      "approved_final": 4,
+      "archived_final_candidate": 10
+    },
+    "status": "active",
+    "next": "Confirm ten archived candidates, reconcile scene-node mapping and hashes before integration; S10 reshoot"
   }
 }
