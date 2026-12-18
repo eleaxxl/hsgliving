@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-17",
+  "updated_date": "2026-12-19",
   "drive_root": "https://drive.google.com/drive/folders/133Sd7t90RzuRVA3TZIpy9ZvwvVYvSztg",
   "constraints": {
-    "version": "1.2.0",
+    "version": "1.3.2",
     "path": "gheal/fog-valley-studio/config/world_constraints.json",
-    "blob": "e1ce726eb35785c24e80729c6b0360feb31a159a"
+    "blob": "33a4517f79ae9dc0a65c0f5edffe57795e0c342b"
   },
   "current": {
     "task_id": "core-v003",
@@ -2431,7 +2431,7 @@
   "town02": {
     "task_id": "TOWN-02",
     "owner": "Codex",
-    "status": "ready_for_review",
+    "status": "conditional_pass_awaiting_Elea",
     "version": "v002",
     "approval_commit": "f90fcaa2c646ebb98326cf2d4bc182ba48ae3015",
     "source_model": "fog-valley-town-v001.blend",
@@ -2449,7 +2449,7 @@
     "report": "https://docs.google.com/document/d/1drpD565-9ZMqJFpnmfVP6iQe1fhhuYjh/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
     "model_v002_created": true,
     "drive_backup": "verified",
-    "stop": "等 Elea 整體驗收；取景、插畫、遊戲及部署暫停。",
+    "stop": "GPT 有條件通過，仍待 Elea 視覺審定與局部例外明確確認；不可自動進入 ART/TOWN-03 或修改凍結檔。",
     "approval_resolution": "Elea 核准以 v002 絕對座標為準，允許必要局部建築修正；保留原始模型和歷史鏡位",
     "local_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
     "model_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
@@ -2508,6 +2508,56 @@
       "S09 四棟保護住宅舊占地與 v003 不同，不能單純整組平移",
       "艾倫家實際深 7m，目標 6m，照目標移動北緣侵入南牆約 0.5m"
     ],
-    "preflight_report": "https://github.com/eleaxxl/hsgliving/blob/main/gheal/fog-valley-studio/research/TOWN02_PREFLIGHT_BLOCKERS_20261218.md"
+    "preflight_report": "https://github.com/eleaxxl/hsgliving/blob/main/gheal/fog-valley-studio/research/TOWN02_PREFLIGHT_BLOCKERS_20261218.md",
+    "review_status": "conditional_pass_by_GPT_pending_Elea_final_acceptance",
+    "review": {
+      "reviewer": "GPT",
+      "review_date": "2026-12-19",
+      "decision": "有條件通過",
+      "report": "gheal/fog-valley-studio/research/TOWN02_V002_FINAL_ACCEPTANCE_GPT_20261219.md",
+      "report_commit": "815ff726e1ace5efd55a55e4a6e0efe995fb2c16",
+      "basis": "Direct review of GitHub v002 acceptance report/JSON/inventory and eight preview images; Drive directory and file metadata; no independent Blender opening or binary hash.",
+      "directly_verified": {
+        "house_ids": 235,
+        "actual_footprints": 235,
+        "hg_sheds": 3,
+        "view_sets": [
+          "whole town overlay",
+          "four-way birdseye",
+          "T01-T05 street views",
+          "S09/S10 before-after"
+        ],
+        "drive_metadata": true
+      },
+      "codex_reported": {
+        "original_cameras": 121,
+        "original_scenes": 10,
+        "geometry_collision_count": 0,
+        "road_segments": 18,
+        "gate_widths_m": [
+          4.5,
+          3.6,
+          3.6
+        ],
+        "cart_routes_passed": 4,
+        "cart_body_only": true,
+        "yard_turning_passed": 2
+      },
+      "exceptions_requiring_elea_acknowledgement": [
+        "OB-H009 shift west 2.8m",
+        "S09/S10 final visual continuity and S10 east doorway group rotation",
+        "Mayor house additional wing and porch",
+        "Allen house southern wall-shell adjustment",
+        "Granary yard fence opening 3.65m"
+      ],
+      "nonblocking_followup": [
+        "rain pond drain detailed grey geometry; no traversable wall hole",
+        "cart + animal teams not tested; cart body proxy only",
+        "recheck shot framing before any new art"
+      ],
+      "approval_owner": "Elea",
+      "approval_granted": false,
+      "proposed_next_task": "ART/TOWN-03 shot and scene integration after Elea confirms; do not start automatically"
+    }
   }
 }
