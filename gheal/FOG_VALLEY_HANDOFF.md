@@ -1,3 +1,13 @@
+## 2026-12-19｜TOWN-02 生活城鎮 v002 建模及實際驗收已完成，待 Elea 驗收
+
+Elea 核准採絕對座標並容許局部修正後，Codex 完成 L1–L4，另存 `fog-valley-town-v002.blend`，重開確認。一般住宅 231 戶重用來源資產，固定角色宅 4 戶，H-G 棚 3 間；五區與城外住宅同一座城鎮，各屋獨立 ID，17 處生活設施。保留原 10 個場景及 121 台鏡位，從原檔序列化相機參數逐台比對一致。235 戶前門淨空與接街檢查通過，房屋互穿、道路及牆面侵入 0；北、東門實測 3.6m，南路口 4.5m，四條糧車車身代理掃掠及兩處迴車院通過。OB-H009 實際原 v003 位置壓 R8，依局部修正授權西移 2.8m，疊圖標記待審。水塘排水口為灰模水道路徑代理，細部待審。
+
+原始模型、PLAN-01 v002、小說、V5.1 未改。23 張實際模型驗收圖，GitHub 驗收圖和清冊 commit [85dab98](https://github.com/eleaxxl/hsgliving/commit/85dab98eee1f7d8fdc79dca6731a83c0c27860b5)，Drive 回讀校驗通過。主模型 SHA256 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`。
+
+[Drive 完整成果](https://drive.google.com/drive/folders/1teZZ8OJnhOTBxmoaAMJQroRnhzM9ygkY) · [俯視疊圖](https://drive.google.com/file/d/13PTE8TWg4mJ_tJ5FF-_je_fbHafV1OrN/view?usp=drivesdk) · [四向鳥瞰](https://drive.google.com/file/d/1lXoi7tjlzngHZpgYy6aOfWl3TtNIouc6/view?usp=drivesdk) · [S09/S10 對照](https://drive.google.com/file/d/1oYprUSMjZKc_ZJmKInbl4G3ipsTz03cS/view?usp=drivesdk) · [主模型](https://drive.google.com/file/d/1Uen8sztG7vDZGCwLRgXCDJKrf1cgqBSL/view?usp=drivesdk) · [驗收報告](https://docs.google.com/document/d/1drpD565-9ZMqJFpnmfVP6iQe1fhhuYjh/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true) · [建築清冊](https://drive.google.com/file/d/1xTfazFJ2orwgIErpDVjRhjgtZtZMtR77/view?usp=drivesdk) · [備份校驗](https://drive.google.com/file/d/1ikzfGwfVeko3OAs1i3AaI9grz4oymHpe/view?usp=drivesdk) · [GitHub 驗收資料](https://github.com/eleaxxl/hsgliving/tree/main/gheal/fog-valley-studio/review/TOWN-02-v002)
+
+---
+
 ## 2026-12-18｜TOWN-02 實檔核對觸發停止條件，待 Elea 決定
 
 Codex 直接核對核准 f90fcaa 及原 Blender v001。磨坊、東門實際座標與交接的指定平移量不一致；磨坊原入口為北側而凍結圖為東側；鐘樓實際位置與「原位不動」目標不一致；S09 四棟保護宅的原外框不能以單一平移符合 v003，艾倫家舊占地按新版位置會侵入南牆。依交接 §10 暫停，尚未執行 L1–L4、無 v002 模型。請 Elea 確認是否以凍結絕對座標為準並允許必要局部調整門窗、保護組屋型及艾倫家外牆。原始 v001 SHA256 與 TOWN-01 紀錄相同；正文、V5.1、PLAN-01 v002 保留。完整數據與待決項目：[實檔核對及停止報告](fog-valley-studio/research/TOWN02_PREFLIGHT_BLOCKERS_20261218.md)。
