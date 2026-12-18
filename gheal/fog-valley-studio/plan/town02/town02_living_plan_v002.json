@@ -948,7 +948,8 @@
   "outer_belt": 11,
   "fixed_role_houses_extra": 3,
   "total_households_approx": 235,
-  "note": "固定角色宅（老倉丁家、守橋人家、鎮長宅）為既有地標，另計；艾倫家計入城外帶；H-G 非住宅不計"
+  "note": "固定角色宅（老倉丁家、守橋人家、鎮長宅）為既有地標，另計；艾倫家計入城外帶；H-G 非住宅不計",
+  "elea_approved": "全鎮約 235 戶（Elea 2026-12-18 同意）"
  },
  "houses": [
   {

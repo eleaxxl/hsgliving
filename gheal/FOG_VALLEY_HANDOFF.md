@@ -1,3 +1,14 @@
+## 2026-12-18｜TOWN-02 Elea 同意東側曬場與全鎮約 235 戶
+
+- **Elea 同意**：
+  - 東側曬場（鎮長宅院與 LF 之間，曬穀、曬柴、晾草蓆，兼孩子玩耍處）成立。
+  - 全鎮約 235 戶可以。
+- **已同步**：town02_living_plan_v002.json 設施狀態、world_constraints 的 town02_living_layer、四區研究文件。
+- **下一步**：GPT 統一審核四區細部與整合圖 → Elea 審定 → 整理給 Codex 的建模說明。
+- **未改的東西**：正文、V5.1、3D 模型都沒有動；沒有交 Codex。
+
+---
+
 ## 2026-12-18｜TOWN-02 四區細部完成＋全鎮生活配置圖 v002（Claude，待統一審核）
 
 - **研究文件**：[TOWN02_FOUR_ZONES_CLAUDE_20261218.md](fog-valley-studio/research/TOWN02_FOUR_ZONES_CLAUDE_20261218.md)。
