@@ -2431,14 +2431,19 @@
   "town02": {
     "task_id": "TOWN-02",
     "owner": "Codex",
-    "status": "blocked",
+    "status": "ready_for_review",
     "version": "v002",
     "approval_commit": "f90fcaa2c646ebb98326cf2d4bc182ba48ae3015",
     "source_model": "fog-valley-town-v001.blend",
     "source_sha256": "a44386163001bcbc0857bfba7567d0f9e5ead44ecdfb23e3254a30337ca795e7",
     "completed": [
-      "核准文件與全鎮五區配置核對",
-      "Blender v001 實際地標與 S09/S10 保護組唯讀核對"
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "從新版重開核對",
+      "實際四條糧車路線及兩院迴車",
+      "雲端檔名大小 MD5 SHA256 校驗"
     ],
     "blockers": [
       "磨坊實際 (-347,-12) 至目標 (-187,-25) 需 (+160,-13)，交接指定 (+35,0)；舊北入口 vs 新東入口",
@@ -2448,8 +2453,59 @@
       "艾倫家實際深 7m，目標 6m，照目標移動北緣侵入南牆約 0.5m"
     ],
     "report": "https://github.com/eleaxxl/hsgliving/blob/main/gheal/fog-valley-studio/research/TOWN02_PREFLIGHT_BLOCKERS_20261218.md",
-    "model_v002_created": false,
-    "drive_backup": "尚無新版模型",
-    "stop": "依交接 §10 等待 Elea 核准處理原則；原始模型與正式凍結檔保留"
+    "model_v002_created": true,
+    "drive_backup": "verified",
+    "stop": "等 Elea 整體驗收；取景、插畫、遊戲及部署暫停。",
+    "approval_resolution": "Elea 核准以 v002 絕對座標為準，允許必要局部建築修正；保留原始模型和歷史鏡位",
+    "local_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "model_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "results": {
+      "households": 235,
+      "sheds": 3,
+      "reused_generic": 231,
+      "unused_source_assets": 12,
+      "historical_cameras": 121,
+      "house_collisions": 0,
+      "road_collisions": 0,
+      "wall_collisions": 0,
+      "front_door_clear": 235,
+      "door_road_access": 235,
+      "cart_routes_pass": 4,
+      "turn_yards_pass": 2,
+      "gate_clearances": {
+        "north_m": 3.6,
+        "east_m": 3.6,
+        "south_m": 4.5
+      },
+      "local_deviation": "OB-H009 (城外) 由 v003 外框西移 2.8 米以避開 R8；凍結道路、城牆及 JSON 未改",
+      "open_detail": "雨水塘排水口保留灰模水道代理，尚未精雕開孔；糧車測試為車身代理"
+    },
+    "artifacts": {
+      "github_review": "https://github.com/eleaxxl/hsgliving/tree/main/gheal/fog-valley-studio/review/TOWN-02-v002",
+      "github_commit": "85dab98eee1f7d8fdc79dca6731a83c0c27860b5",
+      "drive_folder": "https://drive.google.com/drive/folders/1teZZ8OJnhOTBxmoaAMJQroRnhzM9ygkY",
+      "model_zip": {
+        "url": "https://drive.google.com/file/d/1Uen8sztG7vDZGCwLRgXCDJKrf1cgqBSL/view?usp=drivesdk",
+        "bytes": 8863001,
+        "md5": "1cc06f12405fefca138824395886f8f5",
+        "sha256": "c3dbd6d794530eb6c283312f3104f2a59e913b1061572061dbc1a5a14a45d265"
+      },
+      "top": "https://drive.google.com/file/d/14GzPx4XBcBjNN-KPEqONyqJrdaaULauX/view?usp=drivesdk",
+      "overlay": "https://drive.google.com/file/d/13PTE8TWg4mJ_tJ5FF-_je_fbHafV1OrN/view?usp=drivesdk",
+      "birdseye": "https://drive.google.com/file/d/1lXoi7tjlzngHZpgYy6aOfWl3TtNIouc6/view?usp=drivesdk",
+      "districts": {
+        "T01": "https://drive.google.com/file/d/1jdhjLCpOJj2PIQbeYbKF4TRSQQFuXO92/view?usp=drivesdk",
+        "T02": "https://drive.google.com/file/d/1eOBp2kpD2JdaEVavVh6BmWokqYDCrU-9/view?usp=drivesdk",
+        "T03": "https://drive.google.com/file/d/1bBRyz_uwrr1v0EVddjMm4y4uKJnosOT2/view?usp=drivesdk",
+        "T04": "https://drive.google.com/file/d/1KhzKyq1vTfBUlnvSir6bYyBJ9_oUCBxy/view?usp=drivesdk",
+        "T05": "https://drive.google.com/file/d/1lgocDjUX71sWogJXyvlgZsKO9ZV-eLor/view?usp=drivesdk"
+      },
+      "protected_comparison": "https://drive.google.com/file/d/1oYprUSMjZKc_ZJmKInbl4G3ipsTz03cS/view?usp=drivesdk",
+      "report": "https://docs.google.com/document/d/1drpD565-9ZMqJFpnmfVP6iQe1fhhuYjh/edit?usp=drivesdk&ouid=101197346136928300143&rtpof=true&sd=true",
+      "inventory": "https://drive.google.com/file/d/1xTfazFJ2orwgIErpDVjRhjgtZtZMtR77/view?usp=drivesdk",
+      "acceptance": "https://drive.google.com/file/d/1Hf7rnvdllsDS_Fg8K92yOG0Mb0iv-4rR/view?usp=drivesdk",
+      "receipt": "https://drive.google.com/file/d/1ikzfGwfVeko3OAs1i3AaI9grz4oymHpe/view?usp=drivesdk",
+      "verified_files": 18
+    }
   }
 }
