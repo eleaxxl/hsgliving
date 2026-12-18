@@ -1,13 +1,14 @@
 # -*- coding: utf-8 -*-
-import pickle, json, math
+import pickle, json, math, os
+SRC = os.environ.get("SRC", "_detail.pkl"); SUF = os.environ.get("SUF", "v001"); ISUF = os.environ.get("ISUF", "v002")
 from town02lib import *
 from svgkit import Svg, PATTERNS
-d = pickle.load(open("_detail.pkl", "rb"))
+d = pickle.load(open(SRC, "rb")); FINAL = "WELLS" in d
 H, T5H, LANES, FAC, cnt, t5 = d["H"], d["T5H"], d["LANES"], d["FAC"], d["cnt"], d["t5"]
 ALLH = H + T5H
-roads_all = road_buf(0.0, more=[(p, w) for p, w, _ in LANES.values()])
+roads_all = road_buf(0.0, more=[(p, w) for p, w, _ in LANES.values()] + ([(d["PATH_BK"], 2.4), (d["DRIVE_N"], 3.5)] if FINAL else []))
 houses_u = unary_union([h["poly"] for h in ALLH])
-yards_u = unary_union([h["yard"] for h in H if not h["yard"].is_empty]).difference(houses_u)
+yards_u = unary_union([h["yard"] for h in H + T5H if "yard" in h and not h["yard"].is_empty]).difference(houses_u).difference(roads_all)
 T5Y = unary_union([Polygon(q) for q in []]) if False else None
 land = INNER.difference(PUBLIC_U).difference(roads_all).difference(unary_union(list(FAC.values())))
 left = land.difference(houses_u).difference(yards_u)
@@ -24,8 +25,8 @@ def render(x0, x1, y0, y1, scale, fn, title, sub, focus=None, detail=False):
     s.geom(garden, None, pattern="garden"); s.geom(court, None, pattern="court")
     s.geom(yards_u, "#f6efdf", "#bfae8a", 0.12 if detail else 0.1)
     if detail:
-        for h in H:
-            if not h["yard"].is_empty:
+        for h in H + T5H:
+            if "yard" in h and not h["yard"].is_empty:
                 for g in getattr(h["yard"], "geoms", [h["yard"]]):
                     if g.geom_type == "Polygon": s.poly(list(g.exterior.coords), "none", "#8a6a3a", 0.1, dash="0.6 0.4")
     PUBC = {"倉前空地與糧倉": "#f1d98a", "議事廳鐘樓前庭": "#f1d98a", "守衛室前庭": "#f1d98a", "診療所": "#f1d98a", "鎮長宅院": "#d8e6c4",
@@ -33,14 +34,21 @@ def render(x0, x1, y0, y1, scale, fn, title, sub, focus=None, detail=False):
     for kk, g in PUBLIC.items(): s.geom(g.intersection(INNER), PUBC[kk], "#b9a36a", 0.2, 0.75)
     for kk, g in FAC.items():
         s.geom(g, FACC[kk], "#6b5d4f", 0.25, 0.9, dash="1.2 0.8" if kk in ("牲口圍欄", "LC 迴車院", "木石作坊卸料院") else None)
-    for p in (Point(11, 6), Point(122, 91.5), Point(-124.1, 60)): s.circle(p.x, p.y, 0.9, "#5f97b8", "#2e2620", 0.2)
+    wells = list(d["WELLS"].values()) if FINAL else [(11, 6), (122, 91.5), (-124.1, 60)]
+    for (wx, wy) in wells: s.circle(wx, wy, 0.9, "#5f97b8", "#2e2620", 0.2)
+    if FINAL:
+        s.geom(d["DRINK_LANE"], "#e8dcc0", "#8a6a3a", 0.15); s.geom(d["TROUGH"], "#7fa7bf", "#2e2620", 0.12)
+        for nm, g in d["GATES"].items():
+            gx, gy = g["at"]; s.rect(gx, gy, 2.5 if "南" in nm else 0.6, 0.6 if "南" in nm else 2.5, "#c0392b", "none")
     # 水塘：入流、溢流、飲水槽
     s.line([(153, 101), (150, 107)], "#5f97b8", 0.35, dash="0.8 0.5"); s.line([(156, 110), (179, 104)], "#5f97b8", 0.35, dash="0.8 0.5")
-    s.rect(150, 122.3, 4, 1, "#7fa7bf", "#2e2620", 0.12)
+    if not FINAL: s.rect(150, 122.3, 4, 1, "#7fa7bf", "#2e2620", 0.12)
     rcol = {"主路": "#c2b59b", "次路": "#d6cbb3", "巷": "#e4dccb", "小徑": "#ece4d3", "城外路": "#d9cfb9"}
     for rid, r in ROADS.items():
         pts = rpts(rid); s.line(pts, "#9a8d72", r["width_m"] + 0.4 * k); s.line(pts, rcol[r["class"]], r["width_m"])
     for kk, (pts, w, nm) in LANES.items(): s.line(pts, "#9a8d72", w + 0.4 * k); s.line(pts, "#efe4cc", w)
+    if FINAL:
+        for pts, w in ((d["PATH_BK"], 2.4), (d["DRIVE_N"], 3.5)): s.line(pts, "#9a8d72", w + 0.4 * k); s.line(pts, "#efe4cc", w)
     for p in (rpts("R1"), rpts("R2"), LANES["LC"][0], [N["R1_UL"], N["UNLOAD"]], rpts("X3"), rpts("X1")):
         s.line(p, "#2a6f97", 0.9 * k if not detail else 0.45, dash="3 1.6" if not detail else "1.6 0.9", op=0.85)
     for sg in V["wall"]["segments"]:
@@ -111,15 +119,15 @@ for z, (x0, x1, y0, y1, sc, t1, t2) in SHEETS.items():
     sz = 1.3 * sc / 500
     LW = 34 * sz * 0.8 + 4 * sz
     x1 = x1 + LW
-    s = render(x0, x1, y0, y1, sc, f"town02_{z}_detail_v001.svg", t1, t2, focus=z, detail=True)
+    s = render(x0, x1, y0, y1, sc, f"town02_{z}_detail_{SUF}.svg", t1, t2, focus=z, detail=True)
     s.o.append(f'<rect x="{x1-LW}" y="{-y1}" width="{LW}" height="{y1-y0}" fill="#fbf8f1"/>')
     n = cnt.get(z, 0)
     tb = (x0 + 2 * sz, y1 - 2.5 * sz)
     s.o.append(f'<rect x="{x0}" y="{-y1}" width="{x1-x0}" height="{6.5*sz}" fill="#fbf8f1" fill-opacity="0.92"/>')
-    title(s, tb[0], tb[1], f"{t1}｜細部 v001｜約 {n} 戶｜1:{sc}", f"{t2}｜Claude 2026-12-18｜示意配置，待統一審核", sz)
+    title(s, tb[0], tb[1], f"{t1}｜細部 {SUF}｜約 {n} 戶｜1:{sc}", f"{t2}｜Claude 2026-12-18｜示意配置，待統一審核", sz)
     legend(s, x1 - LW + 2 * sz, y1 - 18 * sz, sz * 0.8)
     s.north(x1 - LW / 2, y1 - 11 * sz, 3 * sz); s.scalebar(x1 - LW + 2 * sz, y0 + 4 * sz, 20 if sc == 500 else 40, 5 if sc == 500 else 10, 0.6 * sz)
-    s.save(f"town02_{z}_detail_v001.svg")
+    s.save(f"town02_{z}_detail_{SUF}.svg")
 # 整合全鎮
 s = render(-285, 325, -100, 275, 2000, "", "", "", detail=False)
 ZL = {"T01": (60, 178, "T01 中央公共區"), "T02": (-150, 145, "T02 西側住宅"), "T03": (88, 150, "T03 東側住宅與市街"), "T04": (45, -5, "T04 糧運區"), "T05": (-110, -50, "T05 磨坊生活區")}
@@ -136,11 +144,11 @@ for r in t5["laundry_rigs"]: s.line(r, "#7a5c2e", 0.3)
 legend(s, -280, 262, 2.1)
 tot = sum(cnt.values()); outer = len(V["outer_belt_houses"]) + 1
 s.o.append('<rect x="150" y="-268" width="150" height="27" fill="#fbf8f1" stroke="#4a4036" stroke-width="0.4"/>')
-s.text(153, 262, "TOWN-02 全鎮生活配置圖 v002（整合五區細部）", 4.0, anchor="start", weight="bold", halo=False)
+s.text(153, 262, f"TOWN-02 全鎮生活配置圖 {ISUF}（整合五區細部）", 4.0, anchor="start", weight="bold", halo=False)
 s.text(153, 256.5, "2026-12-18｜Claude｜以 PLAN-01 v002 為底｜待統一審核，Elea 審定", 2.4, anchor="start", halo=False)
 s.text(153, 252, f"城內 {tot} 戶（T01 {cnt['T01']}、T02 {cnt['T02']}、T03 {cnt['T03']}、T04 {cnt['T04']}、T05 {cnt['T05']}）＋城外 {outer}＝{tot+outer} 戶；另有固定角色宅 3 棟", 2.3, anchor="start", halo=False)
 s.text(153, 247.5, "三井生活｜磨坊石槽洗衣｜菜圃在西｜東側大量用水僅雨塘｜R1 東段市街｜倉前空地保持糧運", 2.3, anchor="start", halo=False)
 s.text(153, 243, "單位公尺｜原點＝倉前空地中心｜X+東 Y+北｜1:2000（A3 橫向）", 2.1, anchor="start", halo=False)
 s.north(312, 225, 7); s.scalebar(200, -88, 100, 20, 2)
-s.save("town02_living_plan_v002.svg")
+s.save(f"town02_living_plan_{ISUF}.svg")
 print("ok", tot, outer)

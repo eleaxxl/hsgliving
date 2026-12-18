@@ -1,3 +1,24 @@
+## 2026-12-18｜TOWN-02 局部修正完成＋Codex 建模交接包（Claude，待 Elea 審定，暫不交 Codex）
+
+- **研究文件**：[TOWN02_FINAL_FIXES_CLAUDE_20261218.md](fog-valley-studio/research/TOWN02_FINAL_FIXES_CLAUDE_20261218.md)。
+- **交接文件（草案）**：[CODEX_TOWN02_LIVING_TOWN_BUILD_20261218.md](fog-valley-studio/CODEX_TOWN02_LIVING_TOWN_BUILD_20261218.md)，含建模目標、分層、地標處理、模組、生活設施、保護清單、資產對照、驗收標準、停止條件。
+- **局部修正**：
+  - 兩井口移出路口：東 (126, 97.5)、西 (−120.2, 63.8)。
+  - 守橋人家留 2.4 m 專用通路。
+  - 北門石匠／木工與 LC 車匠：各指定一棟既有宅改用途，不加戶；北門卸料院加 3.5 m 車道。
+  - 圍欄西門、南門與飲水欄道；三間棚的門向。
+  - T05 補後門與院落。
+  - 自我檢查：重疊 0、壓路 0。
+- **機讀資料**：
+  - town02_modelling_handoff_v003.json：城內 221＋城外 10＋固定角色宅 4，共 235 戶；含全部設施、模組、資產對照、S09／S10 保護清單。
+  - 建築清冊 CSV。
+  - TOWN-01 清冊快照。
+- **world_constraints v1.3.2**：清理殘留舊值（診療所距離、72.1 m 欄名、艾倫舊段、鎮長 remeasure、base_map 拉長說明）；town02 層指向 v003。
+- **舊版保留**：living_plan_v002、各區 detail_v001 都保留。
+- **未改的東西**：正文、V5.1、PLAN-01 v002 都沒有動；沒有建模；沒有交 Codex。
+
+---
+
 ## 2026-12-18｜TOWN-02 配置可定案（GPT 統一審核）
 
 [完整互審](fog-valley-studio/research/TOWN02_FINAL_REVIEW_GPT_20261218.md)，commit 9cae889be17138a4f452bd2f81968af24bf65ef0。基準593da9e，五區配置與235戶同意，Elea既定生活機能全部保留，不重開PLAN-01。建模交接前必修：兩井口位於道路交叉中心，移至井場側或廣場內繞行；守橋人家東門至R2保留通路（T02-H002附近）；北門木石作坊宅及LC車匠宅在JSON缺用途/模組，指定既有宅不加戶；補圍欄門、飲水槽通道、棚及卸料院入口。221棟前門距最近道路邊均不超2m，但未驗全部障礙碰撞。T05 28棟缺後門/院落欄位，補城外11戶及固定角色宅引用、資產對照與S09/S10保護組；車行及簷口留正常灰模驗收。v1.3.1優先規則有效，仍需標診療所舊距離、72.1m誤名baseline_v002_m及舊stretch說明。Claude一次整理交接包，Elea核准後才交Codex。未實測Blender或歷史相機，未改正文、V5.1、模型、圖、JSON、world_constraints，未交Codex。僅新增研究及本備忘錄。
