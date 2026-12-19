@@ -2742,7 +2742,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S12 director staging; S14 and S15 remaining; H01–H05 existing composition retained, formal archive pending; reconcile candidates and node mappings",
+    "next": "S12 director workspace ready; awaiting Elea free exploration; S14/S15 remain; H01–H05 existing compositions retained; archive and node mapping later.",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -2767,7 +2767,7 @@
     "task_id": "ART-03D",
     "scene": "S13｜倉前草棚",
     "updated_date": "2026-12-19",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "illustration_final_archived",
     "director_approval": null,
     "current_step": 1,
     "story": "第六章〈北門之前〉A｜為了確認：米拉；出發前一晚，米拉蹲在草蓆旁吸水、守衛蹲在旁邊，信任的不安。",
@@ -2857,6 +2857,132 @@
     },
     "director_decisions": "S09、S10 已定稿；H01–H05 既有構圖沿用，未追認其他尚待核准的插畫。只準備 S13，草棚及人物位置 provisional。",
     "cloud_status": "no_approved_shot",
-    "stop": "Blender 已在 S13 自由取景，等待 Elea 自行安排人物、道具與攝影機；收到取景指示後才輸出候選灰模。"
+    "stop": "S13 定稿已歸檔，遊戲整合待辦；保留歷史導演準備紀錄。",
+    "final_status": "approved_final_by_GPT_under_Elea_authorization",
+    "final_image": "https://drive.google.com/file/d/1BUFCZPMeeC-iuY4zcUdS8lK3CrY2_ply/view"
+  },
+  "art03d_s12": {
+    "task_id": "ART-03D",
+    "scene": "S12｜夜訪鎮長家",
+    "updated_date": "2026-12-20",
+    "status": "awaiting_Elea_free_exploration",
+    "current_step": 1,
+    "director_approval": null,
+    "story": "第六章〈北門之前〉B｜為了奪回選擇：鎮長；門口一盞燈點亮，前廳暗、裡屋門縫微光。",
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S12/TOWN-02-v002-source-backup.blend",
+    "source_backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S12/S12-director-town-v002-v001.blend",
+    "workfile_sha256": "4017e32dc2710d659d96cf5a98a13bf33ca1656eb6f54d120a575b7b9b9b056f",
+    "checks": {
+      "reopened": true,
+      "gui_verified": true,
+      "northward_translation_m": 45,
+      "source_objects_total": 10748,
+      "source_objects_kept": 10722,
+      "source_objects_replaced_in_new_scene_only": 26,
+      "prior_scenes": 11,
+      "prior_cameras": 298,
+      "house": {
+        "floor_bb": [
+          [
+            -7,
+            111,
+            -0.03
+          ],
+          [
+            5,
+            121,
+            0.09
+          ]
+        ],
+        "porch_bb": [
+          [
+            -7,
+            108,
+            0
+          ],
+          [
+            5,
+            111,
+            0.24
+          ]
+        ],
+        "door_hinge": [
+          -1.774999976158142,
+          111.05999755859375,
+          0.24500000476837158
+        ],
+        "inner_door_hinge": [
+          -1.6349999904632568,
+          115.4000015258789,
+          0.09000000357627869
+        ],
+        "outer_start_degrees": 39.99999883637168,
+        "inner_start_degrees": 0,
+        "door_rotation_test": true,
+        "two_independent_lamps": "west lit, east unlit",
+        "interior_unlit": true,
+        "inner_seam_marker": true,
+        "existing_bench": true,
+        "provisional_furniture_and_front_fence": true
+      },
+      "actors": {
+        "guard_height": 1.76,
+        "mayor_height": 1.78,
+        "feet_contacts": [
+          {
+            "name": "人物01｜守衛｜右鞋",
+            "sole_z": 0.24
+          },
+          {
+            "name": "人物01｜守衛｜左鞋",
+            "sole_z": 0.24
+          },
+          {
+            "name": "人物02｜鎮長｜右鞋",
+            "sole_z": 0.09
+          },
+          {
+            "name": "人物02｜鎮長｜左鞋",
+            "sole_z": 0.09
+          }
+        ],
+        "independent_move_rotate_test": true,
+        "one_actor_pair": true
+      },
+      "cameras": [
+        {
+          "name": "S12｜門口自由探索起點",
+          "location": [
+            -0.949999988079071,
+            106.9000015258789,
+            1.8600000143051147
+          ],
+          "lens": 28
+        },
+        {
+          "name": "S12｜前廳自由探索起點",
+          "location": [
+            -5.400000095367432,
+            112.1500015258789,
+            1.7400000095367432
+          ],
+          "lens": 28
+        }
+      ],
+      "viewfinder": "0.1.1",
+      "camera_move_lens_alignment_verified": true,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "technical_only": true,
+      "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S12/v001-environment-check/environment-check.json"
+    },
+    "director_decisions": "S09、S10、S13 已正式定案；H01–H05 沿用；只準備 S12，保留原 S12A/B 歷史鏡位；不預設正式構圖或插畫張數。",
+    "cloud_status": "no_approved_shot",
+    "stop": "Blender 停在 S12 門口自由探索；可下拉載入前廳攝影機，兩人共用同一空間並可獨立移動。Elea 選鏡後才輸出候選灰模。"
   }
 }
