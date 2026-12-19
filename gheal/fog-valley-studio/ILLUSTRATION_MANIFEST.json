@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "scope": "EP01 illustrations",
   "policy": "ILLUSTRATION_MANAGEMENT.md",
   "folders": {
@@ -21,7 +21,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "69d73d5f9e246733efb975278cc2971ae451277a43e1beb0a38500105b5d5278",
+      "md5": "ee4df3672f0ccdee7237c3afcdcb9bfd",
+      "bytes": 3710335,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "H02",
@@ -35,7 +40,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "3eb88e8c52e7040de492aafa39ae5e793a63cda92240595c79c9287767cb7671",
+      "md5": "48e45303e943e77048f95ef27c2b4211",
+      "bytes": 3502086,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "H03",
@@ -49,7 +59,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "bd46ecfb0fb20569ae05e6f58cee2a7a30dde6b6c027bde2b70a1019a0225c99",
+      "md5": "bd21024590acd13c5517edd6443975df",
+      "bytes": 3630658,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "H04",
@@ -63,7 +78,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "12866bab25f252c20357034b955ebd489258dc4036c70a4c78689521cfd1525a",
+      "md5": "47cba16de3e831661d65bfef6350f2d0",
+      "bytes": 3368756,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "H05",
@@ -77,7 +97,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "6aa56e0e4633d3f97d8239028c8e82ee360bca4bf045fd60b04e2dca826d9db6",
+      "md5": "792821dde7b13c06e40548a784d23ee2",
+      "bytes": 3479819,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S01",
@@ -91,7 +116,12 @@
       "approval_basis": "Existing final folder classification; original approval record not reverified",
       "game_integration": "unverified",
       "release_allowed": true,
-      "sha256": null
+      "sha256": "3bfd3e6a0f114c1e9d0d345ab7b0427db98d8caafb6d02726c68a9b99f7e1705",
+      "md5": "110fe037720145565c2fbe3768398712",
+      "bytes": 2895805,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S02",
@@ -105,7 +135,12 @@
       "approval_basis": "Existing final folder classification; original approval record not reverified",
       "game_integration": "unverified",
       "release_allowed": true,
-      "sha256": null
+      "sha256": "3874ca8bb6c545ee9f71474964835eb871c38ed0806b08a785b906de7129776c",
+      "md5": "f0bff03e19d9a27021de292fe13f232f",
+      "bytes": 2610939,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S04",
@@ -119,7 +154,12 @@
       "approval_basis": "Existing final folder classification; original approval record not reverified",
       "game_integration": "unverified",
       "release_allowed": true,
-      "sha256": null
+      "sha256": "a5cb28118a09c292e1736be79fc5c65d43c5c9c9e3fd444f33d344fbd4dacf15",
+      "md5": "d5ce9fd3be198c44f58dd095f4e727df",
+      "bytes": 2351487,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S06",
@@ -133,7 +173,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "b7cb23c26b21fa24a1ffcecd8d6844bd101bebb61a1d7fac039d8a0aa6c1efb7",
+      "md5": "34df91bd55eb7f9fe18ef3793366b318",
+      "bytes": 204258,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S07",
@@ -147,7 +192,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "810dc8d6e3b356a751a5b73494b070f857f3497739b6b52cb0e2e8d566b6b01d",
+      "md5": "108a7a586f2289a6d7df3aa323051576",
+      "bytes": 248968,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S08A",
@@ -161,7 +211,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "3df300c6c1020c67ee7f38d6c95c326fdd0c04814c72d499e490d422312bdabd",
+      "md5": "0b918089216b908d973000203c710ed5",
+      "bytes": 276688,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S08B",
@@ -175,7 +230,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "65355926988b4c077f35ccc99d75c8d19c7d93fc841833bb0f86dd0868febb9c",
+      "md5": "46887170f73e921809a851fa6512e43e",
+      "bytes": 219782,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S08N",
@@ -189,7 +249,12 @@
       "approval_basis": "Handoff archived candidate; final approval not inferred",
       "game_integration": "unverified",
       "release_allowed": false,
-      "sha256": null
+      "sha256": "810c87444163d4dba3b39c59fc873b002705e953797145aae95b090f89b9f522",
+      "md5": "c0181831c6f88a5c38a38028e4a66091",
+      "bytes": 83632,
+      "drive_parent_id": "15ce_osS_D1zPrXU1aNPwhengd_lAGdi9",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S09",
@@ -203,7 +268,12 @@
       "approval_basis": "Elea conditional authorization and GPT visual acceptance 2026-12-19",
       "game_integration": "unverified",
       "release_allowed": true,
-      "sha256": null
+      "sha256": "a921fb952ace06ab2667ec49b6ea54f36bf151717d0b9bd4590bf79d54636a81",
+      "md5": "6136edd3b84a886e245c6e696a01e9df",
+      "bytes": 282728,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+      "node_mapping": null
     },
     {
       "id": "S10",
@@ -222,7 +292,9 @@
       "bytes": 210400,
       "story_section": "五｜七行；五｜你會說嗎",
       "node_mapping": null,
-      "version": "v001"
+      "version": "v001",
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Existing recorded checksum matched Drive metadata 2026-12-20"
     },
     {
       "id": "S12",
@@ -241,7 +313,9 @@
       "bytes": 178658,
       "story_section": "六｜北門之前，鎮長夜訪分支",
       "node_mapping": null,
-      "version": "v001"
+      "version": "v001",
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Existing recorded checksum matched Drive metadata 2026-12-20"
     },
     {
       "id": "S13",
@@ -260,21 +334,75 @@
       "bytes": 278158,
       "story_section": "六｜北門之前 A｜為了確認：米拉",
       "node_mapping": null,
-      "version": "v001"
+      "version": "v001",
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Existing recorded checksum matched Drive metadata 2026-12-20"
+    },
+    {
+      "id": "S14",
+      "title": "夜間守衛室｜艾倫夜訪",
+      "status": "approved_final",
+      "drive_id": "1CF6LNMYrA2gE8yPwgIjCI1QBTmWofB5Q",
+      "filename": "EP01-S14-final-v001-20261220.webp",
+      "drive_url": "https://drive.google.com/file/d/1CF6LNMYrA2gE8yPwgIjCI1QBTmWofB5Q/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 (intended; not independently verified)",
+      "camera_record": null,
+      "approval_basis": "Elea「S14 請歸檔存入」2026-12-20 following GPT visual review",
+      "game_integration": "pending",
+      "release_allowed": true,
+      "sha256": "002eff3dd0677d6f046c198a651978b9d2965eb4af7975b6aeb9bb9938344cc7",
+      "md5": "fc7d6026ac0131e342f0edd7bbd7d47b",
+      "bytes": 205746,
+      "story_section": "六｜北門之前 D｜艾倫夜訪守衛室",
+      "node_mapping": null,
+      "version": "v001",
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
     }
   ],
   "pending": [
     {
       "id": "S03",
-      "status": "unverified"
+      "status": "candidate",
+      "title": "屋簷下",
+      "drive_id": "1ei7-TWTkgGh4t5JTAKdFlalvritbL0rU",
+      "filename": "ART-02-S03-illustration-v001.png",
+      "drive_url": "https://drive.google.com/file/d/1ei7-TWTkgGh4t5JTAKdFlalvritbL0rU/view?usp=drivesdk",
+      "drive_parent_id": "1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR",
+      "bytes": 2707537,
+      "md5": "cbec2cf62d0f9e4f73f25dea5858bd94",
+      "sha256": "0409d234c197a4c7c9918ed74b6400c2feb4bb5c6e9b9c11143ff9c9f2e8e125",
+      "approval_basis": "12/14 ART-02 暫保留，非正式核准；Drive 原候選已定位 2026-12-20",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "checksum_source": "Drive metadata; original bytes not independently rehashed"
     },
     {
       "id": "S05",
-      "status": "unverified"
+      "status": "candidate",
+      "title": "井邊",
+      "drive_id": "1Mkqx0JiGJucHJ6S7NS8SzO8dNnOEn8tW",
+      "filename": "ART-02-S05-illustration-v001.png",
+      "drive_url": "https://drive.google.com/file/d/1Mkqx0JiGJucHJ6S7NS8SzO8dNnOEn8tW/view?usp=drivesdk",
+      "drive_parent_id": "1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR",
+      "bytes": 3074008,
+      "md5": "6cbd8ead22c63e1a98bd5efe2e452ad6",
+      "sha256": "e9d9265f883adcf0c860406ed144ca5768da4f73ee98a3c9e2b0b7958183b7f3",
+      "approval_basis": "12/14 ART-02 暫保留，非正式核准；Drive 原候選已定位 2026-12-20",
+      "game_integration": "unverified",
+      "release_allowed": false,
+      "checksum_source": "Drive metadata; original bytes not independently rehashed"
     },
     {
       "id": "H06",
       "status": "optional_not_decided"
+    },
+    {
+      "id": "S15",
+      "title": "清晨北門",
+      "status": "draft",
+      "release_allowed": false,
+      "notes": "Remaining new illustration; not started, no formal image or shot recorded"
     }
   ],
   "switch_groups": [
@@ -297,6 +425,28 @@
   "retired_shots": [
     "S10A",
     "S10B",
-    "S10C"
+    "S10C",
+    "S12A",
+    "S12B"
+  ],
+  "audit": {
+    "date": "2026-12-20",
+    "archived_total": 18,
+    "counts": {
+      "approved_final": 8,
+      "archived_final_candidate": 10
+    },
+    "held_review_candidates": 2,
+    "verification": "All 18 archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata. S14 local input independently hashed and matched; existing images not downloaded/rehashed or reapproved.",
+    "inventory": "ASSET_INVENTORY_20261220.md"
+  },
+  "historical_reference_notes": [
+    {
+      "id": "H02",
+      "filename": "EP01-H02-illustration-v001.png",
+      "drive_id": "1RaWa_mC6iak2mACYlUCKfJr7edWDZu0s",
+      "drive_url": "https://drive.google.com/file/d/1RaWa_mC6iak2mACYlUCKfJr7edWDZu0s/view",
+      "notes": "Earlier trial in ART-03 candidate temp; not counted as current archive or authorized for release"
+    }
   ]
 }
