@@ -715,7 +715,8 @@
       },
       "history": "Old frozen SET01/ART03 and H01/H02/H03 approved handoffs retained. Chair correction is local room staging override explicitly requested, no edits to original models/map/novel/game; no new general tool feature.",
       "latest_capture": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v007.blend"
-    }
+    },
+    "superseded_for_current_illustration_workflow_by": "art03d_s15 and illustration_management.next; H03 fields retained as historical director records"
   },
   "review_log": [
     {
@@ -2631,7 +2632,7 @@
     "S10": {
       "task_id": "ART-03D",
       "scene": "S10｜磨坊",
-      "status": "awaiting_Elea_free_exploration",
+      "status": "illustration_final_archived",
       "current_step": 1,
       "updated_date": "2026-12-19",
       "director_approval": null,
@@ -2674,7 +2675,7 @@
       },
       "manifest_status": "reshoot_pending; no illustration created",
       "cloud_status": "no_approved_shot",
-      "stop": "Blender 已開啟 S10 v002，等待 Elea 親自安排人物及相機；選鏡後才輸出候選灰模。",
+      "stop": "S10 定稿已歸檔；歷史準備與相機資訊保留，遊戲整合待辦。",
       "final_status": "approved_final_by_GPT_under_Elea_authorization",
       "final_image": "https://drive.google.com/file/d/1CNWtDjBTjSe44Ytr5Rvo5hy29fNkFaX8/view"
     },
@@ -2686,7 +2687,7 @@
       "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S09/town-v002-environment-test/environment-check.json"
     },
     "local_sync_note": "目前會話目錄非 Git checkout，git pull 未執行成功；八份文件均透過 GitHub main 連接器直接讀取。",
-    "cloud_status": "S09 final archived by GPT; S10 no approved shot",
+    "cloud_status": "S09 and S10 final illustrations archived; technical shot verification remains separate",
     "town02_acceptance": "unchanged_conditional_pass_awaiting_Elea",
     "stop": "S09 與 S10 插畫定案，後續遊戲整合待定；歷史導演準備紀錄保留。",
     "preparation_v001": {
@@ -2738,11 +2739,11 @@
     "policy": "gheal/fog-valley-studio/ILLUSTRATION_MANAGEMENT.md",
     "owner": "GPT archive; Elea approval; Codex implementation; Claude narrative mapping",
     "counts": {
-      "archived_final_candidate": 10,
-      "approved_final": 7
+      "approved_final": 8,
+      "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S14 已準備導演工作檔，等待 Elea 自由取景；S15 暫不開始。H01–H05 沿用既有構圖，正式歸檔與節點對應待辦。",
+    "next": "S14 正式定稿已歸檔；剩餘唯一主要新插畫 S15 清晨北門，待 Elea 指示準備取景，不自動開工。10 張歸檔候選仍待核准；S03/S05 已定位 ART-02 暫保留原圖，H06 選用未定，節點及遊戲整合待核對。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -2780,6 +2781,39 @@
       "story_section": "六｜北門之前，鎮長夜訪分支",
       "node_mapping": null,
       "version": "v001"
+    },
+    "inventory": "gheal/fog-valley-studio/ASSET_INVENTORY_20261220.md",
+    "s14_final_art": {
+      "id": "S14",
+      "title": "夜間守衛室｜艾倫夜訪",
+      "status": "approved_final",
+      "drive_id": "1CF6LNMYrA2gE8yPwgIjCI1QBTmWofB5Q",
+      "filename": "EP01-S14-final-v001-20261220.webp",
+      "drive_url": "https://drive.google.com/file/d/1CF6LNMYrA2gE8yPwgIjCI1QBTmWofB5Q/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 (intended; not independently verified)",
+      "camera_record": null,
+      "approval_basis": "Elea「S14 請歸檔存入」2026-12-20 following GPT visual review",
+      "game_integration": "pending",
+      "release_allowed": true,
+      "sha256": "002eff3dd0677d6f046c198a651978b9d2965eb4af7975b6aeb9bb9938344cc7",
+      "md5": "fc7d6026ac0131e342f0edd7bbd7d47b",
+      "bytes": 205746,
+      "story_section": "六｜北門之前 D｜艾倫夜訪守衛室",
+      "node_mapping": null,
+      "version": "v001",
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
+    },
+    "inventory_audit": {
+      "date": "2026-12-20",
+      "archived_total": 18,
+      "counts": {
+        "approved_final": 8,
+        "archived_final_candidate": 10
+      },
+      "held_review_candidates": 2,
+      "verification": "All 18 archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata. S14 local input independently hashed and matched; existing images not downloaded/rehashed or reapproved.",
+      "inventory": "ASSET_INVENTORY_20261220.md"
     }
   },
   "art03d_s13": {
@@ -2884,7 +2918,7 @@
     "task_id": "ART-03D",
     "scene": "S12｜夜訪鎮長家",
     "updated_date": "2026-12-20",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "illustration_final_archived",
     "current_step": 1,
     "director_approval": null,
     "story": "第六章〈北門之前〉B｜為了奪回選擇：鎮長；門口一盞燈點亮，前廳暗、裡屋門縫微光。",
@@ -3001,14 +3035,16 @@
       "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S12/v001-environment-check/environment-check.json"
     },
     "director_decisions": "S09、S10、S13 已正式定案；H01–H05 沿用；只準備 S12，保留原 S12A/B 歷史鏡位；不預設正式構圖或插畫張數。",
-    "cloud_status": "no_approved_shot",
-    "stop": "Blender 停在 S12 門口自由探索；可下拉載入前廳攝影機，兩人共用同一空間並可獨立移動。Elea 選鏡後才輸出候選灰模。"
+    "cloud_status": "final illustration archived; historical camera preparation retained",
+    "stop": "S12 定稿已歸檔，遊戲整合待辦；保留歷史導演準備紀錄。",
+    "final_status": "approved_final_by_Elea",
+    "final_image": "https://drive.google.com/file/d/1gIgkQDIIgFXFCpG3RRVeHcNb8LGmp0ZQ/view"
   },
   "art03d_s14": {
     "task_id": "ART-03D",
     "scene": "S14｜夜間守衛室",
     "updated_date": "2026-12-20",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "illustration_final_archived",
     "current_step": 1,
     "director_approval": null,
     "story": "第六章〈北門之前〉D｜艾倫夜訪守衛室；出發前一晚，艾倫右手包紮，兩人飲酒談論出發原因。",
@@ -3130,7 +3166,23 @@
       "technical_only": true
     },
     "director_decisions": "只準備 S14，座位、初始攝影機和酒具為可調整起點。參考 S04 正式圖與艾倫人物設定，沿用守衛室原有空間和五銅鉤。",
-    "cloud_status": "no_approved_shot",
-    "stop": "Blender 已開啟 S14 左俯視、右相機。等待 Elea 自由取景，不鎖鏡、不生成插畫、不開始 S15。"
+    "cloud_status": "final illustration archived; final camera package not independently verified",
+    "stop": "S14 定稿已歸檔；遊戲整合待辦。S15 待 Elea 指示，不自動開工。",
+    "final_status": "approved_final_by_Elea",
+    "final_image": "https://drive.google.com/file/d/1CF6LNMYrA2gE8yPwgIjCI1QBTmWofB5Q/view?usp=drivesdk",
+    "final_archive": {
+      "drive_id": "1CF6LNMYrA2gE8yPwgIjCI1QBTmWofB5Q",
+      "bytes": 205746,
+      "sha256": "002eff3dd0677d6f046c198a651978b9d2965eb4af7975b6aeb9bb9938344cc7",
+      "md5": "fc7d6026ac0131e342f0edd7bbd7d47b",
+      "verification": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
+    }
+  },
+  "art03d_s15": {
+    "task_id": "ART-03D",
+    "scene": "S15｜清晨北門",
+    "updated_date": "2026-12-20",
+    "status": "pending_Elea_instruction",
+    "stop": "剩餘唯一主要新插畫；尚未準備或取景，不自動開始。"
   }
 }
