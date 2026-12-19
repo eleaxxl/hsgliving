@@ -2602,7 +2602,7 @@
     "task_id": "ART-03D",
     "scope": "S09／S10 由 Elea 重新導演取景；已退休所有舊 S09 與 S10A/B/C 構圖",
     "owner": "Elea director / Codex staging assistant",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "S09_S10_illustrations_final_archived",
     "updated_date": "2026-12-19",
     "current_scene": "S10｜磨坊",
     "current_step": 1,
@@ -2674,7 +2674,9 @@
       },
       "manifest_status": "reshoot_pending; no illustration created",
       "cloud_status": "no_approved_shot",
-      "stop": "Blender 已開啟 S10 v002，等待 Elea 親自安排人物及相機；選鏡後才輸出候選灰模。"
+      "stop": "Blender 已開啟 S10 v002，等待 Elea 親自安排人物及相機；選鏡後才輸出候選灰模。",
+      "final_status": "approved_final_by_GPT_under_Elea_authorization",
+      "final_image": "https://drive.google.com/file/d/1CNWtDjBTjSe44Ytr5Rvo5hy29fNkFaX8/view"
     },
     "checks": {
       "complete_town": true,
@@ -2686,7 +2688,7 @@
     "local_sync_note": "目前會話目錄非 Git checkout，git pull 未執行成功；八份文件均透過 GitHub main 連接器直接讀取。",
     "cloud_status": "S09 final archived by GPT; S10 no approved shot",
     "town02_acceptance": "unchanged_conditional_pass_awaiting_Elea",
-    "stop": "Blender 已開啟 S10 v002，等待 Elea 親自安排人物及相機；選鏡後才輸出候選灰模。",
+    "stop": "S09 與 S10 插畫定案，後續遊戲整合待定；歷史導演準備紀錄保留。",
     "preparation_v001": {
       "status": "awaiting_Elea_free_exploration",
       "current_scene": "S09｜晾衣竿巷",
@@ -2740,6 +2742,102 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S10 final archived; confirm ten archived candidates and reconcile node mapping and hashes before integration; await Elea next scene"
+    "next": "S13 director free exploration; S09/S10 final archived; later confirmation of ten archived candidates and node/hash reconciliation before integration."
+  },
+  "art03d_s13": {
+    "task_id": "ART-03D",
+    "scene": "S13｜倉前草棚",
+    "updated_date": "2026-12-19",
+    "status": "awaiting_Elea_free_exploration",
+    "director_approval": null,
+    "current_step": 1,
+    "story": "第六章〈北門之前〉A｜為了確認：米拉；出發前一晚，米拉蹲在草蓆旁吸水、守衛蹲在旁邊，信任的不安。",
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S13/TOWN-02-v002-source-backup.blend",
+    "source_backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S13/S13-director-town-v002-v001.blend",
+    "workfile_sha256": "4f97e0bd9854089c4450b7ee228ef3e8e17e6cd5866edbbdc41b798add378e0d",
+    "checks": {
+      "reopened": true,
+      "gui_verified": true,
+      "town_objects_retained": 10748,
+      "prior_scenes": 11,
+      "prior_cameras": 298,
+      "post_fire_verified": true,
+      "shelter": {
+        "root": "草棚｜整體控制",
+        "location": [
+          3.299999952316284,
+          1,
+          0.07999999821186066
+        ],
+        "roof_bounds": [
+          [
+            -1.7,
+            -2,
+            2.2279
+          ],
+          [
+            8.3,
+            4,
+            3.13
+          ]
+        ],
+        "shift_east_m": 6.3,
+        "main_door_east_clearance_m": 1.8,
+        "well_curb_clearance_xy_m": 2.38,
+        "north_road_clearance_m": 5.5,
+        "cart_clearance_x_m": 1.44,
+        "root_move_rotate_verified": true,
+        "roof_independent_toggle_verified": true
+      },
+      "actors": {
+        "mira_height": 1.52,
+        "guard_height": 1.76,
+        "feet_contacts": [
+          {
+            "name": "人物01｜米拉｜右鞋",
+            "sole_z": 0.08
+          },
+          {
+            "name": "人物01｜米拉｜左鞋",
+            "sole_z": 0.08
+          },
+          {
+            "name": "人物02｜守衛｜右鞋",
+            "sole_z": 0.08
+          },
+          {
+            "name": "人物02｜守衛｜左鞋",
+            "sole_z": 0.08
+          }
+        ],
+        "independent_move_rotate_verified": true
+      },
+      "props": {
+        "mats": 6,
+        "stones": 24,
+        "grain_groups": 4,
+        "lamp": "道具｜馬燈（掛點）",
+        "rag": "道具｜吸水破布（可獨立選取）",
+        "spare_bags": 2,
+        "spare_bucket": 1,
+        "independent_transforms_verified": true,
+        "optional_toggle_verified": true
+      },
+      "viewfinder_version": "0.1.1",
+      "camera_move_lens_alignment_verified": true,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "technical_only": true,
+      "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S13/v001-environment-check/environment-check.json",
+      "recovery": "Blender quit during batch UI setup, recovered using checkpoint and split calls. Source SHA unchanged."
+    },
+    "director_decisions": "S09、S10 已定稿；H01–H05 既有構圖沿用，未追認其他尚待核准的插畫。只準備 S13，草棚及人物位置 provisional。",
+    "cloud_status": "no_approved_shot",
+    "stop": "Blender 已在 S13 自由取景，等待 Elea 自行安排人物、道具與攝影機；收到取景指示後才輸出候選灰模。"
   }
 }
