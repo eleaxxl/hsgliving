@@ -223,6 +223,25 @@
       "story_section": "五｜七行；五｜你會說嗎",
       "node_mapping": null,
       "version": "v001"
+    },
+    {
+      "id": "S13",
+      "title": "倉前草棚｜你相信我嗎",
+      "status": "approved_final",
+      "drive_id": "1BUFCZPMeeC-iuY4zcUdS8lK3CrY2_ply",
+      "filename": "EP01-S13-final-v001-20261219.webp",
+      "drive_url": "https://drive.google.com/file/d/1BUFCZPMeeC-iuY4zcUdS8lK3CrY2_ply/view",
+      "model_version": "TOWN-02 v002 (intended; not independently verified)",
+      "camera_record": null,
+      "approval_basis": "Elea 此張存入 following GPT visual review",
+      "game_integration": "pending",
+      "release_allowed": true,
+      "sha256": "7132497160482c9182a5a54cb261e469ef83fc7b423dd7d447a33b1f9eee9dd3",
+      "md5": "155919a670e23087e2f1e29c0c74bce4",
+      "bytes": 278158,
+      "story_section": "六｜北門之前 A｜為了確認：米拉",
+      "node_mapping": null,
+      "version": "v001"
     }
   ],
   "pending": [
