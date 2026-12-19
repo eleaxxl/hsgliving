@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S14 正式定稿已歸檔；剩餘唯一主要新插畫 S15 清晨北門，待 Elea 指示準備取景，不自動開工。10 張歸檔候選仍待核准；S03/S05 已定位 ART-02 暫保留原圖，H06 選用未定，節點及遊戲整合待核對。",
+    "next": "S15 已完成導演環境準備，等待 Elea 自由取景；第一集主要新插畫僅餘 S15。待 Elea 核准構圖後才建立正式鏡位包。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -3182,7 +3182,187 @@
     "task_id": "ART-03D",
     "scene": "S15｜清晨北門",
     "updated_date": "2026-12-20",
-    "status": "pending_Elea_instruction",
-    "stop": "剩餘唯一主要新插畫；尚未準備或取景，不自動開始。"
+    "status": "awaiting_Elea_free_exploration",
+    "stop": "Blender 已實際開啟左側正交俯視、右側相機。等待 Elea 選鏡；尚無核准鏡位或插畫，不進入第二集。",
+    "current_step": 3,
+    "director_approval": null,
+    "story_node": "finish",
+    "story": "第一集尾聲｜走向北路；清晨雨轉霧，守衛、艾倫、米拉離鎮，守橋人推開北門。",
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S15/TOWN-02-v002-source-backup.blend",
+    "source_backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S15/S15-director-town-v002-v001.blend",
+    "workfile_sha256": "9ce196a584d78406a117bd55db5ae9fde3f05c114b6cb81dab728136a2ef80ae",
+    "checks": {
+      "source": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+      "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S15/TOWN-02-v002-source-backup.blend",
+      "backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S15/S15-director-town-v002-v001.blend",
+      "source_objects": 10748,
+      "retained_source_objects": 10746,
+      "replaced_in_work_scene_only": [
+        "北門｜開門扇 -1",
+        "北門｜開門扇 1"
+      ],
+      "prior_scenes": 11,
+      "prior_cameras": 298,
+      "gate": {
+        "center": [
+          -40,
+          185
+        ],
+        "clear_width": 3.6,
+        "hinge_locations": [
+          [
+            -41.79999923706055,
+            185,
+            0.009999999776482582
+          ],
+          [
+            -38.20000076293945,
+            185,
+            0.009999999776482582
+          ]
+        ],
+        "opening_angles": [
+          55,
+          -90
+        ],
+        "independent_door_test": true,
+        "iron_rings": 2,
+        "stone_slabs": 13,
+        "bridgekeeper_palm_distance_from_leaf_center_plane": [
+          0.122,
+          0.122
+        ],
+        "night_bar": false
+      },
+      "actors": {
+        "roles": [
+          [
+            "人物01｜守衛",
+            1.76,
+            [
+              -40.20000076293945,
+              181.8000030517578,
+              0.03400001674890518
+            ]
+          ],
+          [
+            "人物02｜艾倫",
+            1.78,
+            [
+              -37.83000183105469,
+              182.75999450683594,
+              0.03400001674890518
+            ]
+          ],
+          [
+            "人物03｜米拉",
+            1.52,
+            [
+              -39,
+              179.9600067138672,
+              0.033999986946582794
+            ]
+          ],
+          [
+            "人物04｜守橋人",
+            1.73,
+            [
+              -40.65299606323242,
+              185.53970336914062,
+              0.03400001674890518
+            ]
+          ]
+        ],
+        "foot_contacts": [
+          {
+            "name": "人物01｜守衛｜右鞋",
+            "sole_z": 0.034,
+            "parent_ground_z": 0.034
+          },
+          {
+            "name": "人物01｜守衛｜左鞋",
+            "sole_z": 0.034,
+            "parent_ground_z": 0.034
+          },
+          {
+            "name": "人物02｜艾倫｜右鞋",
+            "sole_z": 0.034,
+            "parent_ground_z": 0.034
+          },
+          {
+            "name": "人物02｜艾倫｜左鞋",
+            "sole_z": 0.034,
+            "parent_ground_z": 0.034
+          },
+          {
+            "name": "人物03｜米拉｜右鞋",
+            "sole_z": 0.034,
+            "parent_ground_z": 0.034
+          },
+          {
+            "name": "人物03｜米拉｜左鞋",
+            "sole_z": 0.034,
+            "parent_ground_z": 0.034
+          },
+          {
+            "name": "人物04｜守橋人｜右鞋",
+            "sole_z": 0.034,
+            "parent_ground_z": 0.034
+          },
+          {
+            "name": "人物04｜守橋人｜左鞋",
+            "sole_z": 0.034,
+            "parent_ground_z": 0.034
+          }
+        ],
+        "independent_move_rotate": true,
+        "allen_injury_right": true,
+        "mira_injury_both": true,
+        "hidden_walking_variants": true,
+        "mira_notebook_concealed": true,
+        "allen_lean_adjustment": "0.12m toward actual pier face; shoes still grounded; head close to wall"
+      },
+      "limits": "V002 actual X1 northbound road and existing vegetation retained; outer north-slope terrain is a flat road proxy, no new topography or vegetation inferred. Historic SET01 slope not overlaid onto frozen road. Rings and surface slabs reused provisionally on new gate.",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "director_approval": false,
+      "technical_only": true,
+      "viewfinder": "0.1.1",
+      "camera_move_lens_alignment_verified": true,
+      "prop_independent_transform_verified": true,
+      "technical_views": [
+        "north-gate-technical.png",
+        "door-contact-technical.png"
+      ],
+      "initial_camera": {
+        "location": [
+          -42,
+          172.5,
+          2.0999999046325684
+        ],
+        "lens": 23,
+        "initial_only": true
+      },
+      "new_sha256": "9ce196a584d78406a117bd55db5ae9fde3f05c114b6cb81dab728136a2ef80ae",
+      "source_sha256_after": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "reopened": true,
+      "gui_verified": true,
+      "visible_actors_after_reopen": 4,
+      "hidden_walking_variants_after_reopen": 2,
+      "saved_scenes": 12,
+      "saved_cameras": 299,
+      "controls": "Left top orthographic and right live camera/Chinese Viewfinder verified. Sphere roots for selection; small gear controls; gate local Z hinges only.",
+      "finish_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
+      "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S15/v001-environment-check/environment-check.json"
+    },
+    "cloud_status": "no_approved_shot; local staging and technical checks only",
+    "director_decisions": "Elea 已正式指示準備 S15；S14 定稿歸檔保留。人物、門扇開合與相機起點只為自由操作。"
   }
 }
