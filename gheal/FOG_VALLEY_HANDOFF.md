@@ -1,3 +1,17 @@
+## 2026-12-20｜ART-03D S14｜夜間守衛室導演工作檔已備妥
+
+依 Elea 指示，只準備第六章〈北門之前〉艾倫夜訪守衛室分支。已閱讀最新 main 六份指定文件、原 S04 正式插畫及艾倫人物設定。S12 最新歸檔紀錄見下方；本輪未重啟其他場景。
+
+- 工作檔 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S14/S14-director-town-v002-v001.blend`，SHA256 `0c5185db36891424e50ef952c120ffcf6a5cd61ebf88cd7629060db7a2eda4e3`。TOWN-02 v002 原檔與本機備份 SHA256 均為 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`；原城鎮保留，11 個原場景及 298 台歷史攝影機完整保留。
+- 守衛室沿用原四面牆、門窗、屋頂、五銅掛鉤、三其他鑰匙、木桌、長凳、油燈及室內固定設施。可移動家具以原座標複製至獨立 S14 場景，四面牆與屋頂可分別隱藏，逐組測試並復原。
+- 守衛 1.76 m、艾倫 1.78 m；兩人坐姿可獨立移動、旋轉及調姿，鞋底接地、坐面高度匹配，桌面與桌腳無明顯穿模。艾倫右手包紮、左手未包紮。另備獨立隱藏站姿及木凳。
+- 小酒罈在艾倫腳邊、守衛半碗酒、艾倫空碗；可移動兩碗、酒罈及原油燈（依正文起始未點燈）。備用封泥初始隱藏。人物及酒具初始配置皆供導演調整。
+- 實際重開 Blender 4.5.17，Viewfinder V0.1.1 左正交俯視、右工作相機檢查通過。相機移動、焦距與視角對齊可正常操作，輸出 1920×1080 Workbench 技術灰模成功。初始相機僅為自由探索起點。
+- 驗證資料 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S14/v001-environment-check/environment-check.json`；技術截圖 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S14/v001-environment-check/seated-and-props-technical.png`，另有完整牆面探索圖。
+- 狀態：等待 Elea 自由取景。無核准鏡位，未上傳正式鏡位包，未生成插畫，未修改主模型、凍結地圖、小說或遊戲，未進入 S15。
+
+---
+
 ## 2026-12-20｜S12 夜訪鎮長家正式定案
 
 Elea 指示「S12 請存入歸檔」，依 GPT 視覺審核採單張正式插畫。[原圖](https://drive.google.com/file/d/1gIgkQDIIgFXFCpG3RRVeHcNb8LGmp0ZQ/view) 已存定稿圖，Drive 回讀父目錄、178658 bytes、MD5及SHA256（83b2e6362534a45c3b1826f4bb7b330dc0b16c1d0a1e308049c70053e36d5fc9）。守衛背影、半開木門、鎮長站於暗處、兩盞門燈一亮一暗，未提前揭露兒子秘密。舊 S12A/B 鏡位保留歷史，不另製前廳圖。新版模型空間及相機未獨立核對，遊戲節點及整合待辦。清冊與佇列同步：7 張定稿分類、10 張候選。剩餘主要新插畫 S14 夜間守衛室、S15 清晨北門；S14 導演準備指令已提供 Elea，尚未驗證 Codex 執行結果。未修改正文、模型、遊戲或部署。
