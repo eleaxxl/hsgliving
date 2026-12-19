@@ -1,3 +1,13 @@
+## 2026-12-20｜S15 清晨北門正式定稿・第一集主要新插畫製作完成（最新續作入口）
+
+Elea 指示「S15 存入歸檔」，GPT 視覺審核通過。原樣上傳 Elea 提供的 S15.webp，不重繪、不轉碼。[EP01-S15-final-v001-20261220.webp](https://drive.google.com/file/d/1u_7Ol6w91rGl1-_i3x3CqRe0Ige4LrLU/view?usp=drivesdk) 存入 [定稿圖](https://drive.google.com/drive/folders/1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy)；回讀檔名、父目錄、240832 bytes、MD5（f6680ac8202c3f62ff63c2a376298027）、SHA256（1117408f29e7ba7f599d183f4912902456ef08a71cc47c1d3a0046d7c28d02dd）均與本機原圖相符。清晨霧氣、四人站位與出發道具、艾倫右手包紮左手提繩、米拉雙手包紮及守橋人推門符合正文；右側牆面適合 V5.1 閱讀框。未獨立核對最終 Blender 鏡位、門柱尺寸、正式鏡位包及遊戲配對驗收。下方 S15 導演環境「等待取景」為歷史準備紀錄。
+
+- [插畫清冊](fog-valley-studio/ILLUSTRATION_MANIFEST.json) 正式登錄 **19 張（9 張定稿分類、10 張歸檔候選）**；S01/S02/S04 沿用既有定稿分類，S09/S10/S12/S13/S14/S15 明確核准。S03/S05 仍為暫保留候選，H06 選用未定，不擅自追認。
+- [資產盤點](fog-valley-studio/ASSET_INVENTORY_20261220.md) 及 [工作佇列](fog-valley-studio/WORK_QUEUE.json) 同步。**第一集主要新插畫製作完成，尚非全部資產審定或遊戲整合完成。**
+- 下一階段待 Elea 指示：總審定（10 張候選、S03/S05、H06）、正式鏡位及劇情節點配對、配樂與音效／遊戲整合及測試。S08A/B 雙圖核准和切換時點待辦。未改正文、凍結地圖、3D 主模型、V5.1；未部署或進入第二集。修改前備份分支 `backup/fog-valley-pre-s15-archive-20261220`。
+
+---
+
 ## 2026-12-20｜ART-03D S15｜清晨北門導演環境已備妥
 
 依 Elea 最新授權，S14 定稿已歸檔後開始 S15 準備。已讀 main 指定七份文件，以 V5.1 finish 節點為正式依據。雨轉霧、守衛帶乾糧繩索與捲圖、艾倫右手包紮左手提繩、米拉落後兩步且冊子在衣襟內、守橋人推開北門。
