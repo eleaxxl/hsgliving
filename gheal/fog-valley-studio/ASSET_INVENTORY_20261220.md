@@ -1,14 +1,14 @@
 # 《霧谷紀事》第一集｜插畫與資產盤點（2026-12-20）
  
-本次依 Elea「S14 請歸檔存入」及既有管理規範完成。此檔為可讀盤點快照，**唯一正式插畫機讀索引仍為 [ILLUSTRATION_MANIFEST.json](ILLUSTRATION_MANIFEST.json)**；未核准的圖不因列入本目錄而定案。後續開工先讀最新 [FOG_VALLEY_HANDOFF.md](../FOG_VALLEY_HANDOFF.md)、[WORK_QUEUE.json](WORK_QUEUE.json) 及 [管理規範](ILLUSTRATION_MANAGEMENT.md)。
+本次盤點依 Elea「S14 請歸檔存入」及後續「S15 存入歸檔」更新。此檔為可讀盤點快照，**唯一正式插畫機讀索引仍為 [ILLUSTRATION_MANIFEST.json](ILLUSTRATION_MANIFEST.json)**；未核准的圖不因列入本目錄而定案。後續開工先讀最新 [FOG_VALLEY_HANDOFF.md](../FOG_VALLEY_HANDOFF.md)、[WORK_QUEUE.json](WORK_QUEUE.json) 及 [管理規範](ILLUSTRATION_MANAGEMENT.md)。
 
 ## 1. 目前插畫
-- 正式清冊：18 張。8 張定稿分類（其中 5 張具有本階段明確核准，3 張沿用原定稿分類、原批准紀錄待補）、10 張歸檔候選。
-- 另定位 S03/S05 兩張暫保留原候選，不列入上述 18 張；H06 選用未定。剩餘唯一主要新插畫：S15 清晨北門，待 Elea 指示，不自動開工。
+- 正式清冊：19 張。9 張定稿分類（其中 6 張具有本階段明確核准，3 張沿用原定稿分類、原批准紀錄待補）、10 張歸檔候選。
+- 另定位 S03/S05 兩張暫保留原候選，不列入上述 19 張；H06 選用未定。S15 清晨北門已定稿歸檔，第一集主要新插畫製作完成；後續總審定與整合待 Elea 指示。
 - 原圖共用入口：[場景圖集](https://drive.google.com/drive/folders/15ce_osS_D1zPrXU1aNPwhengd_lAGdi9)、[定稿圖](https://drive.google.com/drive/folders/1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy)、[候選暫存](https://drive.google.com/drive/folders/1RAY5GipSMTkP1vnFHZq1-4ORUajeSxWn)。
-- 圖片前後版本不刪除、不覆寫、不移動。18 張原圖均以 Drive metadata 比對 ID、檔名、父資料夾、大小、MD5、SHA256；只對本次 S14 自行重算原始本機 bytes 的雜湊並與 Drive 比對。其他圖片未重新下載重算、未新做劇情／鏡位審查。清冊已補入 Drive metadata 的 checksum 及 bytes，與原始檔獨立校驗分開標記。
+- 圖片前後版本不刪除、不覆寫、不移動。先前 18 張原圖以 Drive metadata 比對 ID、檔名、父資料夾、大小、MD5、SHA256；S15 新增亦同。S14/S15 原始本機 bytes 的雜湊已各自重算並與 Drive 比對。其他圖片未重新下載重算、未新做劇情／鏡位審查。清冊已補入 Drive metadata 的 checksum 及 bytes，與原始檔獨立校驗分開標記。
 
-### 1.1 定稿（8）
+### 1.1 定稿（9）
 | ID | 場景 | 原圖 | bytes | 狀態 |
 |---|---|---|---:|---|
 | S01 | 雨夜霧谷鎮 | [EP01-S01-雨夜霧谷鎮.png](https://drive.google.com/file/d/18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8/view) | 2,895,805 | 沿用原定稿分類 |
@@ -19,8 +19,11 @@
 | S12 | 夜訪鎮長家｜半開的門 | [EP01-S12-final-v001-20261220.webp](https://drive.google.com/file/d/1gIgkQDIIgFXFCpG3RRVeHcNb8LGmp0ZQ/view) | 178,658 | 明確核准 |
 | S13 | 倉前草棚｜你相信我嗎 | [EP01-S13-final-v001-20261219.webp](https://drive.google.com/file/d/1BUFCZPMeeC-iuY4zcUdS8lK3CrY2_ply/view) | 278,158 | 明確核准 |
 | S14 | 夜間守衛室｜艾倫夜訪 | [EP01-S14-final-v001-20261220.webp](https://drive.google.com/file/d/1CF6LNMYrA2gE8yPwgIjCI1QBTmWofB5Q/view?usp=drivesdk) | 205,746 | 明確核准 |
+| S15 | 清晨北門｜走向北路 | [EP01-S15-final-v001-20261220.webp](https://drive.google.com/file/d/1u_7Ol6w91rGl1-_i3x3CqRe0Ige4LrLU/view?usp=drivesdk) | 240,832 | 明確核准 |
 
 S14：上傳原始附件 S14(1).webp，不重繪、不轉碼。205,746 bytes，SHA256 `002eff3dd0677d6f046c198a651978b9d2965eb4af7975b6aeb9bb9938344cc7`，MD5 `fc7d6026ac0131e342f0edd7bbd7d47b`，Drive 父目錄及雜湊均一致。視覺審核已通過；夜間略亮可接受，模型最終鏡位參數及遊戲節點仍未獨立核對。
+
+S15：上傳原始附件 S15.webp，不重繪、不轉碼。240,832 bytes，SHA256 `1117408f29e7ba7f599d183f4912902456ef08a71cc47c1d3a0046d7c28d02dd`，MD5 `f6680ac8202c3f62ff63c2a376298027`，Drive 父目錄與雜湊均一致。視覺審核通過，最終 Blender 相機與門柱尺寸未獨立核對，遊戲整合待辦。
 
 ### 1.2 歸檔候選（10）
 | ID | 場景 | 原圖 | bytes | 狀態 |
@@ -46,7 +49,6 @@ H01–H05 沿用既有構圖，不再重畫，待核准證據與節點配對。S
 | H02 早期試作 | 歷史參考，非現行 H02 候選 | [EP01-H02-illustration-v001.png](https://drive.google.com/file/d/1RaWa_mC6iak2mACYlUCKfJr7edWDZu0s/view) |
 | H06 | 選用未定 | 原窗台鏡位留歷史，不新增正式圖 |
 | S09 舊構圖、S10A/B/C、S12A/B | 歷史保留 | 不再使用為正式插畫構圖基準 |
-| S15 清晨北門 | 尚未開始 | 待 Elea 指示導演取景 |
 
 ## 2. 其他資產與所在位置
 永久根目錄：[靈性工作／霧谷紀事](https://drive.google.com/drive/folders/114LTPswdVqQ6BbyGrwXSLDnNIBNZkgtO)。以下是當日 Drive 直接子目錄清點，並非宣稱所有分散於其他位置的工作檔都已備份或完成。
@@ -57,7 +59,7 @@ H01–H05 沿用既有構圖，不再重畫，待核准證據與節點配對。S
 | [01｜世界觀設定](https://drive.google.com/drive/folders/122-ZCUD3uoj1PcJ-iK3bKwJu2eyEimzv) | 0 | 直接目錄空；世界約束與凍結配置見 GitHub |
 | [02｜美術設定手冊](https://drive.google.com/drive/folders/1fLdEUNxbtOiBfXxjo0sqca6Pgh8K9uxk) | 2 | 美術手冊、人物 JSON |
 | [03｜人物圖集](https://drive.google.com/drive/folders/1dX-dnuA4nX-fnmlxY0pcPe_g01jRZUaf) | 2 | 人物圖集 ZIP 與獨立資料夾 |
-| [04｜場景圖集](https://drive.google.com/drive/folders/15ce_osS_D1zPrXU1aNPwhengd_lAGdi9) | 見下文 | 18 張正式清冊（8 定稿、10 歸檔候選）；另有歷史暫存 |
+| [04｜場景圖集](https://drive.google.com/drive/folders/15ce_osS_D1zPrXU1aNPwhengd_lAGdi9) | 見下文 | 19 張正式清冊（9 定稿、10 歸檔候選）；另有歷史暫存 |
 | [05｜地圖圖集](https://drive.google.com/drive/folders/1fC0i_qkqhUeeNG_zJo0UNvDZ8jyaAd9w) | 2 | 兩張原圖 |
 | [06｜道具圖集](https://drive.google.com/drive/folders/1zDIfIsHGueZ5z4gv0tU7lsAFHk-UOA-T) | 0 | 直接目錄空；道具存在於模型／構圖包，未見獨立圖集 |
 | [07｜聲音圖集](https://drive.google.com/drive/folders/19Slb7GAS9ZnOpiKOgZ9GAE1A1M-1OGBL) | 3 | 正式設計表、原始音源及試聽版 |
@@ -123,10 +125,10 @@ H01–H05 沿用既有構圖，不再重畫，待核准證據與節點配對。S
 ### 2.5 小說、程式、管理
 - GitHub 為正文及版本來源，目前 V5.1 維持凍結，沿用 [fog-valley-episode-1-v5.html](../fog-valley-episode-1-v5.html)。不因圖像歸檔而修改文本、角色關係或部署。
 - 00、01、06、08 的直接 Drive 資料夾未見獨立文件；不代表 GitHub 或其他 Drive 路徑沒有相關原始資料。本次以索引整理，不搬動既有文件、重複上傳或擅自建立新資料夾。
-- 修改前備份分支：`backup/fog-valley-pre-s14-asset-inventory-20261220`；保留全部既有歷史。
+- 修改前備份分支：`backup/fog-valley-pre-s14-asset-inventory-20261220`；S15 修改前另備份 `backup/fog-valley-pre-s15-archive-20261220`；保留全部既有歷史。
 
 ## 3. 收尾上線檢查
-1. Elea 導演指示後製作 S15，按一鏡一審流程輸出、核准、歸檔。
+1. S15 已定稿歸檔；第一集主要新插畫製作完成，等 Elea 指示進入總審定。
 2. S03/S05 與 10 張歸檔候選核准狀態、H06 選用；S08A/B 切換雙圖須雙核准。
 3. Claude 核對劇情節點及揭露時點，Codex 核對來源模型／正式相機／圖檔哈希，補清冊必要欄位；不從 ID 猜測節點。
 4. 音效依正式設計表完成試聽、授權、署名與遊戲播放驗收。
