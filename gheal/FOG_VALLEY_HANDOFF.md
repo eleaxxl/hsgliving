@@ -1,3 +1,19 @@
+## 2026-12-20｜S14 夜間守衛室正式定案＋資產盤點（最新續作入口）
+
+Elea 指示「S14 請歸檔存入」，GPT 已通過視覺審核。本次原樣上傳 Elea 提供的 S14(1).webp，不重繪、不轉碼。[EP01-S14-final-v001-20261220.webp](https://drive.google.com/file/d/1CF6LNMYrA2gE8yPwgIjCI1QBTmWofB5Q/view?usp=drivesdk) 存入 Drive 定稿圖；回讀檔名、父目錄、205746 bytes、MD5（fc7d6026ac0131e342f0edd7bbd7d47b）、SHA256（002eff3dd0677d6f046c198a651978b9d2965eb4af7975b6aeb9bb9938344cc7）均與本機原圖相符。艾倫夜訪守衛室、守衛聆聽、艾倫右手包紮、酒碗及既有室內設定視覺通過；夜間略亮可接受。未獨立核對最終 Blender 鏡位、正式鏡位包或遊戲節點。下方 S14 工作檔「等待取景」為歷史記錄，非最新插畫狀態。
+
+### 資產總覽（截至本次 Drive 清點）
+
+- [完整可讀資產盤點](fog-valley-studio/ASSET_INVENTORY_20261220.md)｜[唯一正式插畫清冊](fog-valley-studio/ILLUSTRATION_MANIFEST.json)｜[工作佇列](fog-valley-studio/WORK_QUEUE.json)｜[管理規範](fog-valley-studio/ILLUSTRATION_MANAGEMENT.md)。
+- [定稿圖](https://drive.google.com/drive/folders/1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy) **8 張**：S01/S02/S04 沿用原定稿分類、原核准紀錄待補；S09/S10/S12/S13/S14 皆有本階段明確核准。**10 張歸檔候選**：H01–H05、S06/S07/S08A/S08B/S08N，未擅自追認；18 張檔名、Drive ID、父目錄、bytes、MD5、SHA256 metadata 均已回讀並補入清冊，僅 S14 原始檔本機獨立重算。
+- S03/S05 已查得 [ART-02 原候選](https://drive.google.com/drive/folders/1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR)，仍暫保留且禁止發布，不計入 18 張。額外 H02 早期試作在候選暫存，H06 補充鏡位選用未定。S07 單圖，S08A/B 兩圖核准與切換時點待辦。
+- 人物：8 位角色各有四態（32 張）、原始四格（8 張）、個別 JSON（8 份）已直接核對目錄存在；[人物 ZIP](https://drive.google.com/file/d/1x6GT7tJaZq2LFDAl3glUtVAOpBWI-_Wx/view) 與 [解開圖集](https://drive.google.com/drive/folders/1ZhDy6pdYEy-owpEqaHp4kdfCS5XTqyLK)。[美術設定](https://drive.google.com/drive/folders/1fLdEUNxbtOiBfXxjo0sqca6Pgh8K9uxk) 及 [地圖原圖](https://drive.google.com/drive/folders/1fC0i_qkqhUeeNG_zJo0UNvDZ8jyaAd9w) 保持原位。
+- 聲音：[聲音圖集](https://drive.google.com/drive/folders/19Slb7GAS9ZnOpiKOgZ9GAE1A1M-1OGBL) 有 3 個原始音檔、10 個第一集 v1 試聽 MP3、[正式配樂與音效設計表](https://docs.google.com/spreadsheets/d/1JUnRa79BMCn02f07QDL7mOgVo7R6H3vgcrdyViHCGIE/edit)。未重審音源授權或試聽，不標定稿。
+- 3D：[TOWN-02 v002](https://drive.google.com/drive/folders/1teZZ8OJnhOTBxmoaAMJQroRnhzM9ygkY) 具 18 個主模型／資料／驗收檔；[3D 場景模型](https://drive.google.com/drive/folders/133Sd7t90RzuRVA3TZIpy9ZvwvVYvSztg) 共 19 個直接子資料夾（歷史及工作包均保留），TOWN-02 有條件通過，局部實體驗收尚待 Elea。道具圖集直接目錄未見獨立檔案；世界、專案管理、小說與劇本的 Drive 直接目錄空，GitHub 仍為權威版本；不推論其他路徑不存在資料。詳見盤點。
+- **下一場 S15 清晨北門，是目前唯一剩餘主要新插畫。** 等待 Elea 指示才準備導演工作檔；先完成圖像製作，再處理候選核准、正式鏡位／正文節點／音效／遊戲整合。各步獨立核准；不自動開工、不部署、不改正文、凍結地圖、主模型、V5.1。修改前備份分支 `backup/fog-valley-pre-s14-asset-inventory-20261220`。
+
+---
+
 ## 2026-12-20｜ART-03D S14｜夜間守衛室導演工作檔已備妥
 
 依 Elea 指示，只準備第六章〈北門之前〉艾倫夜訪守衛室分支。已閱讀最新 main 六份指定文件、原 S04 正式插畫及艾倫人物設定。S12 最新歸檔紀錄見下方；本輪未重啟其他場景。
