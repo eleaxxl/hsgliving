@@ -204,6 +204,25 @@
       "game_integration": "unverified",
       "release_allowed": true,
       "sha256": null
+    },
+    {
+      "id": "S10",
+      "title": "磨坊石階｜守衛與米拉",
+      "status": "approved_final",
+      "drive_id": "1CNWtDjBTjSe44Ytr5Rvo5hy29fNkFaX8",
+      "filename": "EP01-S10-final-v001-20261219.webp",
+      "drive_url": "https://drive.google.com/file/d/1CNWtDjBTjSe44Ytr5Rvo5hy29fNkFaX8/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 (intended; not independently verified)",
+      "camera_record": null,
+      "approval_basis": "Elea 存入 2026-12-19 following GPT visual review",
+      "game_integration": "pending",
+      "release_allowed": true,
+      "sha256": "b9a346811cff610203b075594da7877e9fbb8d4001d52293c58e21ebe358b40f",
+      "md5": "1a65ec58848fe04b24c633eb82ab2bc6",
+      "bytes": 210400,
+      "story_section": "五｜七行；五｜你會說嗎",
+      "node_mapping": null,
+      "version": "v001"
     }
   ],
   "pending": [
@@ -214,15 +233,6 @@
     {
       "id": "S05",
       "status": "unverified"
-    },
-    {
-      "id": "S10",
-      "status": "reshoot_pending",
-      "retired": [
-        "S10A",
-        "S10B",
-        "S10C"
-      ]
     },
     {
       "id": "H06",
@@ -245,5 +255,10 @@
     "release_only": "approved_final",
     "historical_assets": "retain",
     "approval_owner": "Elea"
-  }
+  },
+  "retired_shots": [
+    "S10A",
+    "S10B",
+    "S10C"
+  ]
 }
