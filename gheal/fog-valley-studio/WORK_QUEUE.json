@@ -716,7 +716,7 @@
       "history": "Old frozen SET01/ART03 and H01/H02/H03 approved handoffs retained. Chair correction is local room staging override explicitly requested, no edits to original models/map/novel/game; no new general tool feature.",
       "latest_capture": "/Volumes/FLBR/FogValleyStudio/review/ART-03D/H03-director-20261216-132043/H03-director-work-v007.blend"
     },
-    "superseded_for_current_illustration_workflow_by": "art03d_s15 and illustration_management.next; H03 fields retained as historical director records"
+    "superseded_for_current_illustration_workflow_by": "illustration_management.production_milestone and art03d_s15; H03 fields retained as historical director records"
   },
   "review_log": [
     {
@@ -2739,11 +2739,11 @@
     "policy": "gheal/fog-valley-studio/ILLUSTRATION_MANAGEMENT.md",
     "owner": "GPT archive; Elea approval; Codex implementation; Claude narrative mapping",
     "counts": {
-      "approved_final": 8,
+      "approved_final": 9,
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S15 已完成導演環境準備，等待 Elea 自由取景；第一集主要新插畫僅餘 S15。待 Elea 核准構圖後才建立正式鏡位包。",
+    "next": "第一集主要新插畫已製作完成（S15 定稿歸檔）。等待 Elea 指示總審定、候選核准、節點與鏡位核對、音效與遊戲整合；未部署、不進入第二集。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -2806,14 +2806,40 @@
     },
     "inventory_audit": {
       "date": "2026-12-20",
-      "archived_total": 18,
+      "archived_total": 19,
       "counts": {
-        "approved_final": 8,
+        "approved_final": 9,
         "archived_final_candidate": 10
       },
       "held_review_candidates": 2,
-      "verification": "All 18 archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata. S14 local input independently hashed and matched; existing images not downloaded/rehashed or reapproved.",
+      "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved.",
       "inventory": "ASSET_INVENTORY_20261220.md"
+    },
+    "s15_final_art": {
+      "id": "S15",
+      "title": "清晨北門｜走向北路",
+      "status": "approved_final",
+      "drive_id": "1u_7Ol6w91rGl1-_i3x3CqRe0Ige4LrLU",
+      "filename": "EP01-S15-final-v001-20261220.webp",
+      "drive_url": "https://drive.google.com/file/d/1u_7Ol6w91rGl1-_i3x3CqRe0Ige4LrLU/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 (staging documented; final image camera not independently verified)",
+      "camera_record": null,
+      "approval_basis": "Elea「S15 存入歸檔」2026-12-20 following GPT visual review",
+      "game_integration": "pending",
+      "release_allowed": true,
+      "sha256": "1117408f29e7ba7f599d183f4912902456ef08a71cc47c1d3a0046d7c28d02dd",
+      "md5": "f6680ac8202c3f62ff63c2a376298027",
+      "bytes": 240832,
+      "story_section": "第一集尾聲｜走向北路（V5.1 finish；正式遊戲配對驗收待辦）",
+      "node_mapping": null,
+      "version": "v001",
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
+    },
+    "production_milestone": {
+      "date": "2026-12-20",
+      "status": "main_new_illustrations_completed",
+      "next": "Pending candidate approvals, optional H06 decision, formal node/camera and game integration review; only upon Elea instruction."
     }
   },
   "art03d_s13": {
@@ -3182,8 +3208,8 @@
     "task_id": "ART-03D",
     "scene": "S15｜清晨北門",
     "updated_date": "2026-12-20",
-    "status": "awaiting_Elea_free_exploration",
-    "stop": "Blender 已實際開啟左側正交俯視、右側相機。等待 Elea 選鏡；尚無核准鏡位或插畫，不進入第二集。",
+    "status": "illustration_final_archived",
+    "stop": "S15 定稿已歸檔；第一集主要新插畫製作完成。等待 Elea 指示下一階段，不自行整合或進入第二集。",
     "current_step": 3,
     "director_approval": null,
     "story_node": "finish",
@@ -3362,7 +3388,16 @@
       "finish_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
       "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S15/v001-environment-check/environment-check.json"
     },
-    "cloud_status": "no_approved_shot; local staging and technical checks only",
-    "director_decisions": "Elea 已正式指示準備 S15；S14 定稿歸檔保留。人物、門扇開合與相機起點只為自由操作。"
+    "cloud_status": "final illustration archived; final camera package and preview approval not independently verified",
+    "director_decisions": "Elea 已正式指示準備 S15；S14 定稿歸檔保留。人物、門扇開合與相機起點只為自由操作。",
+    "final_status": "approved_final_by_Elea",
+    "final_image": "https://drive.google.com/file/d/1u_7Ol6w91rGl1-_i3x3CqRe0Ige4LrLU/view?usp=drivesdk",
+    "final_archive": {
+      "drive_id": "1u_7Ol6w91rGl1-_i3x3CqRe0Ige4LrLU",
+      "bytes": 240832,
+      "md5": "f6680ac8202c3f62ff63c2a376298027",
+      "sha256": "1117408f29e7ba7f599d183f4912902456ef08a71cc47c1d3a0046d7c28d02dd",
+      "verification": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
+    }
   }
 }
