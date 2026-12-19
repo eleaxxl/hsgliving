@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-19",
+  "updated_date": "2026-12-20",
   "drive_root": "https://drive.google.com/drive/folders/133Sd7t90RzuRVA3TZIpy9ZvwvVYvSztg",
   "constraints": {
     "version": "1.3.2",
@@ -2742,7 +2742,7 @@
       "approved_final": 7
     },
     "status": "active",
-    "next": "S14 director staging, then S15; H01–H05 retained composition, formal archive pending; reconcile candidates and node mappings",
+    "next": "S14 已準備導演工作檔，等待 Elea 自由取景；S15 暫不開始。H01–H05 沿用既有構圖，正式歸檔與節點對應待辦。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -3003,5 +3003,134 @@
     "director_decisions": "S09、S10、S13 已正式定案；H01–H05 沿用；只準備 S12，保留原 S12A/B 歷史鏡位；不預設正式構圖或插畫張數。",
     "cloud_status": "no_approved_shot",
     "stop": "Blender 停在 S12 門口自由探索；可下拉載入前廳攝影機，兩人共用同一空間並可獨立移動。Elea 選鏡後才輸出候選灰模。"
+  },
+  "art03d_s14": {
+    "task_id": "ART-03D",
+    "scene": "S14｜夜間守衛室",
+    "updated_date": "2026-12-20",
+    "status": "awaiting_Elea_free_exploration",
+    "current_step": 1,
+    "director_approval": null,
+    "story": "第六章〈北門之前〉D｜艾倫夜訪守衛室；出發前一晚，艾倫右手包紮，兩人飲酒談論出發原因。",
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S14/TOWN-02-v002-source-backup.blend",
+    "source_backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S14/S14-director-town-v002-v001.blend",
+    "workfile_sha256": "0c5185db36891424e50ef952c120ffcf6a5cd61ebf88cd7629060db7a2eda4e3",
+    "checks": {
+      "source": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+      "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S14/TOWN-02-v002-source-backup.blend",
+      "backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "new_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S14/S14-director-town-v002-v001.blend",
+      "new_sha256": "0c5185db36891424e50ef952c120ffcf6a5cd61ebf88cd7629060db7a2eda4e3",
+      "reopened": true,
+      "scene": "S14｜夜間守衛室・自由取景",
+      "source_city_object_count": 10748,
+      "source_city_objects_retained": 10739,
+      "source_furniture_only_replaced_with_controls": [
+        "V2｜SET01.guard.bench_leg",
+        "V2｜SET01.guard.bench_leg.1",
+        "V2｜SET01.guard.oil_lamp",
+        "V2｜SET01.guard.table_leg",
+        "V2｜SET01.guard.table_leg.1",
+        "V2｜SET01.guard.table_leg.2",
+        "V2｜SET01.guard.table_leg.3",
+        "V2｜core-v002_guard_bench.001",
+        "V2｜core-v002_guard_table.001"
+      ],
+      "original_scenes_retained": 11,
+      "prior_cameras_retained": 298,
+      "source_guard_room_floor_bb": [
+        [
+          7.25,
+          27.75,
+          -0.03
+        ],
+        [
+          10.75,
+          32.25,
+          0.09
+        ]
+      ],
+      "post_fire": true,
+      "five_brass_hook_proxies": 5,
+      "three_other_keys": 3,
+      "wall_roof_groups": [
+        "S14｜北牆（可隱藏）",
+        "S14｜南牆・門窗（可隱藏）",
+        "S14｜西牆・五掛鉤（可隱藏）",
+        "S14｜東牆・巡邏圖（可隱藏）",
+        "S14｜屋頂（可隱藏）"
+      ],
+      "wall_roof_independent_toggle_verified": true,
+      "existing_table_bench_lamp_fixed_position_verified": true,
+      "actors": {
+        "guard_height": 1.76,
+        "allen_height": 1.78,
+        "allen_right_bandage": true,
+        "feet_and_seat_contacts": [
+          {
+            "name": "人物01｜守衛｜右鞋",
+            "sole_z": 0.09,
+            "seat_z": 0.46
+          },
+          {
+            "name": "人物01｜守衛｜左鞋",
+            "sole_z": 0.09,
+            "seat_z": 0.46
+          },
+          {
+            "name": "人物02｜艾倫｜右鞋",
+            "sole_z": 0.09,
+            "seat_z": 0.52
+          },
+          {
+            "name": "人物02｜艾倫｜左鞋",
+            "sole_z": 0.09,
+            "seat_z": 0.52
+          }
+        ],
+        "bodypart_table_and_leg_aabb_overlap_check_pass": true,
+        "independent_move_rotate_pass": true,
+        "standing_variants_hidden": true
+      },
+      "props": {
+        "wine_jar": "open, floor by Allen",
+        "guard_bowl": "half, on table",
+        "allen_bowl": "empty, on table",
+        "original_lamp": "unlit",
+        "optional_seal_and_spare_stool_hidden": true,
+        "independent_transform_test": true
+      },
+      "viewfinder": "0.1.1",
+      "camera_move_lens_alignment_verified": true,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "camera_initial_only": {
+        "position": [
+          8.859999656677246,
+          31.93000030517578,
+          1.5700000524520874
+        ],
+        "lens": 24
+      },
+      "technical_views": [
+        "front-exploration-check.png",
+        "seated-and-props-technical.png"
+      ],
+      "director_approval": false,
+      "gui_verified": true,
+      "S04_reference": "/Volumes/FLBR/FogValleyStudio/references/style/EP01-S04-守衛室.png",
+      "allen_reference": "/Volumes/FLBR/FogValleyStudio/review/ART-02/references/allen-sheet.png",
+      "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S14/v001-environment-check/environment-check.json",
+      "technical_only": true
+    },
+    "director_decisions": "只準備 S14，座位、初始攝影機和酒具為可調整起點。參考 S04 正式圖與艾倫人物設定，沿用守衛室原有空間和五銅鉤。",
+    "cloud_status": "no_approved_shot",
+    "stop": "Blender 已開啟 S14 左俯視、右相機。等待 Elea 自由取景，不鎖鏡、不生成插畫、不開始 S15。"
   }
 }
