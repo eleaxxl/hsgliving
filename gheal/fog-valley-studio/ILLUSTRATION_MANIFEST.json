@@ -358,6 +358,27 @@
       "version": "v001",
       "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
       "checksum_source": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
+    },
+    {
+      "id": "S15",
+      "title": "清晨北門｜走向北路",
+      "status": "approved_final",
+      "drive_id": "1u_7Ol6w91rGl1-_i3x3CqRe0Ige4LrLU",
+      "filename": "EP01-S15-final-v001-20261220.webp",
+      "drive_url": "https://drive.google.com/file/d/1u_7Ol6w91rGl1-_i3x3CqRe0Ige4LrLU/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 (staging documented; final image camera not independently verified)",
+      "camera_record": null,
+      "approval_basis": "Elea「S15 存入歸檔」2026-12-20 following GPT visual review",
+      "game_integration": "pending",
+      "release_allowed": true,
+      "sha256": "1117408f29e7ba7f599d183f4912902456ef08a71cc47c1d3a0046d7c28d02dd",
+      "md5": "f6680ac8202c3f62ff63c2a376298027",
+      "bytes": 240832,
+      "story_section": "第一集尾聲｜走向北路（V5.1 finish；正式遊戲配對驗收待辦）",
+      "node_mapping": null,
+      "version": "v001",
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
     }
   ],
   "pending": [
@@ -396,13 +417,6 @@
     {
       "id": "H06",
       "status": "optional_not_decided"
-    },
-    {
-      "id": "S15",
-      "title": "清晨北門",
-      "status": "draft",
-      "release_allowed": false,
-      "notes": "Remaining new illustration; not started, no formal image or shot recorded"
     }
   ],
   "switch_groups": [
@@ -431,13 +445,13 @@
   ],
   "audit": {
     "date": "2026-12-20",
-    "archived_total": 18,
+    "archived_total": 19,
     "counts": {
-      "approved_final": 8,
+      "approved_final": 9,
       "archived_final_candidate": 10
     },
     "held_review_candidates": 2,
-    "verification": "All 18 archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata. S14 local input independently hashed and matched; existing images not downloaded/rehashed or reapproved.",
+    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved.",
     "inventory": "ASSET_INVENTORY_20261220.md"
   },
   "historical_reference_notes": [
@@ -448,5 +462,10 @@
       "drive_url": "https://drive.google.com/file/d/1RaWa_mC6iak2mACYlUCKfJr7edWDZu0s/view",
       "notes": "Earlier trial in ART-03 candidate temp; not counted as current archive or authorized for release"
     }
-  ]
+  ],
+  "production_milestone": {
+    "date": "2026-12-20",
+    "status": "main_new_illustrations_completed",
+    "next": "Pending candidate approvals, optional H06 decision, formal node/camera and game integration review; only upon Elea instruction."
+  }
 }
