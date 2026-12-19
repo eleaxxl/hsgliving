@@ -467,5 +467,11 @@
     "date": "2026-12-20",
     "status": "main_new_illustrations_completed",
     "next": "Pending candidate approvals, optional H06 decision, formal node/camera and game integration review; only upon Elea instruction."
+  },
+  "preview_integration": {
+    "date": "2026-12-20",
+    "status": "preview_only_user_authorized",
+    "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
+    "note": "Elea explicitly authorized all 21 selected images for V6 silent playtest, H06 omitted; formal approval and release flags unchanged."
   }
 }

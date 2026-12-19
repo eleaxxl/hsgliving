@@ -1,0 +1,513 @@
+{
+  "version": "V6 silent preview",
+  "date": "2026-12-20",
+  "base": "c7e8a16104f1fa36e3cf0e000473850bebf93ce1",
+  "html": "gheal/fog-valley-episode-1-v6-silent-preview.html",
+  "scope": "Elea approved 21 selected illustrations for preview only; all formal status and release flags unchanged; H06 omitted.",
+  "assets": [
+    {
+      "id": "H05",
+      "path": "gheal/fog-valley/assets/ep01-v6/H05.webp",
+      "git_blob": "4f11f61316953fb721e7c381581693e152caa072"
+    },
+    {
+      "id": "H03",
+      "path": "gheal/fog-valley/assets/ep01-v6/H03.webp",
+      "git_blob": "e1ef1dc26316a7b2471f33af4a42066151cdccf6"
+    },
+    {
+      "id": "H02",
+      "path": "gheal/fog-valley/assets/ep01-v6/H02.webp",
+      "git_blob": "f2dadbef19bee26db15e72995e5e639f224bd33b"
+    },
+    {
+      "id": "H04",
+      "path": "gheal/fog-valley/assets/ep01-v6/H04.webp",
+      "git_blob": "9d3455cd1741cc0c0de4f1785a740c1058db83aa"
+    },
+    {
+      "id": "H01",
+      "path": "gheal/fog-valley/assets/ep01-v6/H01.webp",
+      "git_blob": "5beec81f87e3575a27377fe98cbbc93834267351"
+    },
+    {
+      "id": "S06",
+      "path": "gheal/fog-valley/assets/ep01-v6/S06.webp",
+      "git_blob": "2a43546a94921509abc464ab38b879fc523dbcdf"
+    },
+    {
+      "id": "S07",
+      "path": "gheal/fog-valley/assets/ep01-v6/S07.webp",
+      "git_blob": "4e6484f4b7081fef5199b7174f1e19079641eba8"
+    },
+    {
+      "id": "S02",
+      "path": "gheal/fog-valley/assets/ep01-v6/S02.webp",
+      "git_blob": "a36f027f879b2de0389b5d8d2aeafed5b26b56f3"
+    },
+    {
+      "id": "S04",
+      "path": "gheal/fog-valley/assets/ep01-v6/S04.webp",
+      "git_blob": "a0e12feea0b7381ce169a86564bee2d904f21baa"
+    },
+    {
+      "id": "S01",
+      "path": "gheal/fog-valley/assets/ep01-v6/S01.webp",
+      "git_blob": "1a68cfca3d240b8db6cc1b5ddddb7597d2a4e856"
+    },
+    {
+      "id": "S08N",
+      "path": "gheal/fog-valley/assets/ep01-v6/S08N.webp",
+      "git_blob": "0ac00122f659863bb7be9faedaf187cc172e48d9"
+    },
+    {
+      "id": "S08B",
+      "path": "gheal/fog-valley/assets/ep01-v6/S08B.webp",
+      "git_blob": "5b5fe34ede76f4a1bf9d6397f8e52695f116efa4"
+    },
+    {
+      "id": "S10",
+      "path": "gheal/fog-valley/assets/ep01-v6/S10.webp",
+      "git_blob": "817fba5847644ed5949def4dfcca223feecf9b1b"
+    },
+    {
+      "id": "S08A",
+      "path": "gheal/fog-valley/assets/ep01-v6/S08A.webp",
+      "git_blob": "b915e351f810eed7c219d2e244dc7f3533197a35"
+    },
+    {
+      "id": "S09",
+      "path": "gheal/fog-valley/assets/ep01-v6/S09.webp",
+      "git_blob": "b79aca5c21b9ffc87a0e63606a126606618d6b5b"
+    },
+    {
+      "id": "S12",
+      "path": "gheal/fog-valley/assets/ep01-v6/S12.webp",
+      "git_blob": "fa95660593959bcc95f2a10834a40e2bcf3e98f1"
+    },
+    {
+      "id": "S03",
+      "path": "gheal/fog-valley/assets/ep01-v6/S03.webp",
+      "git_blob": "310029486cbbe6cb63b512994451a9f1d1c1d321"
+    },
+    {
+      "id": "S13",
+      "path": "gheal/fog-valley/assets/ep01-v6/S13.webp",
+      "git_blob": "860dbfafea406b21ba0a614ca981be315211a632"
+    },
+    {
+      "id": "S14",
+      "path": "gheal/fog-valley/assets/ep01-v6/S14.webp",
+      "git_blob": "230e94b1a542cccbfc788398e1cbfe51f33449a8"
+    },
+    {
+      "id": "S15",
+      "path": "gheal/fog-valley/assets/ep01-v6/S15.webp",
+      "git_blob": "86ee1e668f135ea11e09e8bf75ac79fc0944c4e1"
+    },
+    {
+      "id": "S05",
+      "path": "gheal/fog-valley/assets/ep01-v6/S05.webp",
+      "git_blob": "52a05b78f776ead5b78a236f2937e8226c3666c9"
+    }
+  ],
+  "node_art_stages": {
+    "opening": [
+      [
+        0,
+        "S01"
+      ]
+    ],
+    "fire": [
+      [
+        0,
+        "S02"
+      ]
+    ],
+    "mayor": [
+      [
+        0,
+        "S03"
+      ]
+    ],
+    "guardroom": [
+      [
+        0,
+        "S04"
+      ]
+    ],
+    "guard_eli": [
+      [
+        0,
+        "S04"
+      ],
+      [
+        5,
+        "S05"
+      ]
+    ],
+    "guard_help": [
+      [
+        0,
+        "S04"
+      ],
+      [
+        3,
+        "S05"
+      ]
+    ],
+    "well": [
+      [
+        0,
+        "S05"
+      ]
+    ],
+    "eli_after": [
+      [
+        0,
+        "S05"
+      ]
+    ],
+    "granary": [
+      [
+        0,
+        "S06"
+      ],
+      [
+        3,
+        "S07"
+      ]
+    ],
+    "granary_oil": [
+      [
+        0,
+        "S07"
+      ]
+    ],
+    "granary_pressure": [
+      [
+        0,
+        "S07"
+      ]
+    ],
+    "granary_grain": [
+      [
+        0,
+        "S08A"
+      ]
+    ],
+    "granary_book": [
+      [
+        0,
+        "S07"
+      ]
+    ],
+    "keeper": [
+      [
+        0,
+        "S08A"
+      ],
+      [
+        2,
+        "S08B"
+      ]
+    ],
+    "mill": [
+      [
+        0,
+        "S09"
+      ],
+      [
+        6,
+        "S10"
+      ]
+    ],
+    "mira_after": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "hall": [
+      [
+        0,
+        "H01"
+      ],
+      [
+        1,
+        "H02"
+      ]
+    ],
+    "cartclue": [
+      [
+        0,
+        "H03"
+      ]
+    ],
+    "departure": [
+      [
+        0,
+        "H04"
+      ],
+      [
+        22,
+        "H05"
+      ]
+    ],
+    "end_fact": [
+      [
+        0,
+        "S13"
+      ]
+    ],
+    "end_defy": [
+      [
+        0,
+        "S12"
+      ]
+    ],
+    "end_act": [
+      [
+        0,
+        "S08N"
+      ]
+    ],
+    "end_observe": [
+      [
+        0,
+        "S14"
+      ]
+    ],
+    "finish": [
+      [
+        0,
+        "S15"
+      ]
+    ],
+    "fire_plain": [
+      [
+        0,
+        "S02"
+      ]
+    ],
+    "fire_fight": [
+      [
+        0,
+        "S02"
+      ]
+    ],
+    "fire_rescue": [
+      [
+        0,
+        "S02"
+      ]
+    ],
+    "fire_silence": [
+      [
+        0,
+        "S02"
+      ]
+    ],
+    "mayor_public": [
+      [
+        0,
+        "S03"
+      ]
+    ],
+    "mayor_private": [
+      [
+        0,
+        "S03"
+      ]
+    ],
+    "mayor_inquiry": [
+      [
+        0,
+        "S03"
+      ]
+    ],
+    "mayor_work": [
+      [
+        0,
+        "S03"
+      ]
+    ],
+    "guard_inspect": [
+      [
+        0,
+        "S04"
+      ]
+    ],
+    "guard_report": [
+      [
+        0,
+        "S04"
+      ]
+    ],
+    "eli_hide": [
+      [
+        0,
+        "S05"
+      ]
+    ],
+    "eli_together": [
+      [
+        0,
+        "S05"
+      ]
+    ],
+    "eli_attack": [
+      [
+        0,
+        "S05"
+      ]
+    ],
+    "eli_question": [
+      [
+        0,
+        "S05"
+      ]
+    ],
+    "keeper_accuse": [
+      [
+        0,
+        "S08B"
+      ]
+    ],
+    "keeper_mila": [
+      [
+        0,
+        "S08B"
+      ]
+    ],
+    "keeper_door": [
+      [
+        0,
+        "S08B"
+      ]
+    ],
+    "keeper_work": [
+      [
+        0,
+        "S08B"
+      ]
+    ],
+    "mira_listen": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "mira_press": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "mira_care": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "mira_seven": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "mira_after_truth": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "mira_after_wait": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "mira_after_self": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "mira_after_hall": [
+      [
+        0,
+        "S10"
+      ]
+    ],
+    "hall_blame": [
+      [
+        0,
+        "H02"
+      ],
+      [
+        14,
+        "H03"
+      ]
+    ],
+    "hall_food": [
+      [
+        0,
+        "H02"
+      ],
+      [
+        14,
+        "H03"
+      ]
+    ],
+    "hall_medicine": [
+      [
+        0,
+        "H02"
+      ],
+      [
+        21,
+        "H03"
+      ]
+    ],
+    "hall_map": [
+      [
+        0,
+        "H02"
+      ],
+      [
+        14,
+        "H03"
+      ]
+    ],
+    "cart_confirm": [
+      [
+        0,
+        "H03"
+      ]
+    ],
+    "cart_eli": [
+      [
+        0,
+        "H03"
+      ]
+    ],
+    "cart_caution": [
+      [
+        0,
+        "H03"
+      ]
+    ],
+    "cart_urge": [
+      [
+        0,
+        "H03"
+      ]
+    ]
+  },
+  "stage_trigger": "paragraph enters upper reading-panel viewport; resets on navigation; no timed audio",
+  "audio": "none",
+  "save": "independent V6 localStorage; compatible FV3 codes",
+  "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
+  "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas."
+}

@@ -3399,5 +3399,14 @@
       "sha256": "1117408f29e7ba7f599d183f4912902456ef08a71cc47c1d3a0046d7c28d02dd",
       "verification": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
     }
+  },
+  "v6_silent_preview": {
+    "status": "awaiting_elea_playtest",
+    "owner": "Elea / GPT",
+    "path": "gheal/fog-valley-episode-1-v6-silent-preview.html",
+    "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
+    "scope": "Elea approved 21 selected illustrations for preview only; all formal status and release flags unchanged; H06 omitted.",
+    "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
+    "next": "Elea playtest; review reading-panel placement, scene switches, player atlas update; audio integration separate"
   }
 }
