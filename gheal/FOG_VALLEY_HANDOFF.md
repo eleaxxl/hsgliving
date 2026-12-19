@@ -1,3 +1,9 @@
+## 2026-12-20｜V6 無聲試玩版上線核對
+
+遊戲提交 [be21661](https://github.com/eleaxxl/hsgliving/commit/be21661833027678ab96e3fa1c41cf04c75c3a11)，Pages 建置 [success](https://github.com/eleaxxl/hsgliving/actions/runs/50553138174)。實際開啟 [V6 試玩網址](https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html)，Chrome 桌面確認開場說明、序章 S01、火場 S02／鎮長肖像、右側閱讀框、全景收起及恢復、情緒骰子輸出、A 分支、地圖彈窗與重新開始均正常，測試進度已重設。21 張發布 WebP 路徑與 Git blob 全數讀回相符，V5.1 舊檔 blob 未變。其他 56 節視覺／手機實機及段落切換節奏未逐一人工驗收；先由 Elea 試玩。現行玩家地圖仍為 V5.1 原整合圖，未重繪成最新城鎮凍結平面圖。
+
+---
+
 ## 2026-12-20｜第一集 V6 無聲試玩版（獨立預覽；待 Elea 試玩）
 
 Elea 指示整合無音樂音效的版本，並明確授權全部目前選定圖用於試玩、H06 暫不加圖，不改正式定稿狀態。以 V5.1 為底，新增 [V6 無聲預覽](fog-valley-episode-1-v6-silent-preview.html)，保留 V5.1 舊檔及原存檔；另設 V6 存檔鍵，沿用 FV3 承接碼。桌面右浮動閱讀框、全景、收起／恢復、手機響應式、情緒骰子、前一段、冒險紀錄、手札、地圖和開場說明沿用。同步 12/18 定案 end_act 兩句「老師傅，我來借東西。」「快馬號的車，你認得吧？」；其他 57 節及分支資料不改。
