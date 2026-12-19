@@ -2738,11 +2738,11 @@
     "policy": "gheal/fog-valley-studio/ILLUSTRATION_MANAGEMENT.md",
     "owner": "GPT archive; Elea approval; Codex implementation; Claude narrative mapping",
     "counts": {
-      "approved_final": 6,
-      "archived_final_candidate": 10
+      "archived_final_candidate": 10,
+      "approved_final": 7
     },
     "status": "active",
-    "next": "S12 director workspace ready; awaiting Elea free exploration; S14/S15 remain; H01–H05 existing compositions retained; archive and node mapping later.",
+    "next": "S14 director staging, then S15; H01–H05 retained composition, formal archive pending; reconcile candidates and node mappings",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -2759,6 +2759,25 @@
       "md5": "155919a670e23087e2f1e29c0c74bce4",
       "bytes": 278158,
       "story_section": "六｜北門之前 A｜為了確認：米拉",
+      "node_mapping": null,
+      "version": "v001"
+    },
+    "s12_final_art": {
+      "id": "S12",
+      "title": "夜訪鎮長家｜半開的門",
+      "status": "approved_final",
+      "drive_id": "1gIgkQDIIgFXFCpG3RRVeHcNb8LGmp0ZQ",
+      "filename": "EP01-S12-final-v001-20261220.webp",
+      "drive_url": "https://drive.google.com/file/d/1gIgkQDIIgFXFCpG3RRVeHcNb8LGmp0ZQ/view",
+      "model_version": "TOWN-02 v002 (intended; not independently verified)",
+      "camera_record": null,
+      "approval_basis": "Elea S12 請存入歸檔 2026-12-20 following GPT visual review",
+      "game_integration": "pending",
+      "release_allowed": true,
+      "sha256": "83b2e6362534a45c3b1826f4bb7b330dc0b16c1d0a1e308049c70053e36d5fc9",
+      "md5": "3a664cb87bcb661644cc6dcb7549dbbe",
+      "bytes": 178658,
+      "story_section": "六｜北門之前，鎮長夜訪分支",
       "node_mapping": null,
       "version": "v001"
     }
