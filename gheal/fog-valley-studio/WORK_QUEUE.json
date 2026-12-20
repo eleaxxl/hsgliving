@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S01 重製導演環境已備妥，等待 Elea 自由取景；S02～S05 暫不開工，現行試玩圖與歷史分類保留。",
+    "next": "S01 修正鐘樓後已繪製候選，等待 Elea 審核；S02～S05 暫不開工。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -3413,14 +3413,14 @@
     "task_id": "ART-03D-S01-RETAKE",
     "scene": "S01｜雨夜霧谷鎮",
     "owner": "Elea director / Codex",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "illustration_candidate_awaiting_Elea_review",
     "story_node": "opening",
     "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
     "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
     "scope": "S01 only; pre-fire town; prepare independent director workfile, open GUI and stop before Elea chooses camera.",
     "director_approval": null,
-    "stop": "Blender 4.5.17 已開啟左正交俯視及右即時取景。右側已存鏡位可選街道或略高探索起點並載入，人物預設隱藏。未核准鏡位、不生圖、不進 S02。",
+    "stop": "S01 鐘樓錯位飾件已於獨立副本修正，同一相機繪製一張候選，等待 Elea 美術審核；不推進 S02。",
     "current_step": 3,
     "updated_date": "2026-12-20",
     "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/TOWN-02-v002-source-backup.blend",
@@ -3741,7 +3741,43 @@
       "opening_v6_blob": "34bd65935dabe94ec6abe5de20c66016fd07ada5",
       "limits": "Original model geometry and the two initially provisional cameras retained. Fire-related cross-linked figures/light seam hidden in S01 only; 4 permanent mayor interior parts kept. The V002 clinic floor actual bounds are recorded as-is, not changed to old dimensions."
     },
-    "cloud_status": "no_approved_shot; local staging and technical checks only"
+    "cloud_status": "no_approved_shot; local staging and technical checks only",
+    "revision_v002": {
+      "status": "illustration_candidate_awaiting_Elea_review",
+      "authorization": "先修正鐘樓左側錯位的構件，保留我現在的鏡位，然後畫一張看看。",
+      "scope": "S01 independent workfile only",
+      "old_preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v001/clean-clay.png",
+      "corrected_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v002.blend",
+      "workfile_sha256": "6c86d694c89a3927be2d071700c33e7b1beb46c8ffc69ccfb3b1e5c065beeb62",
+      "corrected_preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v002/clean-clay.png",
+      "corrected_preview_sha256": "186f84b805922c344bfe0bd887029d5f573444647321135fb49a7c02cf91bf20",
+      "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v002/scene.json",
+      "correction_record": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v002/tower-correction.json",
+      "candidate": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v002/S01-illustration-candidate-v001.png",
+      "candidate_sha256": "b0fed3d47407cdf1fc5b0555b1b4c18356dd733b7fcbe115f1b47028cbbb87d9",
+      "camera_preserved": true,
+      "tower_fix": {
+        "old_center": [
+          -12,
+          31
+        ],
+        "actual_center": [
+          -9,
+          40
+        ],
+        "trim_count": 100,
+        "trim_translation": [
+          3,
+          9,
+          0
+        ],
+        "lamp_parts": 5,
+        "actual_pier_mount": true
+      },
+      "source_sha256_after": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "final_approved": false,
+      "cloud_status": "local candidate; not archived"
+    }
   },
   "early_illustration_retake": {
     "date": "2026-12-20",
