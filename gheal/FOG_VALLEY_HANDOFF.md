@@ -1,3 +1,13 @@
+## 2026-12-20｜S01 重製・鐘樓飾件錯位修正與插畫候選
+
+Elea 選定取景後指示「先修正鐘樓左側錯位的構件，保留我現在的鏡位，然後畫一張看看。」實際查明歷史 ART01 鐘樓 16 條石帶、84 個角隅石仍在舊中心 (-12,31)，在獨立 S01 v002 工作檔剛性平移 (+3,+9,0) 至新版鐘樓中心 (-9,40)；五個舊燈具部件調整至鐘樓西南柱內側。原 3D 主模型 SHA256 仍為 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`，原資產及歷史場景保留。修正後實際灰模確認無第二座漂浮框架，相機 matrix、焦距、人物可見狀態保留。
+
+- 新工作檔 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v002.blend`，SHA256 `6c86d694c89a3927be2d071700c33e7b1beb46c8ffc69ccfb3b1e5c065beeb62`。
+- 修正灰模及細節 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v002/clean-clay.png`、`scene.json`、`tower-correction.json`、`staging.blend`。
+- 依 Elea 授權使用修正的單一鏡位試畫雨夜、未起火的 B 風格候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v002/S01-illustration-candidate-v001.png`，SHA256 `b0fed3d47407cdf1fc5b0555b1b4c18356dd733b7fcbe115f1b47028cbbb87d9`。待 Elea 美術審核，尚未歸檔或發布；既有 S01 正式圖、V6 試玩、正式地圖及正文保持原歷史紀錄。本次僅 S01。
+
+---
+
 ## 2026-12-20｜ART-03D S01 雨夜霧谷鎮重製・火前導演環境已備妥
 
 依 Elea 最新授權及 S01 專用指令，已讀最新 main 所列資料，核對 V5.1、V6 opening 序章（九點鐘聲剛過、雨已下四天、火災尚未發生）。本階段只準備 S01。
