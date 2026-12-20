@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S03 已正式定稿，S04 取景指令 ready；S05 待指示。",
+    "next": "S04 守衛室導演環境已備妥，等待 Elea 自由取景；S05 暫不開始。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -4371,7 +4371,7 @@
   "art03d_s04_retake": {
     "task_id": "ART-03D-S04-RETAKE",
     "scene": "S04｜守衛室",
-    "status": "ready",
+    "status": "awaiting_Elea_free_exploration",
     "owner": "Elea director / Codex",
     "story_node": "guardroom",
     "shared_nodes": [
@@ -4385,7 +4385,44 @@
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S04_RETAKE_20261221.md",
     "scope": "TOWN-02 v002 守衛室室內，火災當夜初始共同情境；與 S14 室內連續，禁止混入後期道具；等 Elea 自由取景",
     "director_approval": null,
-    "stop": "開啟 Blender 取景台，停止等待 Elea；不得先生成正式插畫或開始 S05。",
-    "updated_date": "2026-12-21"
+    "stop": "等待 Elea 自由取景；未決定正式鏡位、未出插畫、未開始 S05",
+    "updated_date": "2026-12-21",
+    "local_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-director-town-v002-v001.blend",
+    "workfile_sha256": "8c1f9eb9de51d3559a74f46d646d62590bd9142c04b7014994e8012ad156aa43",
+    "local_source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/TOWN-02-v002-source-backup.blend",
+    "source_S14_sha256": "0c5185db36891424e50ef952c120ffcf6a5cd61ebf88cd7629060db7a2eda4e3",
+    "environment_check": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/v001-environment-check/environment-check.json",
+    "checks": {
+      "source_and_backup_verified": true,
+      "S14_source_unchanged": true,
+      "previous_scenes_preserved": 12,
+      "previous_cameras_preserved": 299,
+      "floor_bounds_m": [
+        [
+          7.25,
+          27.75,
+          -0.03
+        ],
+        [
+          10.75,
+          32.25,
+          0.09
+        ]
+      ],
+      "source_furniture_coordinates_verified": true,
+      "hooks": 5,
+      "keys": 3,
+      "hook2": "empty, bent outward",
+      "hook5": "long vacant",
+      "door": "15° ajar, independent rotation",
+      "footprints": 8,
+      "official_patrol_map": "Embedded original image from SVG blob b48a98f738a23f89f3f0eb33c3ef9aabdcd1f292",
+      "lamp": "unlit initially, independent lit collection toggled and checked",
+      "walls_and_roof": "5 independent hide groups, hook/map separate; glass separately hideable",
+      "guard": "standing, crouch alternate hidden, feet at .09m",
+      "excluded_s14": "Allen and wine props not in active S04",
+      "camera_viewfinder": "reopened GUI left ORTHO/right CAMERA, camera load, move, lens, align tested, 1920x1080 technical renders"
+    },
+    "cloud_status": "local environment; approved shot/Drive pending Elea"
   }
 }
