@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S02 火場重製導演環境已備妥，等待 Elea 自由取景；S03～S05 暫不開始。",
+    "next": "S02 新版候選已繪製，等待 Elea 審核，S03～S05 暫不開始。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -3871,7 +3871,7 @@
   "art03d_s02_retake": {
     "task_id": "ART-03D-S02-RETAKE",
     "scene": "S02｜糧倉失火・火光裡的鑰匙",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "illustration_candidate_awaiting_Elea_review",
     "owner": "Elea director / Codex",
     "story_node": "fire",
     "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
@@ -3879,7 +3879,7 @@
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S02_RETAKE_20261220.md",
     "scope": "獨立火場導演環境、保留新版城鎮，等待 Elea 親自取景",
     "director_approval": null,
-    "stop": "Blender 已開啟 Viewfinder 0.1.1 左俯視、右即時相機，兩探索起點可載入。等待 Elea 取景；不生圖、S03 或替換 V6。",
+    "stop": "依 Elea 選景試畫第一候選完成，等待 Elea 美術審核；不開始 S03。",
     "current_step": 3,
     "updated_date": "2026-12-20",
     "shared_nodes": [
@@ -4169,6 +4169,28 @@
       "v6_blob": "51c1f2b8ce3c9d633ace9f8cb0289707586b3a8e",
       "limits": "No separate canonical active-fire roof mesh exists in source; reused complete intact roof with 7 original eastern charred timbers, 3 later supports hidden, east location marked for painter. Actual damage extent provisional. Existing S02 common moment only."
     },
-    "cloud_status": "local workfile and technical diagnostics only; no approved shot"
+    "cloud_status": "local workfile and technical diagnostics only; no approved shot",
+    "preview": {
+      "version": "v002",
+      "source_camera": "Elea actual live camera",
+      "lens_mm": 91.67000579833984,
+      "location": [
+        -4.864490032196045,
+        7.0328049659729,
+        1.6786597967147827
+      ],
+      "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/scene.json",
+      "preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/clean-clay.png",
+      "preview_sha256": "b22ea7f9ef9e1da965a446a1c56db94e31c5436c1d3ae2ab2f733ded559cefc9",
+      "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/staging.blend",
+      "staging_sha256": "1ccf6f73de46b97075e91ccd892a8cede1e8213aa3dac1ea3b985dd9e3662731",
+      "authorization": "Elea 開始",
+      "camera_preserved": true,
+      "terrain_restore": "Two accidentally translated ground and path meshes restored from source model to original transforms; actors/camera unchanged.",
+      "candidate": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/S02-illustration-candidate-v001.png",
+      "candidate_sha256": "4ce437cc2594af812be495bcdbd82c0f35c9593a8f53fdc8e2c875da7e5b7c2a",
+      "final_approved": false,
+      "cloud_status": "local candidate; not archived"
+    }
   }
 }
