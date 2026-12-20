@@ -1,3 +1,11 @@
+## 2026-12-21｜S03 重製・Elea 選鏡及第一張候選
+
+Elea 指示「取好了」，擷取當前實際相機位置 (-16.58,1.69,1.25)、焦距 21.57mm，保留 18 位人物及道具位置，原地面、通路座標核對一致。1920×1080 灰模、staging.blend、scene.json 及雜湊清單保存於 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001`。原工作檔未覆寫。Elea 看灰模後指示「開始」，製作 B 風格水彩候選，雨夜屋簷下守衛與持缺角鑰匙的鎮長私談，遠處糧倉及救火鎮民。繪畫詮釋使鎮長下緣略有裁切，低垂的鑰匙可見，仍待 Elea 視覺審核。
+
+候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001/S03-illustration-candidate-v001.png`，SHA256 `27e62a24b60bd203b80e2769a08b712e54cc6e52d07a26851c1bda4104135c54`，3114701 bytes。尚未正式歸檔、替換遊戲或開始 S04。
+
+---
+
 ## 2026-12-21｜ART-03D S03 屋簷下的鎮長・導演環境已備妥
 
 依 Elea 指令，已讀最新 S03 專用指令、V6.0 mayor 主節點與四個共用分支。沿用 TOWN-02 v002 與已驗證 S02 火場、人物資產，在獨立場景配置分支前共同情境。
