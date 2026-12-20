@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "第一集主要新插畫已製作完成（S15 定稿歸檔）。等待 Elea 指示總審定、候選核准、節點與鏡位核對、音效與遊戲整合；未部署、不進入第二集。",
+    "next": "Elea 指示 S01～S05 重製；先準備 S01，逐張導演核准，現行試玩版保留。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -3408,5 +3408,31 @@
     "scope": "Elea approved 21 selected illustrations for preview only; all formal status and release flags unchanged; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
     "next": "Elea playtest; review reading-panel placement, scene switches, player atlas update; audio integration separate"
+  },
+  "art03d_s01_retake": {
+    "task_id": "ART-03D-S01-RETAKE",
+    "scene": "S01｜雨夜霧谷鎮",
+    "owner": "Elea director / Codex",
+    "status": "ready",
+    "story_node": "opening",
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
+    "scope": "S01 only; pre-fire town; prepare independent director workfile, open GUI and stop before Elea chooses camera.",
+    "director_approval": null,
+    "stop": "等待 Elea 自由取景；不進 S02、不生圖"
+  },
+  "early_illustration_retake": {
+    "date": "2026-12-20",
+    "decision": "Elea：早期幾張都要重做，依新模型重來。",
+    "sequence": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ],
+    "status": "S01_ready_only",
+    "preserve": "Original illustrations, historical camera records, current V6 and release classifications unchanged until replacement is approved."
   }
 }

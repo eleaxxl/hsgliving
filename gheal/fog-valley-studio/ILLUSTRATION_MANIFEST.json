@@ -473,5 +473,19 @@
     "status": "preview_only_user_authorized",
     "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
     "note": "Elea explicitly authorized all 21 selected images for V6 silent playtest, H06 omitted; formal approval and release flags unchanged."
+  },
+  "retake_plan": {
+    "date": "2026-12-20",
+    "ids": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ],
+    "source_model": "TOWN-02 v002",
+    "status": "S01_ready_only",
+    "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
+    "policy": "Existing originals and release classifications retained, current V6 unchanged. Replacement only after explicit approval."
   }
 }

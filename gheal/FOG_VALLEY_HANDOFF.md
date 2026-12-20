@@ -1,3 +1,9 @@
+## 2026-12-20｜Elea 決定重製 S01～S05，先準備 S01
+
+V6 無聲試玩後 Elea 指示早期五張依新版模型重來。已登記 [S01 Codex 取景準備指令](fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md)，以 TOWN-02 v002 原完整城鎮（雜湊 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`）及開場 opening 正文為依據；S01 為九點前後、火災發生前的雨夜建立場景，必須使用未燒糧倉，人物是否入鏡及鏡位由 Elea 決定。沿用 0.1.1 取景台，另存工作檔、實際開啟並停止在導演自由取景。**只授權 S01 準備，S02～S05 不提前開工。** 舊圖及歷史相機保留，V6 繼續提供試玩，原定稿分類不變，待新版逐張核准再替換。尚未執行 Codex、建立工作檔或新圖；原模型、凍結地圖、正文與現行遊戲未修改。備份分支 backup/fog-valley-pre-s01-retake-20261220。
+
+---
+
 ## 2026-12-20｜V6 無聲試玩版上線核對
 
 遊戲提交 [be21661](https://github.com/eleaxxl/hsgliving/commit/be21661833027678ab96e3fa1c41cf04c75c3a11)，Pages 建置 [success](https://github.com/eleaxxl/hsgliving/actions/runs/50553138174)。實際開啟 [V6 試玩網址](https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html)，Chrome 桌面確認開場說明、序章 S01、火場 S02／鎮長肖像、右側閱讀框、全景收起及恢復、情緒骰子輸出、A 分支、地圖彈窗與重新開始均正常，測試進度已重設。21 張發布 WebP 路徑與 Git blob 全數讀回相符，V5.1 舊檔 blob 未變。其他 56 節視覺／手機實機及段落切換節奏未逐一人工驗收；先由 Elea 試玩。現行玩家地圖仍為 V5.1 原整合圖，未重繪成最新城鎮凍結平面圖。
