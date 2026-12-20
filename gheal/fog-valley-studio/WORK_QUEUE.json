@@ -3420,7 +3420,7 @@
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
     "scope": "S01 only; pre-fire town; prepare independent director workfile, open GUI and stop before Elea chooses camera.",
     "director_approval": null,
-    "stop": "S01 鐘樓錯位飾件已於獨立副本修正，同一相機繪製一張候選，等待 Elea 美術審核；不推進 S02。",
+    "stop": "Elea 新取景、增加4名普通行人及加強雨夜光影後已出第二候選，待美術審核；S02 不開始。",
     "current_step": 3,
     "updated_date": "2026-12-20",
     "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/TOWN-02-v002-source-backup.blend",
@@ -3775,6 +3775,23 @@
         "actual_pier_mount": true
       },
       "source_sha256_after": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "final_approved": false,
+      "cloud_status": "local candidate; not archived"
+    },
+    "revision_v003": {
+      "status": "illustration_candidate_awaiting_Elea_review",
+      "authorization": "我取了新的鏡位，這次我想路上最好能有一些行人；增加對比，燈光要的效果要突出，這是雨夜，開始繪圖",
+      "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v003.blend",
+      "workfile_sha256": "3179c7c3860ad6658a362afe094a03f85bcc68def9db97fd7e10f8b4f66baadc",
+      "preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/clean-clay.png",
+      "preview_sha256": "bb3932e7497a54090463352dff08fb240d9c75bd9277bf1c1641544e3e252c92",
+      "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/scene.json",
+      "candidate": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/S01-illustration-candidate-v002.png",
+      "candidate_sha256": "d734b5bddd41ba557d11527a134263e8316981b3bab17051eb12c56f560f2c4c",
+      "camera_preserved": true,
+      "pedestrians": 4,
+      "tower_fix_retained": true,
+      "prefire": true,
       "final_approved": false,
       "cloud_status": "local candidate; not archived"
     }
