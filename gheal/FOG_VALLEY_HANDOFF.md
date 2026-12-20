@@ -1,3 +1,14 @@
+## 2026-12-21｜ART-03D S03 屋簷下的鎮長・導演環境已備妥
+
+依 Elea 指令，已讀最新 S03 專用指令、V6.0 mayor 主節點與四個共用分支。沿用 TOWN-02 v002 與已驗證 S02 火場、人物資產，在獨立場景配置分支前共同情境。
+
+- 工作檔 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-director-town-v002-v001.blend`，SHA256 `0a2afb163fd4fec00482416c0971d5522c9234ccf861aec95eda21f7b06aef1f`。主城鎮原本、備份及作業後 SHA256 相同：`555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`。S02 staging 雜湊未變；12 個既有場景及 300 台歷史相機保留。
+- 原西側屋簷實際 x=-17.5..-14、y=-5..5（3.5×10m），配置表為中心 (-12.5,0)、3×12m；按 Elea 要求沿用實際模型，未搬移屋簷或建築。鎮長 (-15.6,-1.0) 與守衛 (-15.7,1.05) 均在現有屋簷下，足底與地面 z=0.028m 一致。鎮長望向火場、右手持原缺角鐵鑰匙；另保留 16 名遠處可獨立移動的鎮民及水桶。地面及道路原座標核對一致。
+- 延續 S02 火場狀態，既有屋頂輪廓與原焦黑木構；火煙雨夜效果待畫，不推定額外坍塌。兩個探索起點均非導演選鏡。重新開啟 Blender 工作檔，Viewfinder V0.1.1 左正交俯視、右相機即時畫面、解除導航鎖；已實測相機載入、焦距、移動、對齊及兩張 1920×1080 Workbench 檢查圖。技術圖及檢查 JSON 在 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/v001-environment-check/`。
+- 目前停在 Elea 自由取景，尚未核准構圖、正式插畫或雲端鎖鏡資料包。S04 未開始。
+
+---
+
 ## 2026-12-21｜S02 新版定稿與 V6.0 替換；S03 準備
 
 Elea 指示「歸檔、存入、替換。準備 S03。」S02 v002 [EP01-S02-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1yMbCv0hzoZNGQg-1eLFGWaAt4Zaw8niL/view?usp=drivesdk) 原樣歸檔定稿圖，262644 bytes、MD5 `5197f4b52ec70c85416575a849a59795`、SHA256 `f5001dd7a4701e0555d32db4fb4a6f2d276a50c9231fa6e390317e218ce6bdee` 與 Drive metadata 一致。視覺審定通過，缺角辨識略不明顯仍核准；右閱讀框遮擋待實際試玩。Codex 記錄 Elea 近景及 v002 staging，未獨立比較供圖 WebP 與候選 PNG 或相機矩陣。舊 PNG 及 Git WebP 原位保留；V6 僅將 S02 及共用四分支指向 `S02-v002.webp`，S01 v002、正文、其他 20 圖、介面及存檔不變。正式場景清冊 19 張（9 定稿、10 候選；8 張具本階段明確核准，1 張沿用分類）。
