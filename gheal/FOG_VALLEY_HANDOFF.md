@@ -1,3 +1,11 @@
+## 2026-12-21｜S04 重製・Elea 選鏡，坐姿試畫候選
+
+Elea 選定實際 18.01mm 鏡位，指定守衛坐在椅子上、看向銅鉤，先試此角度。保留原鏡位位置 (9.29,27.84,2.09) 及矩陣；用 S14 已驗證坐姿代理，安排於原長凳西端 (9.38,30.30,0.46)，雙鞋接地 z0.09、骨盆坐面 z0.46，視線朝第二空鉤。原站姿與未修改選鏡另存備份。
+
+`/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001/` 保存修改前模型/灰模、坐姿 staging.blend、clean-clay.png、scene.json 及校驗清單。依上述直接指示繪製 B 風格局部室內候選，五鉤、三匙（1/3/4）、第二與第五空著、油燈熄滅、泥腳印與巡查圖均可見；桌面碗位置有少許繪畫詮釋差異，等待 Elea 核對。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001/S04-illustration-candidate-v001.png`，SHA256 `16309479f31d54717ac5ecc0e844936e80e8a2e32829d6d6d2125d21a8a771df`，2847759 bytes。未正式歸檔、替換遊戲或開始 S05。
+
+---
+
 ## 2026-12-21｜ART-03D S04 守衛室重製・導演環境已備妥
 
 依 Elea 指令，已閱讀最新專用 S04 指令、V6.0 guardroom 共同情境及四分支，從 TOWN-02 v002 的 S14 已驗證工作檔建立獨立 S04 場景。
