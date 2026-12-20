@@ -3409,9 +3409,9 @@
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
     "next": "Elea playtest; review reading-panel placement, scene switches, player atlas update; audio integration separate",
     "latest_revision": {
-      "date": "2026-12-20",
-      "scope": "S01 only; versioned WebP URL, unchanged scene/key/save",
-      "verification": "Source, Drive metadata and Git blob match. Live Pages verification pending."
+      "date": "2026-12-21",
+      "scope": "S02 only; versioned WebP URL, unchanged scene/key/save; S01 v002 retained",
+      "verification": "Local original, Drive metadata and Git blob match. Live Pages verification pending."
     }
   },
   "art03d_s01_retake": {
@@ -3861,17 +3861,18 @@
       "S04",
       "S05"
     ],
-    "status": "S01_replaced_S02_ready",
+    "status": "S01_S02_replaced_S03_ready",
     "preserve": "Original illustrations, historical camera records, current V6 and release classifications unchanged until replacement is approved.",
     "completed": [
-      "S01"
+      "S01",
+      "S02"
     ],
-    "next": "S02"
+    "next": "S03"
   },
   "art03d_s02_retake": {
     "task_id": "ART-03D-S02-RETAKE",
     "scene": "S02｜糧倉失火・火光裡的鑰匙",
-    "status": "illustration_candidate_awaiting_Elea_review",
+    "status": "approved_final_archived_v6_replaced",
     "owner": "Elea director / Codex",
     "story_node": "fire",
     "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
@@ -3879,9 +3880,9 @@
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S02_RETAKE_20261220.md",
     "scope": "獨立火場導演環境、保留新版城鎮，等待 Elea 親自取景",
     "director_approval": null,
-    "stop": "依 Elea 選景試畫第一候選完成，等待 Elea 美術審核；不開始 S03。",
+    "stop": "S02 已經 Elea 核准、歸檔並替換 V6.0；S03 指令 ready。",
     "current_step": 3,
-    "updated_date": "2026-12-20",
+    "updated_date": "2026-12-21",
     "shared_nodes": [
       "fire_plain",
       "fire_fight",
@@ -4191,6 +4192,81 @@
       "candidate_sha256": "4ce437cc2594af812be495bcdbd82c0f35c9593a8f53fdc8e2c875da7e5b7c2a",
       "final_approved": false,
       "cloud_status": "local candidate; not archived"
+    },
+    "final_asset": {
+      "id": "S02",
+      "title": "糧倉失火",
+      "status": "approved_final",
+      "version": "v002",
+      "drive_id": "1yMbCv0hzoZNGQg-1eLFGWaAt4Zaw8niL",
+      "filename": "EP01-S02-retake-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1yMbCv0hzoZNGQg-1eLFGWaAt4Zaw8niL/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex reports S02 preview v002 staging",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-director-town-v002-v001.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/scene.json",
+        "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/staging.blend",
+        "status": "Codex recorded actual Elea camera; supplied WebP not independently compared with camera or candidate PNG."
+      },
+      "approval_basis": "Elea「歸檔、存入、替換。準備 S03。」2026-12-21 after GPT visual review",
+      "game_integration": "V6.0 preview mapped fire and four shared branches",
+      "release_allowed": true,
+      "sha256": "f5001dd7a4701e0555d32db4fb4a6f2d276a50c9231fa6e390317e218ce6bdee",
+      "md5": "5197f4b52ec70c85416575a849a59795",
+      "bytes": 262644,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "story_section": "一｜火光裡的鑰匙",
+      "node_mapping": [
+        "fire",
+        "fire_plain",
+        "fire_fight",
+        "fire_rescue",
+        "fire_silence"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S02-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S02",
+          "title": "糧倉失火",
+          "status": "approved_final",
+          "drive_id": "1Rdzn76u9nK-ad1B3OlikxvXyoIinE24I",
+          "filename": "EP01-S02-糧倉失火.png",
+          "drive_url": "https://drive.google.com/file/d/1Rdzn76u9nK-ad1B3OlikxvXyoIinE24I/view",
+          "model_version": null,
+          "camera_record": null,
+          "approval_basis": "Existing final folder classification; original approval record not reverified",
+          "game_integration": "unverified",
+          "release_allowed": true,
+          "sha256": "3874ca8bb6c545ee9f71474964835eb871c38ed0806b08a785b906de7129776c",
+          "md5": "f0bff03e19d9a27021de292fe13f232f",
+          "bytes": 2610939,
+          "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+          "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+          "node_mapping": null,
+          "disposition": "historical; original Drive file and V6 initial Git asset preserved"
+        }
+      ]
     }
+  },
+  "art03d_s03_retake": {
+    "task_id": "ART-03D-S03-RETAKE",
+    "scene": "S03｜屋簷下的鎮長",
+    "status": "ready",
+    "owner": "Elea director / Codex",
+    "story_node": "mayor",
+    "shared_nodes": [
+      "mayor_public",
+      "mayor_private",
+      "mayor_inquiry",
+      "mayor_work"
+    ],
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S03_RETAKE_20261221.md",
+    "scope": "新版城鎮西側屋簷獨立取景；先準備分支前共同情境，等 Elea 自由取景",
+    "director_approval": null,
+    "stop": "開啟 Blender 取景台，停止等待 Elea；不得自行出正式圖或開始 S04。",
+    "updated_date": "2026-12-21"
   }
 }

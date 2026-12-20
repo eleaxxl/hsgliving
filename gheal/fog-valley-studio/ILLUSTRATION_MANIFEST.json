@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "scope": "EP01 illustrations",
   "policy": "ILLUSTRATION_MANAGEMENT.md",
   "folders": {
@@ -158,20 +158,56 @@
       "id": "S02",
       "title": "糧倉失火",
       "status": "approved_final",
-      "drive_id": "1Rdzn76u9nK-ad1B3OlikxvXyoIinE24I",
-      "filename": "EP01-S02-糧倉失火.png",
-      "drive_url": "https://drive.google.com/file/d/1Rdzn76u9nK-ad1B3OlikxvXyoIinE24I/view",
-      "model_version": null,
-      "camera_record": null,
-      "approval_basis": "Existing final folder classification; original approval record not reverified",
-      "game_integration": "unverified",
+      "version": "v002",
+      "drive_id": "1yMbCv0hzoZNGQg-1eLFGWaAt4Zaw8niL",
+      "filename": "EP01-S02-retake-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1yMbCv0hzoZNGQg-1eLFGWaAt4Zaw8niL/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex reports S02 preview v002 staging",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-director-town-v002-v001.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/scene.json",
+        "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/staging.blend",
+        "status": "Codex recorded actual Elea camera; supplied WebP not independently compared with camera or candidate PNG."
+      },
+      "approval_basis": "Elea「歸檔、存入、替換。準備 S03。」2026-12-21 after GPT visual review",
+      "game_integration": "V6.0 preview mapped fire and four shared branches",
       "release_allowed": true,
-      "sha256": "3874ca8bb6c545ee9f71474964835eb871c38ed0806b08a785b906de7129776c",
-      "md5": "f0bff03e19d9a27021de292fe13f232f",
-      "bytes": 2610939,
+      "sha256": "f5001dd7a4701e0555d32db4fb4a6f2d276a50c9231fa6e390317e218ce6bdee",
+      "md5": "5197f4b52ec70c85416575a849a59795",
+      "bytes": 262644,
       "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
-      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
-      "node_mapping": null
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "story_section": "一｜火光裡的鑰匙",
+      "node_mapping": [
+        "fire",
+        "fire_plain",
+        "fire_fight",
+        "fire_rescue",
+        "fire_silence"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S02-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S02",
+          "title": "糧倉失火",
+          "status": "approved_final",
+          "drive_id": "1Rdzn76u9nK-ad1B3OlikxvXyoIinE24I",
+          "filename": "EP01-S02-糧倉失火.png",
+          "drive_url": "https://drive.google.com/file/d/1Rdzn76u9nK-ad1B3OlikxvXyoIinE24I/view",
+          "model_version": null,
+          "camera_record": null,
+          "approval_basis": "Existing final folder classification; original approval record not reverified",
+          "game_integration": "unverified",
+          "release_allowed": true,
+          "sha256": "3874ca8bb6c545ee9f71474964835eb871c38ed0806b08a785b906de7129776c",
+          "md5": "f0bff03e19d9a27021de292fe13f232f",
+          "bytes": 2610939,
+          "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+          "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+          "node_mapping": null,
+          "disposition": "historical; original Drive file and V6 initial Git asset preserved"
+        }
+      ]
     },
     {
       "id": "S04",
@@ -515,13 +551,14 @@
       "S05"
     ],
     "source_model": "TOWN-02 v002",
-    "status": "S01_replaced_S02_ready",
+    "status": "S01_S02_replaced_S03_ready",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
     "policy": "Old versions preserved. Replace each V6 image only on explicit approval.",
     "completed": [
-      "S01"
+      "S01",
+      "S02"
     ],
-    "next": "S02",
-    "next_instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S02_RETAKE_20261220.md"
+    "next": "S03",
+    "next_instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S03_RETAKE_20261221.md"
   }
 }

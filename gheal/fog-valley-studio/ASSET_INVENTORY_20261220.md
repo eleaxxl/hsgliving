@@ -1,3 +1,7 @@
+## 2026-12-21｜S02 新版定稿與 V6.0 替換
+
+[EP01-S02-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1yMbCv0hzoZNGQg-1eLFGWaAt4Zaw8niL/view?usp=drivesdk)，262644 bytes，SHA256 / MD5 與原檔一致；新版已登錄正式清冊，取代 V6 S02，舊圖原位留存。場景數仍 19（9 定稿，10 候選；8 張本階段明確核准、1 張沿用早期分類）。S01、S02 已重製；S03 取景指令 ready；S04/S05 待指示。
+
 # 《霧谷紀事》第一集｜插畫與資產盤點（2026-12-20）
  
 本次盤點依 Elea「S14 請歸檔存入」及後續「S15 存入歸檔」更新。此檔為可讀盤點快照，**唯一正式插畫機讀索引仍為 [ILLUSTRATION_MANIFEST.json](ILLUSTRATION_MANIFEST.json)**；未核准的圖不因列入本目錄而定案。後續開工先讀最新 [FOG_VALLEY_HANDOFF.md](../FOG_VALLEY_HANDOFF.md)、[WORK_QUEUE.json](WORK_QUEUE.json) 及 [管理規範](ILLUSTRATION_MANAGEMENT.md)。
