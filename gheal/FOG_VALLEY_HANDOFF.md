@@ -1,3 +1,9 @@
+## 2026-12-20｜S01 新取景・行人及雨夜光影候選
+
+Elea 重新選景並要求路上少量行人，繼而指示「增加對比，燈光要的效果要突出，這是雨夜，開始繪圖」。原鏡位 v002 保留；新鏡位以實際相機 12.01mm、位置約 (17.67,9.80,2.31) 擷取，四名獨立普通鎮民行走代理配置於石子路，確認鞋底與實際路面貼合，未改相機。火前完整屋頂及鐘樓修正沿用。工作檔 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v003.blend` SHA256 `3179c7c3860ad6658a362afe094a03f85bcc68def9db97fd7e10f8b4f66baadc`，灰模與相機資料 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/`。新 B 風格高對比雨夜插畫候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/S01-illustration-candidate-v002.png` SHA256 `d734b5bddd41ba557d11527a134263e8316981b3bab17051eb12c56f560f2c4c`。保留早期候選、未歸檔與發布，待 Elea 美術核准，尚未開始 S02。
+
+---
+
 ## 2026-12-20｜S01 重製・鐘樓飾件錯位修正與插畫候選
 
 Elea 選定取景後指示「先修正鐘樓左側錯位的構件，保留我現在的鏡位，然後畫一張看看。」實際查明歷史 ART01 鐘樓 16 條石帶、84 個角隅石仍在舊中心 (-12,31)，在獨立 S01 v002 工作檔剛性平移 (+3,+9,0) 至新版鐘樓中心 (-9,40)；五個舊燈具部件調整至鐘樓西南柱內側。原 3D 主模型 SHA256 仍為 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`，原資產及歷史場景保留。修正後實際灰模確認無第二座漂浮框架，相機 matrix、焦距、人物可見狀態保留。
