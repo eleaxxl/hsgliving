@@ -1,3 +1,16 @@
+## 2026-12-21｜ART-03D S04 守衛室重製・導演環境已備妥
+
+依 Elea 指令，已閱讀最新專用 S04 指令、V6.0 guardroom 共同情境及四分支，從 TOWN-02 v002 的 S14 已驗證工作檔建立獨立 S04 場景。
+
+- 工作檔 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-director-town-v002-v001.blend`，SHA256 `8c1f9eb9de51d3559a74f46d646d62590bd9142c04b7014994e8012ad156aa43`。TOWN-02 原檔與備份雜湊均 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`，S14 原工作檔前後相同 `0c5185db36891424e50ef952c120ffcf6a5cd61ebf88cd7629060db7a2eda4e3`。保留 12 個既有場景、299 台歷史相機；完整城鎮及 S14 歷史場景保留。
+- 原地面 x7.25..10.75、y27.75..32.25、上表面 z0.09，原木桌、長凳、油燈位置核對一致。四牆屋頂各自可隱藏，鉤與圖另外分組；原窗灰模玻璃也可獨立隱藏觀察真實窗外。原木門五片木板改可開合控制，初始 15° 虛掩。櫃子沿用舊外框，補可動櫃門、粗毯乾布。
+- 五鉤/三匙（1正門、2空歪向外、3鐘樓、4水閘、5長期空）、八個泥腳印、正式巡查圖（Git SVG 內嵌原 1752×897 WebP，已 packed）、開場原一行記錄代理、冷湯與油花、湯匙均已配置。保留初始熄燈及可切換的點亮集合（火焰代理與實際點光）；Workbench 以中性灰模檢視，不模擬正式夜雨光影。守衛站姿及獨立備用蹲姿，兩者腳底接地；S04 active scene 無艾倫或 S14 酒具。
+- 已重新開啟 Blender 4.5.17／Viewfinder V0.1.1 左正交俯視右相機，解除導航鎖；實測物件移動、門旋轉、牆屋頂可獨立隱藏、燈狀態及相機載入移動焦距對齊。5 張 1920×1080 技術灰模及檢查 JSON 位於 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/v001-environment-check/`。
+
+現等待 Elea 自由取景，鏡位未核准，尚未生成正式插畫或開始 S05。
+
+---
+
 ## 2026-12-21｜S03 正式定稿、替換 V6.0；S04 準備
 
 Elea 指示「歸檔 存入 替換 準備 S04 codex 指令」。最新供圖 S03(1).webp 原樣歸檔 [EP01-S03-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1mfy196Tby1ShqR6YD5oY1k5RllsF9EdZ/view?usp=drivesdk)，284012 bytes、MD5 `9f9f93fcbc1d07a26f7cdc20f4cc00aa`、SHA256 `a101ff7e902ffce985cee1c932f25470805152b0b6448302bc6663621721dfa6` 與 Drive metadata 一致。視覺核准：屋簷私談、鎮長望火場、人物服裝連續，鑰匙造型略差異仍接受。Codex 記錄實際選鏡 v001，未獨立核對 WebP 與候選 PNG 或 Blender 相機。原 ART-02 候選和 V6 舊 WebP 原樣保留，不追認舊候選。V6 僅將 S03 主節及四分支改指 `S03-v002.webp`；S01/S02 新圖，其他場景、正文與 UI／存檔不變。清冊 20 張（10 定稿分類、10 歸檔候選），S05 仍是暫保留；H06 暫不加圖。
