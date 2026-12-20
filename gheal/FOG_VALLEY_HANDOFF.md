@@ -1,3 +1,11 @@
+## 2026-12-21｜S04 正式定稿、替換 V6.0；S05 準備
+
+Elea 指示「S04 歸檔存入，替換準備 S05」。S04.webp 原樣歸檔 [EP01-S04-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1GXKRWQ-KtmAwzi-_wfeG3qG5ieKzntrH/view?usp=drivesdk)，181032 bytes、MD5 `9b19d8837103b20ca6be9cbfbb8f62be`、SHA256 `d7cb8e4db8dddaebee7d1a0ab20d149deb25aa32cc472bc683b999caca3cc271` 與 Drive metadata 一致。視覺核准：五鉤三匙、第二及第五空鉤、泥腳印、冷湯、簿、熄燈，人物坐姿凝視；第二鉤扯歪程度略不明顯可接受。Codex 記錄實際選鏡及坐姿 v001，未獨立核對 WebP 與候選 PNG 或 Blender 矩陣。舊 PNG 及 V6 舊 WebP 原位保留。V6 僅將 S04 及相關節點 S04 階段改指 `S04-v002.webp`，S05 切換點、S01–S03 新圖、其他圖、正文、UI及存檔不變。正式清冊 20 張（10 定稿、10 候選）；10 張定稿均有本階段 Elea 明確核准，S05 暫保留、H06 省略試玩。
+
+下一輪 [S05 Codex 指令](fog-valley-studio/CODEX_ART03D_S05_RETAKE_20261221.md)：附主節及所有相關共用節點原文；新版井、兩人蹲姿、艾倫右手泡桶、焦黑袖口、燈籠及井旁受傷鎮民，依雨夜火後共同情境準備。最後一張早期重製，只做導演環境、等 Elea 自由取景，勿先畫圖或開啟其他工作。備份分支 backup/fog-valley-pre-s04-v6-replace-20261221。Pages 上線驗證待查。
+
+---
+
 ## 2026-12-21｜S04 重製・Elea 選鏡，坐姿試畫候選
 
 Elea 選定實際 18.01mm 鏡位，指定守衛坐在椅子上、看向銅鉤，先試此角度。保留原鏡位位置 (9.29,27.84,2.09) 及矩陣；用 S14 已驗證坐姿代理，安排於原長凳西端 (9.38,30.30,0.46)，雙鞋接地 z0.09、骨盆坐面 z0.46，視線朝第二空鉤。原站姿與未修改選鏡另存備份。

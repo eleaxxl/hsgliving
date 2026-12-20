@@ -213,20 +213,56 @@
       "id": "S04",
       "title": "守衛室",
       "status": "approved_final",
-      "drive_id": "1T7hXGT_ebPOCjEJryuXU1TqcNpWjve2r",
-      "filename": "EP01-S04-守衛室.png",
-      "drive_url": "https://drive.google.com/file/d/1T7hXGT_ebPOCjEJryuXU1TqcNpWjve2r/view",
-      "model_version": null,
-      "camera_record": null,
-      "approval_basis": "Existing final folder classification; original approval record not reverified",
-      "game_integration": "unverified",
+      "version": "v002",
+      "drive_id": "1GXKRWQ-KtmAwzi-_wfeG3qG5ieKzntrH",
+      "filename": "EP01-S04-retake-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1GXKRWQ-KtmAwzi-_wfeG3qG5ieKzntrH/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex reports S04 preview v001 staging",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-director-town-v002-v001.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001/scene.json",
+        "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001/staging.blend",
+        "status": "Codex recorded Elea camera and seated guard; supplied WebP not independently compared with camera or candidate PNG."
+      },
+      "approval_basis": "Elea「S04 歸檔存入，替換準備 S05」2026-12-21 following GPT visual review",
+      "game_integration": "V6.0 preview mapped guardroom, guard_inspect, guard_report and initial stages of guard_eli / guard_help; subsequent S05 stages unchanged",
       "release_allowed": true,
-      "sha256": "a5cb28118a09c292e1736be79fc5c65d43c5c9c9e3fd444f33d344fbd4dacf15",
-      "md5": "d5ce9fd3be198c44f58dd095f4e727df",
-      "bytes": 2351487,
+      "sha256": "d7cb8e4db8dddaebee7d1a0ab20d149deb25aa32cc472bc683b999caca3cc271",
+      "md5": "9b19d8837103b20ca6be9cbfbb8f62be",
+      "bytes": 181032,
       "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
-      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
-      "node_mapping": null
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "story_section": "二｜守衛室",
+      "node_mapping": [
+        "guardroom",
+        "guard_inspect",
+        "guard_report",
+        "guard_eli",
+        "guard_help"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S04-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S04",
+          "title": "守衛室",
+          "status": "approved_final",
+          "drive_id": "1T7hXGT_ebPOCjEJryuXU1TqcNpWjve2r",
+          "filename": "EP01-S04-守衛室.png",
+          "drive_url": "https://drive.google.com/file/d/1T7hXGT_ebPOCjEJryuXU1TqcNpWjve2r/view",
+          "model_version": null,
+          "camera_record": null,
+          "approval_basis": "Existing final folder classification; original approval record not reverified",
+          "game_integration": "unverified",
+          "release_allowed": true,
+          "sha256": "a5cb28118a09c292e1736be79fc5c65d43c5c9c9e3fd444f33d344fbd4dacf15",
+          "md5": "d5ce9fd3be198c44f58dd095f4e727df",
+          "bytes": 2351487,
+          "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+          "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+          "node_mapping": null,
+          "disposition": "historical; original Drive file and V6 initial Git asset preserved"
+        }
+      ]
     },
     {
       "id": "S06",
@@ -554,7 +590,7 @@
       "archived_final_candidate": 10
     },
     "held_review_candidates": 1,
-    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained.",
+    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata.",
     "inventory": "ASSET_INVENTORY_20261220.md"
   },
   "historical_reference_notes": [
@@ -587,15 +623,16 @@
       "S05"
     ],
     "source_model": "TOWN-02 v002",
-    "status": "S01_S02_S03_replaced_S04_ready",
+    "status": "S01_S02_S03_S04_replaced_S05_ready",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
     "policy": "Old versions preserved. Replace each V6 image only on explicit approval.",
     "completed": [
       "S01",
       "S02",
-      "S03"
+      "S03",
+      "S04"
     ],
-    "next": "S04",
-    "next_instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S04_RETAKE_20261221.md"
+    "next": "S05",
+    "next_instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S05_RETAKE_20261221.md"
   }
 }

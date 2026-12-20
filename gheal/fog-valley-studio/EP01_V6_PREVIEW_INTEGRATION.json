@@ -56,8 +56,17 @@
     },
     {
       "id": "S04",
-      "path": "gheal/fog-valley/assets/ep01-v6/S04.webp",
-      "git_blob": "a0e12feea0b7381ce169a86564bee2d904f21baa"
+      "path": "gheal/fog-valley/assets/ep01-v6/S04-v002.webp",
+      "git_blob": "6b27099a3259b94f32325bc38a1cff3fd378f781",
+      "version": "v002",
+      "original_sha256": "d7cb8e4db8dddaebee7d1a0ab20d149deb25aa32cc472bc683b999caca3cc271",
+      "previous_versions": [
+        {
+          "id": "S04",
+          "path": "gheal/fog-valley/assets/ep01-v6/S04.webp",
+          "git_blob": "a0e12feea0b7381ce169a86564bee2d904f21baa"
+        }
+      ]
     },
     {
       "id": "S01",
@@ -539,7 +548,7 @@
   "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas.",
   "latest_revision": {
     "date": "2026-12-21",
-    "scope": "S03 only; versioned WebP URL; S01 and S02 v002 retained; unchanged story, UI and save",
+    "scope": "S04 only; versioned WebP URL; S01–S03 v002 retained; unchanged story, UI and save",
     "verification": "Local original, Drive metadata and Git blob match. Live Pages verification pending."
   }
 }

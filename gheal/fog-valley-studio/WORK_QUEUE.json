@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S04 首張坐姿取景插畫候選已完成，等待 Elea 審核；S05 暫不開始。",
+    "next": "S04 已正式定稿，S05 最後一張重製取景指令 ready。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -2812,7 +2812,7 @@
         "archived_final_candidate": 10
       },
       "held_review_candidates": 1,
-      "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained.",
+      "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata.",
       "inventory": "ASSET_INVENTORY_20261220.md"
     },
     "s15_final_art": {
@@ -3410,7 +3410,7 @@
     "next": "Elea playtest; review reading-panel placement, scene switches, player atlas update; audio integration separate",
     "latest_revision": {
       "date": "2026-12-21",
-      "scope": "S03 only; versioned WebP URL; S01 and S02 v002 retained; unchanged story, UI and save",
+      "scope": "S04 only; versioned WebP URL; S01–S03 v002 retained; unchanged story, UI and save",
       "verification": "Local original, Drive metadata and Git blob match. Live Pages verification pending."
     }
   },
@@ -3861,14 +3861,15 @@
       "S04",
       "S05"
     ],
-    "status": "S01_S02_S03_replaced_S04_ready",
+    "status": "S01_S02_S03_S04_replaced_S05_ready",
     "preserve": "Original illustrations, historical camera records, current V6 and release classifications unchanged until replacement is approved.",
     "completed": [
       "S01",
       "S02",
-      "S03"
+      "S03",
+      "S04"
     ],
-    "next": "S04"
+    "next": "S05"
   },
   "art03d_s02_retake": {
     "task_id": "ART-03D-S02-RETAKE",
@@ -4371,7 +4372,7 @@
   "art03d_s04_retake": {
     "task_id": "ART-03D-S04-RETAKE",
     "scene": "S04｜守衛室",
-    "status": "awaiting_Elea_visual_review",
+    "status": "approved_final_archived_v6_replaced",
     "owner": "Elea director / Codex",
     "story_node": "guardroom",
     "shared_nodes": [
@@ -4388,7 +4389,7 @@
       "scope": "Trial illustration authorized by Elea selected camera and seated guard direction; final art approval pending",
       "verbatim": "取好了，請將首位改畫成坐姿，坐在椅子上，看著銅鉤\n先試試這個角度"
     },
-    "stop": "Await Elea art review; no final archive, deployment or S05.",
+    "stop": "S04 已經 Elea 核准、歸檔並替換 V6.0；S05 指令 ready。",
     "updated_date": "2026-12-21",
     "local_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-director-town-v002-v001.blend",
     "workfile_sha256": "8c1f9eb9de51d3559a74f46d646d62590bd9142c04b7014994e8012ad156aa43",
@@ -4426,7 +4427,7 @@
       "excluded_s14": "Allen and wine props not in active S04",
       "camera_viewfinder": "reopened GUI left ORTHO/right CAMERA, camera load, move, lens, align tested, 1920x1080 technical renders"
     },
-    "cloud_status": "Local trial candidate pending approval",
+    "cloud_status": "approved WebP archived, local camera package not independently verified",
     "current_preview": {
       "local_folder": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001",
       "staging_sha256": "30f243a580557c1ffa5d2f0f4d98f6ca3818eb5dc6e572b5121180ff6544211d",
@@ -4448,6 +4449,84 @@
       "md5": "70b01939c682949a2344855540779cf4",
       "status": "awaiting_Elea_visual_review",
       "notes": "Five hooks, keys 1/3/4, no flame; small table-prop positional difference from clay; official map partly visible."
+    },
+    "final_asset": {
+      "id": "S04",
+      "title": "守衛室",
+      "status": "approved_final",
+      "version": "v002",
+      "drive_id": "1GXKRWQ-KtmAwzi-_wfeG3qG5ieKzntrH",
+      "filename": "EP01-S04-retake-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1GXKRWQ-KtmAwzi-_wfeG3qG5ieKzntrH/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex reports S04 preview v001 staging",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-director-town-v002-v001.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001/scene.json",
+        "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001/staging.blend",
+        "status": "Codex recorded Elea camera and seated guard; supplied WebP not independently compared with camera or candidate PNG."
+      },
+      "approval_basis": "Elea「S04 歸檔存入，替換準備 S05」2026-12-21 following GPT visual review",
+      "game_integration": "V6.0 preview mapped guardroom, guard_inspect, guard_report and initial stages of guard_eli / guard_help; subsequent S05 stages unchanged",
+      "release_allowed": true,
+      "sha256": "d7cb8e4db8dddaebee7d1a0ab20d149deb25aa32cc472bc683b999caca3cc271",
+      "md5": "9b19d8837103b20ca6be9cbfbb8f62be",
+      "bytes": 181032,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "story_section": "二｜守衛室",
+      "node_mapping": [
+        "guardroom",
+        "guard_inspect",
+        "guard_report",
+        "guard_eli",
+        "guard_help"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S04-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S04",
+          "title": "守衛室",
+          "status": "approved_final",
+          "drive_id": "1T7hXGT_ebPOCjEJryuXU1TqcNpWjve2r",
+          "filename": "EP01-S04-守衛室.png",
+          "drive_url": "https://drive.google.com/file/d/1T7hXGT_ebPOCjEJryuXU1TqcNpWjve2r/view",
+          "model_version": null,
+          "camera_record": null,
+          "approval_basis": "Existing final folder classification; original approval record not reverified",
+          "game_integration": "unverified",
+          "release_allowed": true,
+          "sha256": "a5cb28118a09c292e1736be79fc5c65d43c5c9c9e3fd444f33d344fbd4dacf15",
+          "md5": "d5ce9fd3be198c44f58dd095f4e727df",
+          "bytes": 2351487,
+          "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+          "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+          "node_mapping": null,
+          "disposition": "historical; original Drive file and V6 initial Git asset preserved"
+        }
+      ]
     }
+  },
+  "art03d_s05_retake": {
+    "task_id": "ART-03D-S05-RETAKE",
+    "scene": "S05｜井邊的艾倫・井邊的手",
+    "status": "ready",
+    "owner": "Elea director / Codex",
+    "story_node": "well",
+    "shared_nodes": [
+      "guard_eli",
+      "guard_help",
+      "eli_hide",
+      "eli_together",
+      "eli_attack",
+      "eli_question",
+      "eli_after"
+    ],
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S05_RETAKE_20261221.md",
+    "scope": "新版城鎮東角水井獨立取景；分支前共同情境，艾倫右手泡水、守衛蹲下，等待 Elea 自由取景",
+    "director_approval": null,
+    "stop": "開啟 Blender 取景台，停止等待 Elea；不得先生成正式插畫或進其他工作。",
+    "updated_date": "2026-12-21"
   }
 }
