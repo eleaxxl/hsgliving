@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S04 守衛室導演環境已備妥，等待 Elea 自由取景；S05 暫不開始。",
+    "next": "S04 首張坐姿取景插畫候選已完成，等待 Elea 審核；S05 暫不開始。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -4371,7 +4371,7 @@
   "art03d_s04_retake": {
     "task_id": "ART-03D-S04-RETAKE",
     "scene": "S04｜守衛室",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "awaiting_Elea_visual_review",
     "owner": "Elea director / Codex",
     "story_node": "guardroom",
     "shared_nodes": [
@@ -4384,8 +4384,11 @@
     "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S04_RETAKE_20261221.md",
     "scope": "TOWN-02 v002 守衛室室內，火災當夜初始共同情境；與 S14 室內連續，禁止混入後期道具；等 Elea 自由取景",
-    "director_approval": null,
-    "stop": "等待 Elea 自由取景；未決定正式鏡位、未出插畫、未開始 S05",
+    "director_approval": {
+      "scope": "Trial illustration authorized by Elea selected camera and seated guard direction; final art approval pending",
+      "verbatim": "取好了，請將首位改畫成坐姿，坐在椅子上，看著銅鉤\n先試試這個角度"
+    },
+    "stop": "Await Elea art review; no final archive, deployment or S05.",
     "updated_date": "2026-12-21",
     "local_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-director-town-v002-v001.blend",
     "workfile_sha256": "8c1f9eb9de51d3559a74f46d646d62590bd9142c04b7014994e8012ad156aa43",
@@ -4423,6 +4426,28 @@
       "excluded_s14": "Allen and wine props not in active S04",
       "camera_viewfinder": "reopened GUI left ORTHO/right CAMERA, camera load, move, lens, align tested, 1920x1080 technical renders"
     },
-    "cloud_status": "local environment; approved shot/Drive pending Elea"
+    "cloud_status": "Local trial candidate pending approval",
+    "current_preview": {
+      "local_folder": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001",
+      "staging_sha256": "30f243a580557c1ffa5d2f0f4d98f6ca3818eb5dc6e572b5121180ff6544211d",
+      "clay_sha256": "13d1d1361ea2cd6c39872245cba4f4b01ffcfba1cf50c35c470812d59990a89f",
+      "camera_location": [
+        9.29,
+        27.84,
+        2.09
+      ],
+      "lens_mm": 18.01,
+      "camera_preserved": true,
+      "seated_guard": "Original bench at (9.38,30.3,.46), gaze bent second hook; feet grounded at .09",
+      "lamp": "unlit"
+    },
+    "illustration_candidate": {
+      "local_path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S04/S04-preview-v001/S04-illustration-candidate-v001.png",
+      "sha256": "16309479f31d54717ac5ecc0e844936e80e8a2e32829d6d6d2125d21a8a771df",
+      "bytes": 2847759,
+      "md5": "70b01939c682949a2344855540779cf4",
+      "status": "awaiting_Elea_visual_review",
+      "notes": "Five hooks, keys 1/3/4, no flame; small table-prop positional difference from clay; official map partly visible."
+    }
   }
 }
