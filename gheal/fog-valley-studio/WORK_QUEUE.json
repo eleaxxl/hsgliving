@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "Elea 指示 S01～S05 重製；先準備 S01，逐張導演核准，現行試玩版保留。",
+    "next": "S01 重製導演環境已備妥，等待 Elea 自由取景；S02～S05 暫不開工，現行試玩圖與歷史分類保留。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -3413,14 +3413,335 @@
     "task_id": "ART-03D-S01-RETAKE",
     "scene": "S01｜雨夜霧谷鎮",
     "owner": "Elea director / Codex",
-    "status": "ready",
+    "status": "awaiting_Elea_free_exploration",
     "story_node": "opening",
     "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
     "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
     "scope": "S01 only; pre-fire town; prepare independent director workfile, open GUI and stop before Elea chooses camera.",
     "director_approval": null,
-    "stop": "等待 Elea 自由取景；不進 S02、不生圖"
+    "stop": "Blender 4.5.17 已開啟左正交俯視及右即時取景。右側已存鏡位可選街道或略高探索起點並載入，人物預設隱藏。未核准鏡位、不生圖、不進 S02。",
+    "current_step": 3,
+    "updated_date": "2026-12-20",
+    "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/TOWN-02-v002-source-backup.blend",
+    "source_backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v001.blend",
+    "workfile_sha256": "ed8ff202cbf3283457ed3d46c3c2ad3e9827e87587af4fb835d382e6af652238",
+    "checks": {
+      "source": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+      "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/TOWN-02-v002-source-backup.blend",
+      "backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v001.blend",
+      "source_city_objects": 10748,
+      "all_world_transforms_equal": true,
+      "retained_source_objects": 10748,
+      "prior_scenes": 11,
+      "prior_cameras": 298,
+      "source_view_layer": "00_外觀_火前",
+      "prefire": {
+        "intact_objects_visible": 49,
+        "postfire_roof_objects_hidden": 10,
+        "later_narrative_objects_hidden": 781,
+        "crosslinked_later_proxies_hidden": [
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.body",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.head",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.left.lower",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.left.upper",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.leg0",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.leg1",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.right.lower",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.right.upper",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.thigh0",
+          "V2｜SET01.hall.B_議事廳_初段站位.mayor.thigh1",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.body",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.head",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.left.lower",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.left.upper",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.leg0",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.leg1",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.right.lower",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.right.upper",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.thigh0",
+          "V2｜SET01.hall.B_議事廳_散會站位.mayor.thigh1",
+          "V2｜SET01.mayor.door_light_seam",
+          "V2｜SET01.mayor.home_guard.body",
+          "V2｜SET01.mayor.home_guard.head",
+          "V2｜SET01.mayor.home_guard.left.lower",
+          "V2｜SET01.mayor.home_guard.left.upper",
+          "V2｜SET01.mayor.home_guard.leg0",
+          "V2｜SET01.mayor.home_guard.leg1",
+          "V2｜SET01.mayor.home_guard.right.lower",
+          "V2｜SET01.mayor.home_guard.right.upper",
+          "V2｜SET01.mayor.home_guard.thigh0",
+          "V2｜SET01.mayor.home_guard.thigh1",
+          "V2｜SET01.mayor.home_mayor.body",
+          "V2｜SET01.mayor.home_mayor.head",
+          "V2｜SET01.mayor.home_mayor.left.lower",
+          "V2｜SET01.mayor.home_mayor.left.upper",
+          "V2｜SET01.mayor.home_mayor.leg0",
+          "V2｜SET01.mayor.home_mayor.leg1",
+          "V2｜SET01.mayor.home_mayor.right.lower",
+          "V2｜SET01.mayor.home_mayor.right.upper",
+          "V2｜SET01.mayor.home_mayor.thigh0",
+          "V2｜SET01.mayor.home_mayor.thigh1"
+        ],
+        "permanent_mayor_interior_objects_retained": [
+          "V2｜SET01.mayor.hall_bench",
+          "V2｜SET01.mayor.inner_door",
+          "V2｜SET01.mayor.inner_partition",
+          "V2｜SET01.mayor.inner_partition.1"
+        ],
+        "roof_bounds": {
+          "V2｜core-v002_roof_west.001": [
+            [
+              -15.25,
+              -20.25,
+              4.5
+            ],
+            [
+              0.25,
+              -7.75,
+              7
+            ]
+          ],
+          "V2｜core-v002_roof_east_intact.001": [
+            [
+              -0.25,
+              -20.25,
+              4.5
+            ],
+            [
+              15.25,
+              -7.75,
+              7
+            ]
+          ],
+          "V2｜ART01_granary_continuous_intact.001": [
+            [
+              -15.241,
+              -20.25,
+              4.571
+            ],
+            [
+              15.241,
+              -7.75,
+              7.08
+            ]
+          ]
+        },
+        "key_restored_copy": 2
+      },
+      "landmarks": {
+        "V2｜core-v002_granary_floor.001": [
+          [
+            -15,
+            -20,
+            -0.03
+          ],
+          [
+            15,
+            -8,
+            0.09
+          ]
+        ],
+        "V2｜core-v002_grain_yard.001": [
+          [
+            -14,
+            -8,
+            -0.04
+          ],
+          [
+            14,
+            8,
+            0.08
+          ]
+        ],
+        "V2｜core-v002_well_curb.001": [
+          [
+            10.3,
+            5.3,
+            0
+          ],
+          [
+            11.7,
+            6.7,
+            0.9
+          ]
+        ],
+        "V2｜core-v002_guardroom_floor.001": [
+          [
+            7.25,
+            27.75,
+            -0.03
+          ],
+          [
+            10.75,
+            32.25,
+            0.09
+          ]
+        ],
+        "V2｜core-v002_council_hall_floor.001": [
+          [
+            -16,
+            15,
+            -0.03
+          ],
+          [
+            -2,
+            37,
+            0.09
+          ]
+        ],
+        "V2｜core-v002_bell_tower_shaft.001": [
+          [
+            -11.5,
+            37.5,
+            0
+          ],
+          [
+            -6.5,
+            42.5,
+            12
+          ]
+        ],
+        "V2｜core-v002_clinic_floor.001": [
+          [
+            8,
+            46,
+            -0.03
+          ],
+          [
+            18,
+            56,
+            0.09
+          ]
+        ]
+      },
+      "actors": [
+        {
+          "name": "人物01｜守衛（步行備用）",
+          "height": 1.76,
+          "initial_hidden": true,
+          "foot_contacts": [
+            [
+              "人物01｜守衛（步行備用）｜右鞋",
+              -0.11,
+              -0.11
+            ],
+            [
+              "人物01｜守衛（步行備用）｜左鞋",
+              -0.11,
+              -0.11
+            ]
+          ],
+          "independent_transform_test": true
+        },
+        {
+          "name": "人物01｜守衛（站姿備用）",
+          "height": 1.76,
+          "initial_hidden": true,
+          "foot_contacts": [
+            [
+              "人物01｜守衛（站姿備用）｜右鞋",
+              -0.11,
+              -0.11
+            ],
+            [
+              "人物01｜守衛（站姿備用）｜左鞋",
+              -0.11,
+              -0.11
+            ]
+          ],
+          "independent_transform_test": true
+        },
+        {
+          "name": "人物02｜鎮民甲（步行備用）",
+          "height": 1.68,
+          "initial_hidden": true,
+          "foot_contacts": [
+            [
+              "人物02｜鎮民甲（步行備用）｜右鞋",
+              0.034,
+              0.034
+            ],
+            [
+              "人物02｜鎮民甲（步行備用）｜左鞋",
+              0.034,
+              0.034
+            ]
+          ],
+          "independent_transform_test": true
+        },
+        {
+          "name": "人物03｜鎮民乙（站姿備用）",
+          "height": 1.68,
+          "initial_hidden": true,
+          "foot_contacts": [
+            [
+              "人物03｜鎮民乙（站姿備用）｜右鞋",
+              0.034,
+              0.034
+            ],
+            [
+              "人物03｜鎮民乙（站姿備用）｜左鞋",
+              0.034,
+              0.034
+            ]
+          ],
+          "independent_transform_test": true
+        }
+      ],
+      "cameras": [
+        {
+          "name": "S01｜街道行人探索起點",
+          "location": [
+            -21,
+            12.5,
+            1.649999976158142
+          ],
+          "lens": 28,
+          "initial_only": true
+        },
+        {
+          "name": "S01｜略高城鎮探索起點",
+          "location": [
+            -28,
+            -39,
+            22
+          ],
+          "lens": 30,
+          "initial_only": true
+        }
+      ],
+      "resolution": [
+        1920,
+        1080
+      ],
+      "director_approval": false,
+      "technical_only": true,
+      "viewfinder": "0.1.1",
+      "camera_load_move_lens_alignment_verified": true,
+      "technical_views": [
+        "street-level-technical.png",
+        "elevated-town-technical.png"
+      ],
+      "active_camera": "S01｜街道行人探索起點",
+      "workfile_sha256": "ed8ff202cbf3283457ed3d46c3c2ad3e9827e87587af4fb835d382e6af652238",
+      "source_sha256_after": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "reopened": true,
+      "gui_verified": true,
+      "saved_scenes": 12,
+      "saved_cameras": 300,
+      "postfire_visible_after_reopen": 0,
+      "prefire_visible_after_reopen": 49,
+      "optional_actors_visible_after_reopen": 0,
+      "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/v001-environment-check/environment-check.json",
+      "opening_v51_blob": "d9278b6cbde2e4c49c92aa9e2cd92912b59fa243",
+      "opening_v6_blob": "34bd65935dabe94ec6abe5de20c66016fd07ada5",
+      "limits": "Original model geometry and the two initially provisional cameras retained. Fire-related cross-linked figures/light seam hidden in S01 only; 4 permanent mayor interior parts kept. The V002 clinic floor actual bounds are recorded as-is, not changed to old dimensions."
+    },
+    "cloud_status": "no_approved_shot; local staging and technical checks only"
   },
   "early_illustration_retake": {
     "date": "2026-12-20",
