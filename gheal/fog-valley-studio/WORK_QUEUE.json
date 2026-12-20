@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S01 重製定稿及 V6.0 替換；S02 取景準備 ready，S03～S05 待指示。",
+    "next": "S02 火場重製導演環境已備妥，等待 Elea 自由取景；S03～S05 暫不開始。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -3871,7 +3871,7 @@
   "art03d_s02_retake": {
     "task_id": "ART-03D-S02-RETAKE",
     "scene": "S02｜糧倉失火・火光裡的鑰匙",
-    "status": "ready",
+    "status": "awaiting_Elea_free_exploration",
     "owner": "Elea director / Codex",
     "story_node": "fire",
     "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
@@ -3879,6 +3879,296 @@
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S02_RETAKE_20261220.md",
     "scope": "獨立火場導演環境、保留新版城鎮，等待 Elea 親自取景",
     "director_approval": null,
-    "stop": "完成環境準備即停止，未授權繪圖、S03 或替換 V6"
+    "stop": "Blender 已開啟 Viewfinder 0.1.1 左俯視、右即時相機，兩探索起點可載入。等待 Elea 取景；不生圖、S03 或替換 V6。",
+    "current_step": 3,
+    "updated_date": "2026-12-20",
+    "shared_nodes": [
+      "fire_plain",
+      "fire_fight",
+      "fire_rescue",
+      "fire_silence"
+    ],
+    "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/TOWN-02-v002-source-backup.blend",
+    "source_backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-director-town-v002-v001.blend",
+    "workfile_sha256": "5e3af54f3128df2cd6f81bc9496eb37f2add6e1353d743cd532dd61c6f9e6fe8",
+    "checks": {
+      "source": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+      "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/TOWN-02-v002-source-backup.blend",
+      "backup_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-director-town-v002-v001.blend",
+      "source_city_objects": 10748,
+      "original_scenes": 11,
+      "original_cameras": 298,
+      "retained_source_objects": 10643,
+      "local_scene_overrides": {
+        "tower_correction_copies": 105,
+        "roof_original_polygons_preserved": 9240,
+        "fire_east_location_marker": true,
+        "charred_original_parts": "7 original timbers linked with source transforms; no source edits",
+        "later_narrative_crosslinked_hidden": 41,
+        "post_fire_supports_hidden": 3,
+        "roof_status": "intact silhouette, east counting-room side identified by non-rendering marker; no arbitrary collapse or new focus of fire; charred original rafters/eave linked into independent scene collection; no late supports",
+        "door_hinges": {
+          "main_w": [
+            -6.5,
+            -7.980000019073486,
+            0
+          ],
+          "main_e": [
+            -3.5,
+            -7.980000019073486,
+            0
+          ],
+          "side": [
+            12.470000267028809,
+            -20.15999984741211,
+            0.07999999821186066
+          ]
+        },
+        "main_planks_reused": 14,
+        "side_leaf": "local movable proxy at measured source jamb, open 95 degrees"
+      },
+      "actors": [
+        {
+          "root": "人物01｜守衛",
+          "height": 1.76,
+          "position": [
+            1,
+            2.0999999046325684,
+            0.07999993860721588
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物02｜鎮長",
+          "height": 1.78,
+          "position": [
+            1,
+            -0.6000000238418579,
+            0.07999993860721588
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物03｜老倉丁",
+          "height": 1.66,
+          "position": [
+            2.1500000953674316,
+            -1.649999976158142,
+            0.08000005781650543
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物04｜婦人",
+          "height": 1.62,
+          "position": [
+            -0.6499999761581421,
+            1.850000023841858,
+            0.07999993860721588
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物05｜傳水隊",
+          "height": 1.62,
+          "position": [
+            9.800000190734863,
+            4.699999809265137,
+            0.08000005781650543
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物06｜傳水隊",
+          "height": 1.6600000000000001,
+          "position": [
+            8.699999809265137,
+            3.299999952316284,
+            0.07999999821186066
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物07｜傳水隊",
+          "height": 1.7000000000000002,
+          "position": [
+            7.349999904632568,
+            2.1500000953674316,
+            0.0799998790025711
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物08｜傳水隊",
+          "height": 1.62,
+          "position": [
+            6,
+            0.949999988079071,
+            0.0799998790025711
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物09｜傳水隊",
+          "height": 1.6600000000000001,
+          "position": [
+            4.699999809265137,
+            -0.4000000059604645,
+            0.0799998790025711
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物10｜傳水隊",
+          "height": 1.7000000000000002,
+          "position": [
+            3.6500000953674316,
+            -1.5,
+            0.07999993860721588
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物11｜傳水隊",
+          "height": 1.62,
+          "position": [
+            1.899999976158142,
+            -3,
+            0.0799998790025711
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物12｜傳水隊",
+          "height": 1.6600000000000001,
+          "position": [
+            0.10000000149011612,
+            -4.150000095367432,
+            0.07999993860721588
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物13｜傳水隊",
+          "height": 1.7000000000000002,
+          "position": [
+            -2,
+            -5.25,
+            0.07999993860721588
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物14｜傳水隊",
+          "height": 1.62,
+          "position": [
+            -4.5,
+            -6.699999809265137,
+            0.07999993860721588
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物15｜圍觀鎮民",
+          "height": 1.6600000000000001,
+          "position": [
+            -2.0999999046325684,
+            4.900000095367432,
+            0.07999993860721588
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物16｜圍觀鎮民",
+          "height": 1.7000000000000002,
+          "position": [
+            -2.4000000953674316,
+            1.100000023841858,
+            0.0799998790025711
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物17｜圍觀鎮民",
+          "height": 1.62,
+          "position": [
+            2.799999952316284,
+            5.150000095367432,
+            0.08000005781650543
+          ],
+          "shoes_at_road_level": true
+        },
+        {
+          "root": "人物18｜圍觀鎮民",
+          "height": 1.6600000000000001,
+          "position": [
+            5.400000095367432,
+            5.449999809265137,
+            0.08000005781650543
+          ],
+          "shoes_at_road_level": true
+        }
+      ],
+      "bucket_count": 11,
+      "key": "right hand attached to mayor, independent root, two-hole bow, shaft & missing corner tooth",
+      "branch_specific_events_hidden": true,
+      "cameras": [
+        {
+          "name": "S02｜共同情境中景探索起點",
+          "location": [
+            -3.4000000953674316,
+            3.799999952316284,
+            1.7000000476837158
+          ],
+          "lens": 32,
+          "initial_only": true
+        },
+        {
+          "name": "S02｜火場廣角探索起點",
+          "location": [
+            3,
+            13,
+            6
+          ],
+          "lens": 22,
+          "initial_only": true
+        }
+      ],
+      "resolution": [
+        1920,
+        1080
+      ],
+      "director_approval": false,
+      "technical_only": true,
+      "source_unchanged_world_transforms_verified": true,
+      "viewfinder": "0.1.1",
+      "camera_load_move_lens_align_verified": true,
+      "technical_views": [
+        "fire-accusation-technical.png",
+        "fire-yard-technical.png",
+        "side-door-technical.png"
+      ],
+      "active_camera": "S02｜共同情境中景探索起點",
+      "actual_intact_roof_visible": 49,
+      "actual_charred_members_visible": 7,
+      "actual_postfire_supports_visible": 0,
+      "recovery": "Blender encountered crash during batch/S02 roof proxy construction; restored and used original roof geometry, existing S01 correction collection, linked original charred members. Staged checkpoints preserved.",
+      "workfile_sha256": "5e3af54f3128df2cd6f81bc9496eb37f2add6e1353d743cd532dd61c6f9e6fe8",
+      "source_sha256_after": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+      "s01_sha256_before_after": "3179c7c3860ad6658a362afe094a03f85bcc68def9db97fd7e10f8b4f66baadc",
+      "reopened": true,
+      "gui_verified": true,
+      "saved_scenes": 12,
+      "saved_cameras": 300,
+      "actors_visible_after_reopen": 18,
+      "actual_key_parent": "人物02｜鎮長｜右手",
+      "evidence": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/v001-environment-check/environment-check.json",
+      "v6_blob": "51c1f2b8ce3c9d633ace9f8cb0289707586b3a8e",
+      "limits": "No separate canonical active-fire roof mesh exists in source; reused complete intact roof with 7 original eastern charred timbers, 3 later supports hidden, east location marked for painter. Actual damage extent provisional. Existing S02 common moment only."
+    },
+    "cloud_status": "local workfile and technical diagnostics only; no approved shot"
   }
 }
