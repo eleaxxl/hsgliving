@@ -1,3 +1,7 @@
+## 2026-12-21｜S03 正式定稿及替換 V6.0
+
+[EP01-S03-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1mfy196Tby1ShqR6YD5oY1k5RllsF9EdZ/view?usp=drivesdk)，284012 bytes，原檔與 Drive 雜湊一致；新圖正式定稿、S03 原候選移入版本歷史，仍原位保留。現行正式清冊 20 張（10 定稿，10 候選；9 張本階段明確核准、1 張沿用早期分類），尚有 S05 暫保留，H06 省略試玩。S01–S03 已重製，S04 指令 ready；S05 待指示。
+
 ## 2026-12-21｜S02 新版定稿與 V6.0 替換
 
 [EP01-S02-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1yMbCv0hzoZNGQg-1eLFGWaAt4Zaw8niL/view?usp=drivesdk)，262644 bytes，SHA256 / MD5 與原檔一致；新版已登錄正式清冊，取代 V6 S02，舊圖原位留存。場景數仍 19（9 定稿，10 候選；8 張本階段明確核准、1 張沿用早期分類）。S01、S02 已重製；S03 取景指令 ready；S04/S05 待指示。

@@ -446,25 +446,61 @@
       "version": "v001",
       "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
       "checksum_source": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
+    },
+    {
+      "id": "S03",
+      "title": "屋簷下的鎮長",
+      "status": "approved_final",
+      "version": "v002",
+      "drive_id": "1mfy196Tby1ShqR6YD5oY1k5RllsF9EdZ",
+      "filename": "EP01-S03-retake-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1mfy196Tby1ShqR6YD5oY1k5RllsF9EdZ/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex reports S03 preview v001 staging",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-director-town-v002-v001.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001/scene.json",
+        "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001/staging.blend",
+        "status": "Codex recorded Elea camera; supplied WebP not independently compared with camera or candidate PNG."
+      },
+      "approval_basis": "Elea「歸檔 存入 替換 準備 S04 codex 指令」2026-12-21 after GPT visual review of S03(1).webp",
+      "game_integration": "V6.0 preview mapped mayor and four shared branches",
+      "release_allowed": true,
+      "sha256": "a101ff7e902ffce985cee1c932f25470805152b0b6448302bc6663621721dfa6",
+      "md5": "9f9f93fcbc1d07a26f7cdc20f4cc00aa",
+      "bytes": 284012,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "story_section": "二｜屋簷下的鎮長",
+      "node_mapping": [
+        "mayor",
+        "mayor_public",
+        "mayor_private",
+        "mayor_inquiry",
+        "mayor_work"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S03-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S03",
+          "status": "candidate",
+          "title": "屋簷下",
+          "drive_id": "1ei7-TWTkgGh4t5JTAKdFlalvritbL0rU",
+          "filename": "ART-02-S03-illustration-v001.png",
+          "drive_url": "https://drive.google.com/file/d/1ei7-TWTkgGh4t5JTAKdFlalvritbL0rU/view?usp=drivesdk",
+          "drive_parent_id": "1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR",
+          "bytes": 2707537,
+          "md5": "cbec2cf62d0f9e4f73f25dea5858bd94",
+          "sha256": "0409d234c197a4c7c9918ed74b6400c2feb4bb5c6e9b9c11143ff9c9f2e8e125",
+          "approval_basis": "12/14 ART-02 暫保留，非正式核准；Drive 原候選已定位 2026-12-20",
+          "game_integration": "unverified",
+          "release_allowed": false,
+          "checksum_source": "Drive metadata; original bytes not independently rehashed",
+          "disposition": "historical candidate; original Drive file and V6 initial Git asset preserved, not retroactively approved"
+        }
+      ]
     }
   ],
   "pending": [
-    {
-      "id": "S03",
-      "status": "candidate",
-      "title": "屋簷下",
-      "drive_id": "1ei7-TWTkgGh4t5JTAKdFlalvritbL0rU",
-      "filename": "ART-02-S03-illustration-v001.png",
-      "drive_url": "https://drive.google.com/file/d/1ei7-TWTkgGh4t5JTAKdFlalvritbL0rU/view?usp=drivesdk",
-      "drive_parent_id": "1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR",
-      "bytes": 2707537,
-      "md5": "cbec2cf62d0f9e4f73f25dea5858bd94",
-      "sha256": "0409d234c197a4c7c9918ed74b6400c2feb4bb5c6e9b9c11143ff9c9f2e8e125",
-      "approval_basis": "12/14 ART-02 暫保留，非正式核准；Drive 原候選已定位 2026-12-20",
-      "game_integration": "unverified",
-      "release_allowed": false,
-      "checksum_source": "Drive metadata; original bytes not independently rehashed"
-    },
     {
       "id": "S05",
       "status": "candidate",
@@ -511,14 +547,14 @@
     "S12B"
   ],
   "audit": {
-    "date": "2026-12-20",
-    "archived_total": 19,
+    "date": "2026-12-21",
+    "archived_total": 20,
     "counts": {
-      "approved_final": 9,
+      "approved_final": 10,
       "archived_final_candidate": 10
     },
-    "held_review_candidates": 2,
-    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved.",
+    "held_review_candidates": 1,
+    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained.",
     "inventory": "ASSET_INVENTORY_20261220.md"
   },
   "historical_reference_notes": [
@@ -551,14 +587,15 @@
       "S05"
     ],
     "source_model": "TOWN-02 v002",
-    "status": "S01_S02_replaced_S03_ready",
+    "status": "S01_S02_S03_replaced_S04_ready",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
     "policy": "Old versions preserved. Replace each V6 image only on explicit approval.",
     "completed": [
       "S01",
-      "S02"
+      "S02",
+      "S03"
     ],
-    "next": "S03",
-    "next_instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S03_RETAKE_20261221.md"
+    "next": "S04",
+    "next_instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S04_RETAKE_20261221.md"
   }
 }

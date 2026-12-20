@@ -1,3 +1,11 @@
+## 2026-12-21｜S03 正式定稿、替換 V6.0；S04 準備
+
+Elea 指示「歸檔 存入 替換 準備 S04 codex 指令」。最新供圖 S03(1).webp 原樣歸檔 [EP01-S03-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1mfy196Tby1ShqR6YD5oY1k5RllsF9EdZ/view?usp=drivesdk)，284012 bytes、MD5 `9f9f93fcbc1d07a26f7cdc20f4cc00aa`、SHA256 `a101ff7e902ffce985cee1c932f25470805152b0b6448302bc6663621721dfa6` 與 Drive metadata 一致。視覺核准：屋簷私談、鎮長望火場、人物服裝連續，鑰匙造型略差異仍接受。Codex 記錄實際選鏡 v001，未獨立核對 WebP 與候選 PNG 或 Blender 相機。原 ART-02 候選和 V6 舊 WebP 原樣保留，不追認舊候選。V6 僅將 S03 主節及四分支改指 `S03-v002.webp`；S01/S02 新圖，其他場景、正文與 UI／存檔不變。清冊 20 張（10 定稿分類、10 歸檔候選），S05 仍是暫保留；H06 暫不加圖。
+
+下一輪 [S04 Codex 指令](fog-valley-studio/CODEX_ART03D_S04_RETAKE_20261221.md)：附 V6 主節與分支原文、既有 S14 室內實際模型、五鉤三匙、第二空且歪、初始熄燈、冷湯記錄簿、泥地腳印和正式巡查圖。只準備導演環境並開啟 Blender 後等待 Elea，不先繪圖或進 S05。備份分支 backup/fog-valley-pre-s03-v6-replace-20261221。Pages 上線驗證待查。
+
+---
+
 ## 2026-12-21｜S03 重製・Elea 選鏡及第一張候選
 
 Elea 指示「取好了」，擷取當前實際相機位置 (-16.58,1.69,1.25)、焦距 21.57mm，保留 18 位人物及道具位置，原地面、通路座標核對一致。1920×1080 灰模、staging.blend、scene.json 及雜湊清單保存於 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001`。原工作檔未覆寫。Elea 看灰模後指示「開始」，製作 B 風格水彩候選，雨夜屋簷下守衛與持缺角鑰匙的鎮長私談，遠處糧倉及救火鎮民。繪畫詮釋使鎮長下緣略有裁切，低垂的鑰匙可見，仍待 Elea 視覺審核。

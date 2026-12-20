@@ -2739,11 +2739,11 @@
     "policy": "gheal/fog-valley-studio/ILLUSTRATION_MANAGEMENT.md",
     "owner": "GPT archive; Elea approval; Codex implementation; Claude narrative mapping",
     "counts": {
-      "approved_final": 9,
+      "approved_final": 10,
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S03 新構圖候選已完成，等待 Elea 審核，S04 暫不開始。",
+    "next": "S03 已正式定稿，S04 取景指令 ready；S05 待指示。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -2805,14 +2805,14 @@
       "checksum_source": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
     },
     "inventory_audit": {
-      "date": "2026-12-20",
-      "archived_total": 19,
+      "date": "2026-12-21",
+      "archived_total": 20,
       "counts": {
-        "approved_final": 9,
+        "approved_final": 10,
         "archived_final_candidate": 10
       },
-      "held_review_candidates": 2,
-      "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved.",
+      "held_review_candidates": 1,
+      "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained.",
       "inventory": "ASSET_INVENTORY_20261220.md"
     },
     "s15_final_art": {
@@ -3410,7 +3410,7 @@
     "next": "Elea playtest; review reading-panel placement, scene switches, player atlas update; audio integration separate",
     "latest_revision": {
       "date": "2026-12-21",
-      "scope": "S02 only; versioned WebP URL, unchanged scene/key/save; S01 v002 retained",
+      "scope": "S03 only; versioned WebP URL; S01 and S02 v002 retained; unchanged story, UI and save",
       "verification": "Local original, Drive metadata and Git blob match. Live Pages verification pending."
     }
   },
@@ -3861,13 +3861,14 @@
       "S04",
       "S05"
     ],
-    "status": "S01_S02_replaced_S03_ready",
+    "status": "S01_S02_S03_replaced_S04_ready",
     "preserve": "Original illustrations, historical camera records, current V6 and release classifications unchanged until replacement is approved.",
     "completed": [
       "S01",
-      "S02"
+      "S02",
+      "S03"
     ],
-    "next": "S03"
+    "next": "S04"
   },
   "art03d_s02_retake": {
     "task_id": "ART-03D-S02-RETAKE",
@@ -4252,7 +4253,7 @@
   "art03d_s03_retake": {
     "task_id": "ART-03D-S03-RETAKE",
     "scene": "S03｜屋簷下的鎮長",
-    "status": "awaiting_Elea_visual_review",
+    "status": "approved_final_archived_v6_replaced",
     "owner": "Elea director / Codex",
     "story_node": "mayor",
     "shared_nodes": [
@@ -4269,7 +4270,7 @@
       "composition_authorization": "開始",
       "scope": "First illustration candidate based on displayed Elea actual S03 camera; final art approval pending"
     },
-    "stop": "Await Elea visual review; no final archive or deployment; no S04.",
+    "stop": "S03 已經 Elea 核准、歸檔並替換 V6.0；S04 指令 ready。",
     "updated_date": "2026-12-21",
     "current_step": 6,
     "local_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-director-town-v002-v001.blend",
@@ -4293,7 +4294,7 @@
       "viewfinder": "Reopened actual Blender; left ORTHO, right CAMERA and editable lens, 1920x1080 Workbench rendered twice",
       "fire_stage": "Active S02 fire stage: roof silhouette and original charred timber; no added special effects or speculative collapse"
     },
-    "cloud_status": "local candidate pending final approval",
+    "cloud_status": "approved WebP archived, local camera package not independently verified",
     "current_preview": {
       "local_folder": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001",
       "staging_sha256": "e9933142246357baea7f46a74affaf1d83f29e272df01939e814812bb35b0b4e",
@@ -4313,6 +4314,78 @@
       "md5": "254d613ee60b9d8cc7c1bbfc0dccedaf",
       "status": "awaiting_Elea_visual_review",
       "notes": "Classical B watercolor; slightly different lower crop of mayor; lowered key visible; no claim of pixel-identical composition."
+    },
+    "final_asset": {
+      "id": "S03",
+      "title": "屋簷下的鎮長",
+      "status": "approved_final",
+      "version": "v002",
+      "drive_id": "1mfy196Tby1ShqR6YD5oY1k5RllsF9EdZ",
+      "filename": "EP01-S03-retake-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1mfy196Tby1ShqR6YD5oY1k5RllsF9EdZ/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex reports S03 preview v001 staging",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-director-town-v002-v001.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001/scene.json",
+        "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001/staging.blend",
+        "status": "Codex recorded Elea camera; supplied WebP not independently compared with camera or candidate PNG."
+      },
+      "approval_basis": "Elea「歸檔 存入 替換 準備 S04 codex 指令」2026-12-21 after GPT visual review of S03(1).webp",
+      "game_integration": "V6.0 preview mapped mayor and four shared branches",
+      "release_allowed": true,
+      "sha256": "a101ff7e902ffce985cee1c932f25470805152b0b6448302bc6663621721dfa6",
+      "md5": "9f9f93fcbc1d07a26f7cdc20f4cc00aa",
+      "bytes": 284012,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "story_section": "二｜屋簷下的鎮長",
+      "node_mapping": [
+        "mayor",
+        "mayor_public",
+        "mayor_private",
+        "mayor_inquiry",
+        "mayor_work"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S03-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S03",
+          "status": "candidate",
+          "title": "屋簷下",
+          "drive_id": "1ei7-TWTkgGh4t5JTAKdFlalvritbL0rU",
+          "filename": "ART-02-S03-illustration-v001.png",
+          "drive_url": "https://drive.google.com/file/d/1ei7-TWTkgGh4t5JTAKdFlalvritbL0rU/view?usp=drivesdk",
+          "drive_parent_id": "1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR",
+          "bytes": 2707537,
+          "md5": "cbec2cf62d0f9e4f73f25dea5858bd94",
+          "sha256": "0409d234c197a4c7c9918ed74b6400c2feb4bb5c6e9b9c11143ff9c9f2e8e125",
+          "approval_basis": "12/14 ART-02 暫保留，非正式核准；Drive 原候選已定位 2026-12-20",
+          "game_integration": "unverified",
+          "release_allowed": false,
+          "checksum_source": "Drive metadata; original bytes not independently rehashed",
+          "disposition": "historical candidate; original Drive file and V6 initial Git asset preserved, not retroactively approved"
+        }
+      ]
     }
+  },
+  "art03d_s04_retake": {
+    "task_id": "ART-03D-S04-RETAKE",
+    "scene": "S04｜守衛室",
+    "status": "ready",
+    "owner": "Elea director / Codex",
+    "story_node": "guardroom",
+    "shared_nodes": [
+      "guard_inspect",
+      "guard_report",
+      "guard_eli",
+      "guard_help"
+    ],
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S04_RETAKE_20261221.md",
+    "scope": "TOWN-02 v002 守衛室室內，火災當夜初始共同情境；與 S14 室內連續，禁止混入後期道具；等 Elea 自由取景",
+    "director_approval": null,
+    "stop": "開啟 Blender 取景台，停止等待 Elea；不得先生成正式插畫或開始 S05。",
+    "updated_date": "2026-12-21"
   }
 }
