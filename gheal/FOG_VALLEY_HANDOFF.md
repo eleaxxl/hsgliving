@@ -1,3 +1,15 @@
+## 2026-12-20｜ART-03D S02 糧倉失火重製・導演環境已備妥
+
+依 Elea 授權，已讀最新 main 專用指令及 V6.0 fire 主節點和四個共用分支（fire_plain、fire_fight、fire_rescue、fire_silence），只準備分支前共同情境。
+
+- 新工作檔 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-director-town-v002-v001.blend`，SHA256 `5e3af54f3128df2cd6f81bc9496eb37f2add6e1353d743cd532dd61c6f9e6fe8`。TOWN-02 v002 原檔、備份及作業後 SHA256 均為 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`；S01 v003 工作檔雜湊前後一致。原 11 場景、298 歷史相機保留。新場景包含 10643 原城鎮物件及 105 個已驗證鐘樓飾件修正副本，原城市物件均留在歷史場景。
+- 現有模型只有完整與火後兩組屋頂，S02 使用完整屋頂輪廓及原東側焦黑木構 7 件，帳房側燃燒位置用不入鏡標記，3 件後期支撐柱與草棚隱藏。局部坍塌範圍無正式依據，未推定新的破壞或火點；火、白煙和夜雨待插畫處理。正門沿用 14 片歷史木板並分左右可開合，側門按原門框新增可開合灰模，已檢查開門狀態及原道路。
+- 四位主要角色：守衛（未受傷）、舉缺角鐵鑰匙的鎮長、駝背腰掛鑰匙的老倉丁、婦人；另 10 名傳水隊、4 名圍觀鎮民，合計 18 位。人物根物件、肢體、鑰匙、桶皆可單獨移動。婦人裂底空桶落地，手持版獨立備用隱藏；傳水桶各可操作，互斥分支未混入初始畫面。足底接觸、人物／道具獨立移動及門扇旋轉測試通過。
+- Blender 4.5.17 批次過程曾意外中止，分段恢復並保存檢查點後完成。已实际重開新檔，確認 Viewfinder 0.1.1 左正交俯視、右即時相機及 18 位人物；兩探索相機載入、移動、焦距、對齊、1920×1080 Workbench 已驗證。檢查資料 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/v001-environment-check/environment-check.json`，三張技術圖供核對，非正式取景。
+- 狀態：等待 Elea 自由取景。尚無核准鏡位、未上傳正式鏡位包、未生成插畫、未修改其他場景／地圖／正文／V6，未開始 S03。
+
+---
+
 ## 2026-12-20｜S01 重製正式定稿、替換 V6.0；S02 取景準備
 
 Elea 指示「S01 存入歸檔，並且替換到 V6.0 版，再給我 S02 Codex 指令」。依 GPT 視覺審核通過，原樣上傳 [EP01-S01-retake-final-v002-20261220.webp](https://drive.google.com/file/d/1ez-fpNEm8d79HBc1XuAgX5qdkwNbEkqg/view?usp=drivesdk) 至定稿圖，296654 bytes、MD5 `a7d39e10c5ca29c0be3d04dd6616d644`、SHA256 `0e9d30e393eeff335bf161914d6194500c5dca5fd6b917a51b757fbdd4f7ccb7` 逐項與 Drive metadata 一致。Codex 記錄 S01 v003 取景、行人及鐘樓修正；未獨立核對原相機或候選 PNG 與使用者 WebP 是否同一幀。舊圖、舊 Git 資產、主模型均保留。V6.0 改用 `S01-v002.webp`（版本化路徑防快取），只改開場圖資產讀取及預載入對應；正文、58節分支、存檔、其他20圖和 V5.1 原樣不動。清冊、盤點、佇列、試玩整合索引同步。Pages 上線驗證待查。
