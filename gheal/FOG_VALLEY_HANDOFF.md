@@ -1,3 +1,16 @@
+## 2026-12-21｜ART-03D S05 井邊的手・導演環境已備妥
+
+依 Elea 指令讀取 S05 專用文件及 V6.0 well 主節、四分支、井邊轉圖及共同節點原文。以 TOWN-02 v002／S03 已核實完整城鎮為基底，另存獨立 S05。
+
+- 工作檔 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S05/S05-director-town-v002-v001.blend`，SHA256 `bfb71ed395bbf196078c5b4a9367fa231a50b56541afb6c13f96083f25a88dd5`。TOWN-02 主檔、備份及作業後雜湊一致 `555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81`；S03、S04、S14 原工作檔雜湊不變。原 13 場景及 302 相機保留。
+- 既有井中心 (11,6) 與凍結圖吻合，模型內圈半徑 0.7m、外石圈約 0.823m（計畫 0.8m）；不移動井、井棚、轆轤或建築。燈籠沿原中心 (10.7,5,2.55) 補可獨立調整灰模，原井旁提桶可動。糧倉承接 S03 既有屋頂輪廓與東側焦黑構件；冒煙及雨夜留待插畫，不另猜坍塌範圍或加入後期支柱。
+- 艾倫與守衛均可獨立蹲姿、轉向與調肢體，雙足接地 z0.08；艾倫沿 S14 既有造型比例但去除後期繃帶，灰外套右袖口焦黑，右掌 z0.260..0.430 完整浸在水面 z0.435 下，木桶與漂浮焦布可獨立調整。兩位婦人、三位傷者及母子共七名背景人物與照護道具可調整，無醫師、鎮長或後段扛木頭。
+- 重新開啟 Blender 4.5.17／Viewfinder V0.1.1，左正交俯視、右即時攝影機，解除導航鎖。兩探索起點載入、焦距、移動、對齊測試及 3 張 1920×1080 技術灰模（雙人、群眾、右手水桶細部）通過。檢查資料 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S05/v001-environment-check/`。
+
+現停在 Elea 自由取景，未核准正式鏡位、未生成插畫或開始其他開發。
+
+---
+
 ## 2026-12-21｜S04 正式定稿、替換 V6.0；S05 準備
 
 Elea 指示「S04 歸檔存入，替換準備 S05」。S04.webp 原樣歸檔 [EP01-S04-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1GXKRWQ-KtmAwzi-_wfeG3qG5ieKzntrH/view?usp=drivesdk)，181032 bytes、MD5 `9b19d8837103b20ca6be9cbfbb8f62be`、SHA256 `d7cb8e4db8dddaebee7d1a0ab20d149deb25aa32cc472bc683b999caca3cc271` 與 Drive metadata 一致。視覺核准：五鉤三匙、第二及第五空鉤、泥腳印、冷湯、簿、熄燈，人物坐姿凝視；第二鉤扯歪程度略不明顯可接受。Codex 記錄實際選鏡及坐姿 v001，未獨立核對 WebP 與候選 PNG 或 Blender 矩陣。舊 PNG 及 V6 舊 WebP 原位保留。V6 僅將 S04 及相關節點 S04 階段改指 `S04-v002.webp`，S05 切換點、S01–S03 新圖、其他圖、正文、UI及存檔不變。正式清冊 20 張（10 定稿、10 候選）；10 張定稿均有本階段 Elea 明確核准，S05 暫保留、H06 省略試玩。
