@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S03 導演工作檔已備妥；等待 Elea 自由取景，S04 暫不開始。",
+    "next": "S03 新構圖候選已完成，等待 Elea 審核，S04 暫不開始。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -4252,7 +4252,7 @@
   "art03d_s03_retake": {
     "task_id": "ART-03D-S03-RETAKE",
     "scene": "S03｜屋簷下的鎮長",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "awaiting_Elea_visual_review",
     "owner": "Elea director / Codex",
     "story_node": "mayor",
     "shared_nodes": [
@@ -4265,10 +4265,13 @@
     "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S03_RETAKE_20261221.md",
     "scope": "新版城鎮西側屋簷獨立取景；先準備分支前共同情境，等 Elea 自由取景",
-    "director_approval": null,
-    "stop": "開啟 Blender 取景台，停止等待 Elea；不得自行出正式圖或開始 S04。",
+    "director_approval": {
+      "composition_authorization": "開始",
+      "scope": "First illustration candidate based on displayed Elea actual S03 camera; final art approval pending"
+    },
+    "stop": "Await Elea visual review; no final archive or deployment; no S04.",
     "updated_date": "2026-12-21",
-    "current_step": 3,
+    "current_step": 6,
     "local_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-director-town-v002-v001.blend",
     "workfile_sha256": "0a2afb163fd4fec00482416c0971d5522c9234ccf861aec95eda21f7b06aef1f",
     "local_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/TOWN-02-v002-source-backup.blend",
@@ -4290,6 +4293,26 @@
       "viewfinder": "Reopened actual Blender; left ORTHO, right CAMERA and editable lens, 1920x1080 Workbench rendered twice",
       "fire_stage": "Active S02 fire stage: roof silhouette and original charred timber; no added special effects or speculative collapse"
     },
-    "cloud_status": "local preparation; locked shot package/Drive pending director approval"
+    "cloud_status": "local candidate pending final approval",
+    "current_preview": {
+      "local_folder": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001",
+      "staging_sha256": "e9933142246357baea7f46a74affaf1d83f29e272df01939e814812bb35b0b4e",
+      "clay_sha256": "a782aeca6e571ef46e7c9f452062ee0f3bedb8aeb09c5e4c5203ed14a213d6ab",
+      "camera_location": [
+        -16.58,
+        1.69,
+        1.25
+      ],
+      "lens_mm": 21.57,
+      "actor_count": 18
+    },
+    "illustration_candidate": {
+      "local_path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-preview-v001/S03-illustration-candidate-v001.png",
+      "sha256": "27e62a24b60bd203b80e2769a08b712e54cc6e52d07a26851c1bda4104135c54",
+      "bytes": 3114701,
+      "md5": "254d613ee60b9d8cc7c1bbfc0dccedaf",
+      "status": "awaiting_Elea_visual_review",
+      "notes": "Classical B watercolor; slightly different lower crop of mayor; lowered key visible; no claim of pixel-identical composition."
+    }
   }
 }
