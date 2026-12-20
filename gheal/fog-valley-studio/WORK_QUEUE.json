@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S01 修正鐘樓後已繪製候選，等待 Elea 審核；S02～S05 暫不開工。",
+    "next": "S01 重製定稿及 V6.0 替換；S02 取景準備 ready，S03～S05 待指示。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -3407,20 +3407,25 @@
     "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
     "scope": "Elea approved 21 selected illustrations for preview only; all formal status and release flags unchanged; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
-    "next": "Elea playtest; review reading-panel placement, scene switches, player atlas update; audio integration separate"
+    "next": "Elea playtest; review reading-panel placement, scene switches, player atlas update; audio integration separate",
+    "latest_revision": {
+      "date": "2026-12-20",
+      "scope": "S01 only; versioned WebP URL, unchanged scene/key/save",
+      "verification": "Source, Drive metadata and Git blob match. Live Pages verification pending."
+    }
   },
   "art03d_s01_retake": {
     "task_id": "ART-03D-S01-RETAKE",
     "scene": "S01｜雨夜霧谷鎮",
     "owner": "Elea director / Codex",
-    "status": "illustration_candidate_awaiting_Elea_review",
+    "status": "illustration_final_archived_v6_integrated",
     "story_node": "opening",
     "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
     "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
     "scope": "S01 only; pre-fire town; prepare independent director workfile, open GUI and stop before Elea chooses camera.",
     "director_approval": null,
-    "stop": "Elea 新取景、增加4名普通行人及加強雨夜光影後已出第二候選，待美術審核；S02 不開始。",
+    "stop": "S01 已定稿歸檔及替換 V6.0；S02 指令 ready。",
     "current_step": 3,
     "updated_date": "2026-12-20",
     "source_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/TOWN-02-v002-source-backup.blend",
@@ -3794,6 +3799,56 @@
       "prefire": true,
       "final_approved": false,
       "cloud_status": "local candidate; not archived"
+    },
+    "final_art": {
+      "id": "S01",
+      "title": "雨夜霧谷鎮",
+      "status": "approved_final",
+      "version": "v002",
+      "drive_id": "1ez-fpNEm8d79HBc1XuAgX5qdkwNbEkqg",
+      "filename": "EP01-S01-retake-final-v002-20261220.webp",
+      "drive_url": "https://drive.google.com/file/d/1ez-fpNEm8d79HBc1XuAgX5qdkwNbEkqg/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex reports S01 v003 staging",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v003.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/scene.json",
+        "status": "Codex recorded; supplied WebP not independently compared with source camera or candidate PNG."
+      },
+      "approval_basis": "Elea「S01 存入歸檔，並且替換到 V6.0 版」2026-12-20 after GPT visual review",
+      "game_integration": "V6.0 preview mapped opening",
+      "release_allowed": true,
+      "sha256": "0e9d30e393eeff335bf161914d6194500c5dca5fd6b917a51b757fbdd4f7ccb7",
+      "md5": "a7d39e10c5ca29c0be3d04dd6616d644",
+      "bytes": 296654,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-20",
+      "story_section": "序章｜十一分鐘（火前）",
+      "node_mapping": [
+        "opening"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S01-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S01",
+          "title": "雨夜霧谷鎮",
+          "status": "approved_final",
+          "drive_id": "18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8",
+          "filename": "EP01-S01-雨夜霧谷鎮.png",
+          "drive_url": "https://drive.google.com/file/d/18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8/view",
+          "model_version": null,
+          "camera_record": null,
+          "approval_basis": "Existing final folder classification; original approval record not reverified",
+          "game_integration": "unverified",
+          "release_allowed": true,
+          "sha256": "3bfd3e6a0f114c1e9d0d345ab7b0427db98d8caafb6d02726c68a9b99f7e1705",
+          "md5": "110fe037720145565c2fbe3768398712",
+          "bytes": 2895805,
+          "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+          "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+          "node_mapping": null,
+          "disposition": "historical; original Drive file and V6 initial Git asset preserved"
+        }
+      ]
     }
   },
   "early_illustration_retake": {
@@ -3806,7 +3861,24 @@
       "S04",
       "S05"
     ],
-    "status": "S01_ready_only",
-    "preserve": "Original illustrations, historical camera records, current V6 and release classifications unchanged until replacement is approved."
+    "status": "S01_replaced_S02_ready",
+    "preserve": "Original illustrations, historical camera records, current V6 and release classifications unchanged until replacement is approved.",
+    "completed": [
+      "S01"
+    ],
+    "next": "S02"
+  },
+  "art03d_s02_retake": {
+    "task_id": "ART-03D-S02-RETAKE",
+    "scene": "S02｜糧倉失火・火光裡的鑰匙",
+    "status": "ready",
+    "owner": "Elea director / Codex",
+    "story_node": "fire",
+    "source_model": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/TOWN-02/fog-valley-town-v002.blend",
+    "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
+    "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S02_RETAKE_20261220.md",
+    "scope": "獨立火場導演環境、保留新版城鎮，等待 Elea 親自取景",
+    "director_approval": null,
+    "stop": "完成環境準備即停止，未授權繪圖、S03 或替換 V6"
   }
 }

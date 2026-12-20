@@ -52,8 +52,17 @@
     },
     {
       "id": "S01",
-      "path": "gheal/fog-valley/assets/ep01-v6/S01.webp",
-      "git_blob": "1a68cfca3d240b8db6cc1b5ddddb7597d2a4e856"
+      "path": "gheal/fog-valley/assets/ep01-v6/S01-v002.webp",
+      "git_blob": "a61f9716dd9f58b66eafd140ef2753f501e78291",
+      "version": "v002",
+      "original_sha256": "0e9d30e393eeff335bf161914d6194500c5dca5fd6b917a51b757fbdd4f7ccb7",
+      "previous_versions": [
+        {
+          "id": "S01",
+          "path": "gheal/fog-valley/assets/ep01-v6/S01.webp",
+          "git_blob": "1a68cfca3d240b8db6cc1b5ddddb7597d2a4e856"
+        }
+      ]
     },
     {
       "id": "S08N",
@@ -509,5 +518,10 @@
   "audio": "none",
   "save": "independent V6 localStorage; compatible FV3 codes",
   "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
-  "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas."
+  "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas.",
+  "latest_revision": {
+    "date": "2026-12-20",
+    "scope": "S01 only; versioned WebP URL, unchanged scene/key/save",
+    "verification": "Source, Drive metadata and Git blob match. Live Pages verification pending."
+  }
 }

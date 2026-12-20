@@ -1,3 +1,11 @@
+## 2026-12-20｜S01 重製正式定稿、替換 V6.0；S02 取景準備
+
+Elea 指示「S01 存入歸檔，並且替換到 V6.0 版，再給我 S02 Codex 指令」。依 GPT 視覺審核通過，原樣上傳 [EP01-S01-retake-final-v002-20261220.webp](https://drive.google.com/file/d/1ez-fpNEm8d79HBc1XuAgX5qdkwNbEkqg/view?usp=drivesdk) 至定稿圖，296654 bytes、MD5 `a7d39e10c5ca29c0be3d04dd6616d644`、SHA256 `0e9d30e393eeff335bf161914d6194500c5dca5fd6b917a51b757fbdd4f7ccb7` 逐項與 Drive metadata 一致。Codex 記錄 S01 v003 取景、行人及鐘樓修正；未獨立核對原相機或候選 PNG 與使用者 WebP 是否同一幀。舊圖、舊 Git 資產、主模型均保留。V6.0 改用 `S01-v002.webp`（版本化路徑防快取），只改開場圖資產讀取及預載入對應；正文、58節分支、存檔、其他20圖和 V5.1 原樣不動。清冊、盤點、佇列、試玩整合索引同步。Pages 上線驗證待查。
+
+下一輪只準備 S02： [Codex 指令](fog-valley-studio/CODEX_ART03D_S02_RETAKE_20261220.md)，依新版 TOWN-02 v002、火場正文及 S01 鐘樓修正紀錄；重點為鎮長持缺角鐵鑰匙質問守衛、雨夜救火背景。完成環境即停待 Elea 取景，不先繪圖或啟動 S03。備份分支 backup/fog-valley-pre-s01-v6-replace-20261220。
+
+---
+
 ## 2026-12-20｜S01 新取景・行人及雨夜光影候選
 
 Elea 重新選景並要求路上少量行人，繼而指示「增加對比，燈光要的效果要突出，這是雨夜，開始繪圖」。原鏡位 v002 保留；新鏡位以實際相機 12.01mm、位置約 (17.67,9.80,2.31) 擷取，四名獨立普通鎮民行走代理配置於石子路，確認鞋底與實際路面貼合，未改相機。火前完整屋頂及鐘樓修正沿用。工作檔 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v003.blend` SHA256 `3179c7c3860ad6658a362afe094a03f85bcc68def9db97fd7e10f8b4f66baadc`，灰模與相機資料 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/`。新 B 風格高對比雨夜插畫候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/S01-illustration-candidate-v002.png` SHA256 `d734b5bddd41ba557d11527a134263e8316981b3bab17051eb12c56f560f2c4c`。保留早期候選、未歸檔與發布，待 Elea 美術核准，尚未開始 S02。

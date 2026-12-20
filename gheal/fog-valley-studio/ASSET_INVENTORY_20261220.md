@@ -2,7 +2,11 @@
  
 本次盤點依 Elea「S14 請歸檔存入」及後續「S15 存入歸檔」更新。此檔為可讀盤點快照，**唯一正式插畫機讀索引仍為 [ILLUSTRATION_MANIFEST.json](ILLUSTRATION_MANIFEST.json)**；未核准的圖不因列入本目錄而定案。後續開工先讀最新 [FOG_VALLEY_HANDOFF.md](../FOG_VALLEY_HANDOFF.md)、[WORK_QUEUE.json](WORK_QUEUE.json) 及 [管理規範](ILLUSTRATION_MANAGEMENT.md)。
 
-## 1. 目前插畫
+## 2026-12-20｜S01 新版定稿與 V6.0 替換
+
+S01 v002 [EP01-S01-retake-final-v002-20261220.webp](https://drive.google.com/file/d/1ez-fpNEm8d79HBc1XuAgX5qdkwNbEkqg/view?usp=drivesdk)，296,654 bytes，原樣上傳並核對 Drive MD5/SHA256；已取代 V6 開場插畫，舊 PNG及舊遊戲 WebP 原位保留，場景數仍 19（9 張定稿、10 候選）；舊版成為歷史資產，定稿中 7 張具有本階段明確核准、2 張沿用早期分類。S02 開工準備指令已登記，S03～S05 待指示。
+
+## 1. 目前插畫（以下為 S15 盤點時的歷史快照）
 - 正式清冊：19 張。9 張定稿分類（其中 6 張具有本階段明確核准，3 張沿用原定稿分類、原批准紀錄待補）、10 張歸檔候選。
 - 另定位 S03/S05 兩張暫保留原候選，不列入上述 19 張；H06 選用未定。S15 清晨北門已定稿歸檔，第一集主要新插畫製作完成；後續總審定與整合待 Elea 指示。
 - 原圖共用入口：[場景圖集](https://drive.google.com/drive/folders/15ce_osS_D1zPrXU1aNPwhengd_lAGdi9)、[定稿圖](https://drive.google.com/drive/folders/1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy)、[候選暫存](https://drive.google.com/drive/folders/1RAY5GipSMTkP1vnFHZq1-4ORUajeSxWn)。

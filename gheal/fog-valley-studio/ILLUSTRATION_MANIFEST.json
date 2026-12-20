@@ -108,20 +108,51 @@
       "id": "S01",
       "title": "雨夜霧谷鎮",
       "status": "approved_final",
-      "drive_id": "18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8",
-      "filename": "EP01-S01-雨夜霧谷鎮.png",
-      "drive_url": "https://drive.google.com/file/d/18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8/view",
-      "model_version": null,
-      "camera_record": null,
-      "approval_basis": "Existing final folder classification; original approval record not reverified",
-      "game_integration": "unverified",
+      "version": "v002",
+      "drive_id": "1ez-fpNEm8d79HBc1XuAgX5qdkwNbEkqg",
+      "filename": "EP01-S01-retake-final-v002-20261220.webp",
+      "drive_url": "https://drive.google.com/file/d/1ez-fpNEm8d79HBc1XuAgX5qdkwNbEkqg/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex reports S01 v003 staging",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-director-town-v002-v003.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01/S01-preview-v003/scene.json",
+        "status": "Codex recorded; supplied WebP not independently compared with source camera or candidate PNG."
+      },
+      "approval_basis": "Elea「S01 存入歸檔，並且替換到 V6.0 版」2026-12-20 after GPT visual review",
+      "game_integration": "V6.0 preview mapped opening",
       "release_allowed": true,
-      "sha256": "3bfd3e6a0f114c1e9d0d345ab7b0427db98d8caafb6d02726c68a9b99f7e1705",
-      "md5": "110fe037720145565c2fbe3768398712",
-      "bytes": 2895805,
+      "sha256": "0e9d30e393eeff335bf161914d6194500c5dca5fd6b917a51b757fbdd4f7ccb7",
+      "md5": "a7d39e10c5ca29c0be3d04dd6616d644",
+      "bytes": 296654,
       "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
-      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
-      "node_mapping": null
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-20",
+      "story_section": "序章｜十一分鐘（火前）",
+      "node_mapping": [
+        "opening"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S01-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S01",
+          "title": "雨夜霧谷鎮",
+          "status": "approved_final",
+          "drive_id": "18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8",
+          "filename": "EP01-S01-雨夜霧谷鎮.png",
+          "drive_url": "https://drive.google.com/file/d/18BXQK3DpaWec-_VVQhnRD-FZaoGCJPe8/view",
+          "model_version": null,
+          "camera_record": null,
+          "approval_basis": "Existing final folder classification; original approval record not reverified",
+          "game_integration": "unverified",
+          "release_allowed": true,
+          "sha256": "3bfd3e6a0f114c1e9d0d345ab7b0427db98d8caafb6d02726c68a9b99f7e1705",
+          "md5": "110fe037720145565c2fbe3768398712",
+          "bytes": 2895805,
+          "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+          "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+          "node_mapping": null,
+          "disposition": "historical; original Drive file and V6 initial Git asset preserved"
+        }
+      ]
     },
     {
       "id": "S02",
@@ -484,8 +515,13 @@
       "S05"
     ],
     "source_model": "TOWN-02 v002",
-    "status": "S01_ready_only",
+    "status": "S01_replaced_S02_ready",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
-    "policy": "Existing originals and release classifications retained, current V6 unchanged. Replacement only after explicit approval."
+    "policy": "Old versions preserved. Replace each V6 image only on explicit approval.",
+    "completed": [
+      "S01"
+    ],
+    "next": "S02",
+    "next_instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S02_RETAKE_20261220.md"
   }
 }
