@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S02 新版候選已繪製，等待 Elea 審核，S03～S05 暫不開始。",
+    "next": "S03 導演工作檔已備妥；等待 Elea 自由取景，S04 暫不開始。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -4252,7 +4252,7 @@
   "art03d_s03_retake": {
     "task_id": "ART-03D-S03-RETAKE",
     "scene": "S03｜屋簷下的鎮長",
-    "status": "ready",
+    "status": "awaiting_Elea_free_exploration",
     "owner": "Elea director / Codex",
     "story_node": "mayor",
     "shared_nodes": [
@@ -4267,6 +4267,29 @@
     "scope": "新版城鎮西側屋簷獨立取景；先準備分支前共同情境，等 Elea 自由取景",
     "director_approval": null,
     "stop": "開啟 Blender 取景台，停止等待 Elea；不得自行出正式圖或開始 S04。",
-    "updated_date": "2026-12-21"
+    "updated_date": "2026-12-21",
+    "current_step": 3,
+    "local_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/S03-director-town-v002-v001.blend",
+    "workfile_sha256": "0a2afb163fd4fec00482416c0971d5522c9234ccf861aec95eda21f7b06aef1f",
+    "local_backup": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/TOWN-02-v002-source-backup.blend",
+    "source_stage": "ART-03D/S02/S02-preview-v002/staging.blend",
+    "source_stage_sha256": "1ccf6f73de46b97075e91ccd892a8cede1e8213aa3dac1ea3b985dd9e3662731",
+    "environment_check": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S03/v001-environment-check",
+    "checks": {
+      "original_model_backup_and_post_hash_equal": true,
+      "prior_S02_staging_hash_unchanged": true,
+      "scenes_preserved": 12,
+      "historical_cameras_preserved": 300,
+      "actors": 18,
+      "main_actors": 2,
+      "background_actors": 16,
+      "key": "Same damaged S02 key independently movable, parented to mayor's right hand",
+      "eaves": "Actual roof x=-17.5..-14, y=-5..5; differs from plan center (-12.5,0), 3×12. Existing geometry used and left unchanged.",
+      "feet": "Both main actors shoe base/ground z=0.028m",
+      "camera": "Two exploratory starting cameras; load, lens change, move, align pass; restored; camera navigation unlocked",
+      "viewfinder": "Reopened actual Blender; left ORTHO, right CAMERA and editable lens, 1920x1080 Workbench rendered twice",
+      "fire_stage": "Active S02 fire stage: roof silhouette and original charred timber; no added special effects or speculative collapse"
+    },
+    "cloud_status": "local preparation; locked shot package/Drive pending director approval"
   }
 }
