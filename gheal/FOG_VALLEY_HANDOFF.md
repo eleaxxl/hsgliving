@@ -1,3 +1,12 @@
+## 2026-12-20｜S02 重製・Elea 取景及第一張候選
+
+Elea 選定近景，實際相機位置約 (-4.8645,7.0328,1.6787)、91.67mm。取景時解除相機導航鎖，使預覽滾輪放大／縮小，焦距控制仍可作實際取景。擷取 v001 保留歷史；偵測地面及地標通路 12 誤移，依原 TOWN-02 v002 物件座標復原兩物件，保持鏡頭與 18 名人物配置，實際輸出 v002 灰模。Elea 指示「開始」，以實際近景試畫鎮長舉缺角鑰匙、守衛、老倉丁、婦人與救火群眾、火光與雨夜。
+
+- `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/clean-clay.png`、`staging.blend`、`scene.json` 保存實際取景與原座標復原紀錄。
+- 候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02/S02-preview-v002/S02-illustration-candidate-v001.png`，SHA256 `4ce437cc2594af812be495bcdbd82c0f35c9593a8f53fdc8e2c875da7e5b7c2a`。等待 Elea 美術審核，尚未歸檔、發布或開始 S03。
+
+---
+
 ## 2026-12-20｜ART-03D S02 糧倉失火重製・導演環境已備妥
 
 依 Elea 授權，已讀最新 main 專用指令及 V6.0 fire 主節點和四個共用分支（fire_plain、fire_fight、fire_rescue、fire_silence），只準備分支前共同情境。
