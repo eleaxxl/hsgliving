@@ -1,0 +1,83 @@
+{
+  "test_scope": "diagnostic copy only; actual Blender selection/transform operators and V0.1.1 callbacks; physical mouse/keyboard by user still pending",
+  "saved_panel_prior_pick": "V2｜側門｜鑰匙孔",
+  "saved_left_extras": false,
+  "saved_left_xray": false,
+  "click_before": "人物01｜守衛｜髮型・S02B",
+  "click_after": "人物01｜守衛・S02B",
+  "results": [
+    {
+      "actor": "人物01｜守衛・S02B",
+      "native_click": "人物01｜守衛・S02B",
+      "native_click_attempts": [
+        [
+          0,
+          "人物01｜守衛・S02B"
+        ]
+      ],
+      "native_translate": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "native_rotate_deg": -14.999997002318443,
+      "ground_z_unchanged": true,
+      "children_followed": true,
+      "other_actors_unchanged": true,
+      "held_key_followed": null,
+      "native_selection_prior_panel_pick": "人物01｜守衛・S02B",
+      "panel_delta_x": 0.19999980926513672,
+      "panel_delta_yaw_rad": 0.1699998378753662,
+      "restored": true
+    },
+    {
+      "actor": "人物02｜鎮長・S02B",
+      "native_click": "人物02｜鎮長・S02B",
+      "native_click_attempts": [
+        [
+          0,
+          "人物02｜鎮長・S02B"
+        ]
+      ],
+      "native_translate": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "native_rotate_deg": -14.999997002318443,
+      "ground_z_unchanged": true,
+      "children_followed": true,
+      "other_actors_unchanged": true,
+      "held_key_followed": true,
+      "native_selection_prior_panel_pick": "人物01｜守衛・S02B",
+      "panel_delta_x": 0.19999980926513672,
+      "panel_delta_yaw_rad": 0.16999995708465576,
+      "restored": true
+    },
+    {
+      "actor": "人物03｜老倉丁・S02B",
+      "native_click": "人物03｜老倉丁・S02B",
+      "native_click_attempts": [
+        [
+          0,
+          "人物03｜老倉丁・S02B"
+        ]
+      ],
+      "native_translate": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "native_rotate_deg": -14.999999563639381,
+      "ground_z_unchanged": true,
+      "children_followed": true,
+      "other_actors_unchanged": true,
+      "held_key_followed": null,
+      "native_selection_prior_panel_pick": "人物02｜鎮長・S02B",
+      "panel_delta_x": 0.19999980926513672,
+      "panel_delta_yaw_rad": 0.1700001060962677,
+      "restored": true
+    }
+  ],
+  "camera_unchanged": true
+}
