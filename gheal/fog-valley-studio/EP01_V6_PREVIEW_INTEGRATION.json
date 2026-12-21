@@ -3,7 +3,7 @@
   "date": "2026-12-20",
   "base": "c7e8a16104f1fa36e3cf0e000473850bebf93ce1",
   "html": "gheal/fog-valley-episode-1-v6-silent-preview.html",
-  "scope": "V6.0 silent playtest with 22 selected images (S01 intro screen plus 21 narrative images incl. S01B opening); 12 approved, 10 preview-only candidates; H06 omitted.",
+  "scope": "V6.0 silent playtest with 23 selected images (S01 intro screen plus 22 narrative images incl. S01B opening and S02B C fire_rescue); 13 approved, 10 preview-only candidates; H06 omitted.",
   "assets": [
     {
       "id": "H05",
@@ -53,6 +53,13 @@
           "git_blob": "a36f027f879b2de0389b5d8d2aeafed5b26b56f3"
         }
       ]
+    },
+    {
+      "id": "S02B",
+      "path": "gheal/fog-valley/assets/ep01-v6/S02B-v001.webp",
+      "git_blob": "c3c2b9f5b110c7219a90e9210ce6ed40c2c3e21a",
+      "version": "v001",
+      "original_sha256": "234398631cc09d106300e3425ad3c0b2713ae6f024b1aa23aa0941317804b9b2"
     },
     {
       "id": "S04",
@@ -358,7 +365,7 @@
     "fire_rescue": [
       [
         0,
-        "S02"
+        "S02B"
       ]
     ],
     "fire_silence": [
@@ -571,8 +578,8 @@
   "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas.",
   "latest_revision": {
     "date": "2026-12-21",
-    "scope": "Elea supplied corrected S09 v002; only artURL target updated, mill 0→6 S10 stage unchanged; other images, story, floating panel, save unchanged",
-    "verification": "Original WebP SHA256/MD5 match Drive metadata; JS syntax passed; Git blob committed; Pages visual pending."
+    "scope": "S02B v001 on entry to C fire_rescue; S02 A/B/D unchanged; 58 nodes, other artwork, layout, save unchanged",
+    "verification": "Original WebP SHA256/MD5 match Drive metadata, JS syntax and exact scene map / URL checks passed; live Pages visual pending."
   },
   "intro_screen_art": {
     "id": "S01",

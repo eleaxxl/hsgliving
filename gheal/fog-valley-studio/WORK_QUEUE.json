@@ -3456,13 +3456,13 @@
     "owner": "Elea / GPT",
     "path": "gheal/fog-valley-episode-1-v6-silent-preview.html",
     "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
-    "scope": "V6.0 silent playtest with 22 selected images (S01 intro screen plus 21 narrative images incl. S01B opening); 12 approved, 10 preview-only candidates; H06 omitted.",
+    "scope": "V6.0 silent playtest with 23 selected images (S01 intro screen plus 22 narrative images incl. S01B opening and S02B C fire_rescue); 13 approved, 10 preview-only candidates; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
     "next": "Elea complete V6.0 visual and branching playtest; audio separate and pending instruction",
     "latest_revision": {
       "date": "2026-12-21",
-      "scope": "Elea supplied corrected S09 v002; only artURL target updated, mill 0→6 S10 stage unchanged; other images, story, floating panel, save unchanged",
-      "verification": "Original WebP SHA256/MD5 match Drive metadata; JS syntax passed; Git blob committed; Pages visual pending."
+      "scope": "S02B v001 on entry to C fire_rescue; S02 A/B/D unchanged; 58 nodes, other artwork, layout, save unchanged",
+      "verification": "Original WebP SHA256/MD5 match Drive metadata, JS syntax and exact scene map / URL checks passed; live Pages visual pending."
     }
   },
   "art03d_s01_retake": {
@@ -4780,10 +4780,10 @@
   "art03d_s02b": {
     "task_id": "ART-03D-S02B",
     "owner": "Elea director / Antigravity technical staging / Codex illustration",
-    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "status": "approved_final_archived_v6_integrated",
     "updated_date": "2026-12-21",
     "story_node": "fire_rescue",
-    "story_paragraph_zero_based": 6,
+    "story_paragraph_zero_based": 0,
     "instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_ART03D_S02B_PILOT_20261221.md",
     "fix_instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_S02B_VIEWFINDER_FIX_20261221.md",
     "source_model": "TOWN-02 v002",
@@ -4822,12 +4822,13 @@
       "approved_preview_sha256": "6ba45c1dabb8e4a0fca7c4bf380c32e166a7e7b260b20f83fe43a9472159fd56",
       "comment_verbatim": "守衛要面向火災現場，呈奔跑姿態，鎮長在守衛背後看著他\n\n確認這個取景，加上上述註解即可",
       "final_composition_approved": true,
-      "final_illustration_approved": false,
+      "final_illustration_approved": true,
       "recorded_at": "2026-12-21T13:19:57.801438+00:00",
       "local_package": "ART-03D/S02B/ART-03D-S02B-v002-approved-package/",
-      "verification": "Codex independently checked all 10 manifest file names, bytes, MD5 and SHA256."
+      "verification": "Codex independently checked all 10 manifest file names, bytes, MD5 and SHA256.",
+      "final_illustration_approval": "Elea「當玩家選擇 C，出現這張圖／歸檔存入」2026-12-21 after GPT visual review"
     },
-    "stop": "Await Elea visual review of the S02B illustration candidate; Drive authorization remains pending. No deployment or next scene.",
+    "stop": "S02B final approved and V6 integrated; locked technical package remains local not_uploaded, no new scene without Elea instruction.",
     "prior_actual_gui": {
       "status": "blocked",
       "evidence": "Elea: 有建立場景，但沒有正確打開我們那個取景工具",
@@ -4868,8 +4869,43 @@
       "sha256": "47c6d210df251b86617717e0042a9a9c6d94ce3a949b20df82ded5b594c8b8f4",
       "md5": "a637991127f69b4efe180fb58b8d4e8b",
       "review_note": "候選插畫鎮長披風下緣超出畫框，供 Elea 審核。",
-      "status": "illustration_candidate_awaiting_Elea_visual_review",
+      "status": "historical_local_candidate_preserved",
       "cloud_status": "not_uploaded"
+    },
+    "previous_story_paragraph_zero_based": 6,
+    "final_asset": {
+      "id": "S02B",
+      "title": "火場中的招手・先去救火",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1gKWqnSQZKTMZEf97yLweYUn04f9F9qm-",
+      "filename": "EP01-S02B-final-v001-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1gKWqnSQZKTMZEf97yLweYUn04f9F9qm-/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Antigravity locked S02B-v002 and Codex created candidate",
+      "camera_record": {
+        "shot_id": "S02B-v002",
+        "local_package": "ART-03D/S02B/ART-03D-S02B-v002-approved-package/",
+        "approved_preview_sha256": "6ba45c1dabb8e4a0fca7c4bf380c32e166a7e7b260b20f83fe43a9472159fd56",
+        "comment_verbatim": "守衛要面向火災現場，呈奔跑姿態，鎮長在守衛背後看著他\n\n確認這個取景，加上上述註解即可",
+        "status": "Codex verified all 10 package file hashes; supplied WebP not independently compared against local PNG or Blender matrix; full package Drive not_uploaded."
+      },
+      "approval_basis": "Elea「當玩家選擇 C，出現這張圖／歸檔存入」2026-12-21 after GPT visual review",
+      "game_integration": "V6.0 fire_rescue at paragraph 0 immediately upon choosing C; A/B/D remain S02; next mayor remains S03.",
+      "release_allowed": true,
+      "sha256": "234398631cc09d106300e3425ad3c0b2713ae6f024b1aa23aa0941317804b9b2",
+      "md5": "87ef94fb016b343b9589aa7c67a3f50a",
+      "bytes": 326794,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP and Drive metadata SHA256/MD5/size matched",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "story_section": "一｜火光裡的鑰匙・C 先去救火",
+      "node_mapping": [
+        "fire_rescue"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S02B-v001.webp"
     }
   }
 }

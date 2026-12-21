@@ -1,3 +1,11 @@
+## 2026-12-21｜S02B 正式定稿及 C 分支立即切圖
+
+Elea 指示「當玩家選擇 C，出現這張圖」「歸檔存入」。原樣存入定稿圖 [EP01-S02B-final-v001-20261221.webp](https://drive.google.com/file/d/1gKWqnSQZKTMZEf97yLweYUn04f9F9qm-/view?usp=drivesdk)，1672×941、326794 bytes、SHA256 `234398631cc09d106300e3425ad3c0b2713ae6f024b1aa23aa0941317804b9b2`、MD5 `87ef94fb016b343b9589aa7c67a3f50a`，Library WebP 原檔與 Drive metadata 一致。Antigravity S02B-v002 構圖正式核准；Codex 校驗十檔並繪圖，GPT 視覺審核通過，Elea 核准成圖；供圖 WebP 未與 Mac 候選 PNG 或實際 Blender 相機獨立比對。鎖鏡包 Drive 仍 not_uploaded，與本次正式圖歸檔是不同事項。
+
+V6 新素材 `gheal/fog-valley/assets/ep01-v6/S02B-v001.webp`。玩家在 fire 選 C「不回答，搶過水桶衝向側門。」後，fire_rescue 零起算第 0 段立即展示 S02B，整個 C 分支使用此圖；A/B/D 保留 S02，共同下一節 mayor 使用 S03。取代舊提議末段才換圖。保留 58 節正文、其他插畫與地圖、浮動透明閱讀框、存檔；目前 23 張含開場（13 定稿、10 試玩候選，H06 暫不加）。更新清冊、工作佇列及 GEMINI.md 試行記錄。JS 語法及圖表映射通過，Pages 與實際視覺待驗證。備份分支 backup/fog-valley-pre-s02b-integration-20261221。試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=s02b-c-branch-20261221
+
+---
+
 ## 2026-12-21｜ART-03D S02B｜核准取景資料包通過校驗，插畫候選待審
 
 Elea 透過 Antigravity 交付 S02B-v002 核准取景包。Codex 實際讀取本機 `ART-03D/S02B/ART-03D-S02B-v002-approved-package/`，十個清冊檔案的大小、MD5、SHA256 均相符；核准灰模 SHA256 `6ba45c1dabb8e4a0fca7c4bf380c32e166a7e7b260b20f83fe43a9472159fd56`。Elea 註解「守衛要面向火災現場，呈奔跑姿態，鎮長在守衛背後看著他」。依實際灰模及固定人物／B 風格參考完成候選插畫，保留救火傳水、落梁、缺角鐵鑰匙、雨夜火光。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02B/illustration-candidate-v001/S02B-illustration-candidate-v001.png`，3246850 bytes、SHA256 `47c6d210df251b86617717e0042a9a9c6d94ce3a949b20df82ded5b594c8b8f4`。鎮長披風下緣超出畫框，待 Elea 視覺審核。構圖已核准，插畫尚未核准。Drive 授權後續補齊（not_uploaded）。原取景包、模型及 V6.0 保留，停在美術審核。

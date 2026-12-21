@@ -209,6 +209,40 @@
       ]
     },
     {
+      "id": "S02B",
+      "title": "火場中的招手・先去救火",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1gKWqnSQZKTMZEf97yLweYUn04f9F9qm-",
+      "filename": "EP01-S02B-final-v001-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1gKWqnSQZKTMZEf97yLweYUn04f9F9qm-/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Antigravity locked S02B-v002 and Codex created candidate",
+      "camera_record": {
+        "shot_id": "S02B-v002",
+        "local_package": "ART-03D/S02B/ART-03D-S02B-v002-approved-package/",
+        "approved_preview_sha256": "6ba45c1dabb8e4a0fca7c4bf380c32e166a7e7b260b20f83fe43a9472159fd56",
+        "comment_verbatim": "守衛要面向火災現場，呈奔跑姿態，鎮長在守衛背後看著他\n\n確認這個取景，加上上述註解即可",
+        "status": "Codex verified all 10 package file hashes; supplied WebP not independently compared against local PNG or Blender matrix; full package Drive not_uploaded."
+      },
+      "approval_basis": "Elea「當玩家選擇 C，出現這張圖／歸檔存入」2026-12-21 after GPT visual review",
+      "game_integration": "V6.0 fire_rescue at paragraph 0 immediately upon choosing C; A/B/D remain S02; next mayor remains S03.",
+      "release_allowed": true,
+      "sha256": "234398631cc09d106300e3425ad3c0b2713ae6f024b1aa23aa0941317804b9b2",
+      "md5": "87ef94fb016b343b9589aa7c67a3f50a",
+      "bytes": 326794,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP and Drive metadata SHA256/MD5/size matched",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "story_section": "一｜火光裡的鑰匙・C 先去救火",
+      "node_mapping": [
+        "fire_rescue"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S02B-v001.webp"
+    },
+    {
       "id": "S04",
       "title": "守衛室",
       "status": "approved_final",
@@ -707,14 +741,14 @@
   ],
   "production_milestone": {
     "date": "2026-12-21",
-    "status": "22_preview_illustrations_including_intro_and_S01B",
+    "status": "23_preview_illustrations_including_intro_S01B_S02B",
     "next": "Elea V6.0 silent playtest; 10 archived candidates remain pending formal approval; audio separate."
   },
   "preview_integration": {
     "date": "2026-12-21",
     "status": "preview_only_user_authorized",
     "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
-    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; total 22 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged."
+    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; S02B approved and mapped to C immediately; total 23 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged."
   },
   "retake_plan": {
     "date": "2026-12-20",
