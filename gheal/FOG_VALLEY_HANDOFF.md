@@ -1,3 +1,11 @@
+## 2026-12-21｜Antigravity S02B 首次試行回報・取景台未正確開啟
+
+Elea 轉述 Antigravity：ART-03D-S02B 已建立場景和首次未核准灰模，尚待導演審定；本機 `ART-03D/S02B/S02B-director-town-v002-v001.blend` SHA256 `7306d3a241d938efa4160dd48974631efbead9b034442de83301f34fc3d981c7`、`S02B-preview-v001/clean-clay.png` SHA256 `28d7a95826aab6e8db1d548dd96934bd60c37251323b6ba71ef83aa48c567372`，scene.json、environment-check.json、project-understanding.md、checksum-manifest.json 尚在本機，未獨立讀取或校驗。Antigravity 回報來源雜湊未變、36鞋接地、12舊場景/300舊相機保留、ORTHO+CAMERA 解除導航鎖；Drive token invalid_grant，未上傳，Drive ART_BIBLE 未驗證。
+
+Elea 實際反映「有建立場景，但沒有正確打開我們那個取景工具」，故原 GUI 驗收不能列為通過。已有 [CAM-01 V0.1.1 開啟指南](https://docs.google.com/document/d/11SjNT8x7FLMgkpbdhOZCwygzdp3yHD7I/edit)：舊工具源碼 `/Volumes/FLBR/FogValleyStudio/tools/fog_valley_viewfinder/`、啟動器 `tools/viewfinder_startup.py`、真正 Blender GUI「霧谷取景台」工作區右上文字 ▶ 執行、右下「霧谷取景」繁中頁籤。已新增 [S02B 取景台修正指令](fog-valley-studio/ANTIGRAVITY_S02B_VIEWFINDER_FIX_20261221.md)，並更新 GEMINI.md v1.2 要求實際 GUI 測試及截圖。只修復啟動與交付界面，保持現有鏡位、人物及 v001；未核准不作新插畫、不改遊戲、不觸碰 Codex S01B。Drive 授權另行處理，保留本機資料，未授權不改憑證。現等待 Elea 交 Antigravity 執行修正，尚未驗證已修復。
+
+---
+
 ## 2026-12-21｜S01B 正式定稿並重新配置 V6 開場
 
 Elea 指示「歸檔存入。我覺得 S01 可以擺在『故事開始』那裡，11 分鐘換成這張」。[EP01-S01B-final-v001-20261221.webp](https://drive.google.com/file/d/1zL5b_OzhqQajEdzCoDqpqPeSTHCkw13k/view?usp=drivesdk) 原樣存入定稿圖；193954 bytes、1672×941、MD5 `1f801837ad7fd91226b69145a3f255f5`、SHA256 `613ccd6e414dcfa201974ebc174893669d84d1d48067da108af32ce4c2c6835c` 與 Drive metadata 一致。Codex 記錄 Elea 核准取景 47.63mm；未獨立比對本機灰模、PNG 或 Blender 矩陣與供圖 WebP，不宣稱完全同幀。S01B 視覺核准、原工作檔及候選保留。
