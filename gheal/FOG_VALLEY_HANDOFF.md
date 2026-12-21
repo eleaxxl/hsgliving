@@ -1,3 +1,11 @@
+## 2026-12-21｜霧谷導演工作室（Photo Mode）可行性提案
+
+Elea 提出即使 Antigravity 分工，逐張讓 AI 操作 Blender 仍消耗用量。希望一次開發類遊戲攝影模式的應用程式，自己在完整城鎮自由移動、添加主要角色與鎮民、安排姿勢／道具、自由取景、確認後一鍵輸出 Codex 繪圖資料包，日常場景調度與包裝不需 AI。補記 S02B 選換圖原則：A/B/D 即使對話改變仍續用 S02；C 有奔跑等視覺動作則換圖；不為每個選項重複製圖。
+
+已整理 [Antigravity 可行性評估委託](fog-valley-studio/ANTIGRAVITY_DIRECTOR_STUDIO_FEASIBILITY_20261221.md)，任務 DIRECTOR-STUDIO-RESEARCH-01。優先評估以現有 Blender 引擎、TOWN-02 v002、角色道具代理、Viewfinder V0.1.1 與 Codex 共用模組為基底，對比外部 UI／其他引擎、全城效能、資產庫、姿勢兼容、真實相機、可還原資料包及開發成本；MVP 必須能完成一張取景到本機交付閉環。本次只是委託評估，未開發也未取消原工具暫停決策、不改模型、V6 或正文。等待 Elea 交 Antigravity 評估後審定。
+
+---
+
 ## 2026-12-21｜S02B 正式定稿及 C 分支立即切圖
 
 Elea 指示「當玩家選擇 C，出現這張圖」「歸檔存入」。原樣存入定稿圖 [EP01-S02B-final-v001-20261221.webp](https://drive.google.com/file/d/1gKWqnSQZKTMZEf97yLweYUn04f9F9qm-/view?usp=drivesdk)，1672×941、326794 bytes、SHA256 `234398631cc09d106300e3425ad3c0b2713ae6f024b1aa23aa0941317804b9b2`、MD5 `87ef94fb016b343b9589aa7c67a3f50a`，Library WebP 原檔與 Drive metadata 一致。Antigravity S02B-v002 構圖正式核准；Codex 校驗十檔並繪圖，GPT 視覺審核通過，Elea 核准成圖；供圖 WebP 未與 Mac 候選 PNG 或實際 Blender 相機獨立比對。鎖鏡包 Drive 仍 not_uploaded，與本次正式圖歸檔是不同事項。

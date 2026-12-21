@@ -4907,5 +4907,15 @@
       ],
       "game_asset": "gheal/fog-valley/assets/ep01-v6/S02B-v001.webp"
     }
+  },
+  "director_studio_research": {
+    "task_id": "DIRECTOR-STUDIO-RESEARCH-01",
+    "title": "霧谷導演工作室／Photo Mode",
+    "owner": "Antigravity feasibility evaluator; Elea decision",
+    "status": "proposal_ready_awaiting_elea_handoff_and_feasibility_report",
+    "updated_date": "2026-12-21",
+    "instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_DIRECTOR_STUDIO_FEASIBILITY_20261221.md",
+    "scope": "Read-only feasibility evaluation of local, AI-free full-town navigation, actor/pose/prop staging, deterministic scene capture and approved package export. Reuse existing model/Viewfinder/modules; compare architecture and propose end-to-end MVP.",
+    "stop": "No implementation, no changes to model, existing tool, V6 or formal art until Elea explicitly approves development."
   }
 }
