@@ -1,3 +1,14 @@
+## 2026-12-21｜Codex → Antigravity 技術移交；S02B 人物操作根因已重現
+
+Elea 指示 Antigravity 負責模型／技術，Codex 後續依 Elea 實際取景繪圖；本次 Codex 只作診斷及移交，Antigravity 仍為 S02B active owner。
+
+- 實讀 S02B v001/v002，v002 SHA256 `81a71cdbac0c118c4b81a6fe859ec8c1322cd1658c7eb18c10c639162f473e30`。診斷副本原「霧谷取景台」左 ORTHO 的 `show_extras=False` 與 `show_xray=False`；actor Empty 根物件本身可選、無變換鎖／約束，但點守衛腳下實際選到髮型，不是整人。另一層問題為面板 proxy_pick 開檔選到隱藏「V2｜側門｜鑰匙孔」，原生選取不自動同步 V0.1.1 下拉。隨身道具過大的選取圈也會搶選。
+- 共用修正：左 ORTHO 顯示 extras/X-ray、人物根獨立控制圈、選取肢體預設鎖但可切換調姿、XY 平移與 Z 轉身鎖定、隨身道具保留獨立小控制器、面板明確同步當前人物。診斷副本實測守衛、鎮長、老倉丁，原生點選整人、XY +0.25 m／Z 固定、15° Z 旋轉、肢體與鎮長持匙跟隨、其他人不動；原代理回呼 X+0.20m／yaw+0.17rad 生效，測後還原。相機與原座標核對一致。另實測修正入口於獨立測試 v003，重開 GUI 控制設定持久化，及完整 1920×1080 技術資料包，原始清檔不變。
+- [技術指南](fog-valley-studio/antigravity/README.md)、[共用 Blender 模組](fog-valley-studio/antigravity/director_helpers.py)、[S02B 原場修正入口](fog-valley-studio/antigravity/repair_s02b.py)、[正式資料包整理](fog-valley-studio/antigravity/finalize_package.py)、[只讀診斷](fog-valley-studio/antigravity/inspect_actor_controls.py)、[實測記錄](fog-valley-studio/antigravity/diagnostic-operator-tests.json) 已提交 main、逐檔讀回。本機 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/antigravity-handoff-20261221` 有同樣腳本及完整技術檢查檔；GEMINI.md v1.4。母模型、S02B v001/v002 與 S01B 原檔 SHA 核對相同。本機 background 啟動於 Metal GPU 偵測失敗，實際 GUI bpy 完成檢查；未改系統、原取景台或環境。
+- Antigravity 需於 Elea 真正 S02B 工作狀態執行 repair_s02b.py，先保留未存現場再另存版本；真正滑鼠/鍵盤點選、G、R Z、面板 X/Y/朝向及即時回饋，實測三人、測後還原重開，留給 Elea。診斷副本不供正式取景；目前真實 S02B GUI 修正及 Eeа 驗收仍待 Antigravity。未改 V6、原幾何、正式構圖，未生圖；Drive 授權依現行狀態待處理。
+
+---
+
 ## 2026-12-21｜V6 閱讀浮窗半透明化
 
 Elea 詢問閱讀故事浮動視窗能否半透明化。已在 V6 無聲試玩 HTML 新增獨立 CSS：閱讀框底色不透明度 78%（透明度 22%）、背景輕微模糊 3px，標題列降低自身底色不透明度；文字與按鈕不套用整體 opacity，維持閱讀清晰。未修改開場說明卡、背景插畫尺寸／位置、拖曳、收合、正文、分支、存檔及素材。GitHub 重新讀取確認只新增 CSS；實際瀏覽器畫面尚待驗收，Pages 部署尚未確認。備份分支：backup/fog-valley-pre-translucent-panel-20261221。試玩： https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=translucent-panel-20261221
