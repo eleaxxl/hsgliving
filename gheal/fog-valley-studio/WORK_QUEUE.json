@@ -4725,5 +4725,48 @@
       ],
       "game_asset": "gheal/fog-valley/assets/ep01-v6/S01B-v001.webp"
     }
+  },
+  "art03d_s02b": {
+    "task_id": "ART-03D-S02B",
+    "owner": "Elea director / Antigravity technical pilot",
+    "status": "first_clay_reported_complete_gui_blocked_awaiting_elea",
+    "updated_date": "2026-12-21",
+    "story_node": "fire_rescue",
+    "story_paragraph_zero_based": 6,
+    "instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_ART03D_S02B_PILOT_20261221.md",
+    "fix_instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_S02B_VIEWFINDER_FIX_20261221.md",
+    "source_model": "TOWN-02 v002",
+    "local_workfile": "ART-03D/S02B/S02B-director-town-v002-v001.blend",
+    "reported_workfile_sha256": "7306d3a241d938efa4160dd48974631efbead9b034442de83301f34fc3d981c7",
+    "preview": {
+      "path": "ART-03D/S02B/S02B-preview-v001/clean-clay.png",
+      "reported_sha256": "28d7a95826aab6e8db1d548dd96934bd60c37251323b6ba71ef83aa48c567372",
+      "other_files": [
+        "scene.json",
+        "environment-check.json",
+        "project-understanding.md",
+        "checksum-manifest.json"
+      ],
+      "status": "unapproved_local_only_not_independently_read"
+    },
+    "reported_checks": {
+      "source_hashes_unchanged": true,
+      "shoes_grounded": 36,
+      "prior_scenes": 12,
+      "prior_cameras": 300,
+      "ortho_camera_navigation_unlocked": true,
+      "verification": "Antigravity self-report relayed by Elea; not independently verified"
+    },
+    "actual_gui": {
+      "status": "blocked",
+      "evidence": "Elea: 有建立場景，但沒有正確打開我們那個取景工具",
+      "next": "Activate existing CAM-01 V0.1.1 from actual GUI plus Chinese panel and real control test; attach screenshot; restore original camera; retain foreground."
+    },
+    "drive": {
+      "status": "blocked_not_uploaded",
+      "reason": "rclone gdrive invalid_grant; Drive ART_BIBLE not verified"
+    },
+    "director_approval": null,
+    "stop": "Only correct existing viewfinder launch and interactive acceptance; preserve S02B workfile and preview; no formal image, no V6 updates, S01B remains Codex."
   }
 }
