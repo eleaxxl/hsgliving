@@ -1,3 +1,9 @@
+## 2026-12-21｜V6 守衛室與糧倉巡查圖替換
+
+Elea 指出守衛室糧倉平面圖錯誤。舊 `fog-valley-granary-patrol-map.svg` 經開圖確認：正門向西、側門向東、倉前空地與守衛室在南側，與最新核准方位不符。改用 12/13 已核准、12/14 原樣歸檔的 [復古糧倉平面圖與正門標示.png](https://drive.google.com/file/d/18Udh39d9N6wyY_ZwsC0K8QSO9roalnj5/view)，1916×821、2707620 bytes、Drive SHA256 a00b8c7a380eecef0a14dcefa91720a479740d951c738f3f48a06917dd3ef732；北正門、東帳房、南側門通後巷，方位符合 world_constraints v1.3.2。圖屬非實際比例示意，仍保留舊母圖上的「防火門（損壞）」紅字（非新設定，實際為門閂損壞），此標記可能提前提示線索，後續導演可決定是否另製無劇透巡查圖。原檔不改；V6 的 guardroom 及 granary 兩處同步引用同一新圖，點擊放大保留。其他地圖、正文、分支、插畫、閱讀框、模型不變。備份分支 backup/fog-valley-pre-granary-map-fix-20261221。JS 語法通過，部署及實際視覺仍待驗證。
+
+---
+
 ## 2026-12-21｜V6 閱讀窗透明度放寬至 100%
 
 Elea 明確要求滑軌可到 100%。現為 0–100%、預設 22%，沿用上次儲存值。100% 時閱讀紙面、標題列底色、邊框及陰影均透明、背景模糊降至 0；文字與操作按鈕保留，超過 50% 加漸增微弱淺色文字光暈以利暗圖閱讀。插畫、拖曳、收合、遊戲正文及存檔未變。JS 語法、0/100% 模擬與讀回 GitHub 一致；Pages 與實際桌面/手機視覺未驗證。備份 branch backup/fog-valley-pre-full-transparency-20261221。試玩 https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=full-transparency-20261221
