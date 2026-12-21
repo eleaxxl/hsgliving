@@ -1,3 +1,9 @@
+## 2026-12-21｜V6 閱讀窗透明度放寬至 100%
+
+Elea 明確要求滑軌可到 100%。現為 0–100%、預設 22%，沿用上次儲存值。100% 時閱讀紙面、標題列底色、邊框及陰影均透明、背景模糊降至 0；文字與操作按鈕保留，超過 50% 加漸增微弱淺色文字光暈以利暗圖閱讀。插畫、拖曳、收合、遊戲正文及存檔未變。JS 語法、0/100% 模擬與讀回 GitHub 一致；Pages 與實際桌面/手機視覺未驗證。備份 branch backup/fog-valley-pre-full-transparency-20261221。試玩 https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=full-transparency-20261221
+
+---
+
 ## 2026-12-21｜V6 閱讀浮窗透明度滑軌
 
 依 Elea 指示，閱讀浮窗標題列新增透明度滑軌 0–50%、逐 1% 即時更新，預設 22%。只變更紙面 alpha，文字與按鈕不使用整體 opacity；保留 3px 背景模糊。獨立 localStorage 記住透明度（不改遊戲存檔），滑軌與標籤排除拖曳事件，浮窗拖曳、收合和插畫固定版型保留。GitHub 重讀一致，內嵌 JS 語法及模擬初始讀取、即時更新、上下限、儲存皆通過；實際 GUI/手機操作及 Pages 部署尚待驗證。備份分支 backup/fog-valley-pre-opacity-slider-20261221。試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=opacity-slider-20261221
