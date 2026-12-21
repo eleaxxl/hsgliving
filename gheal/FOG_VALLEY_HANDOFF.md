@@ -1,3 +1,9 @@
+## 2026-12-21｜V6 閱讀浮窗半透明化
+
+Elea 詢問閱讀故事浮動視窗能否半透明化。已在 V6 無聲試玩 HTML 新增獨立 CSS：閱讀框底色不透明度 78%（透明度 22%）、背景輕微模糊 3px，標題列降低自身底色不透明度；文字與按鈕不套用整體 opacity，維持閱讀清晰。未修改開場說明卡、背景插畫尺寸／位置、拖曳、收合、正文、分支、存檔及素材。GitHub 重新讀取確認只新增 CSS；實際瀏覽器畫面尚待驗收，Pages 部署尚未確認。備份分支：backup/fog-valley-pre-translucent-panel-20261221。試玩： https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=translucent-panel-20261221
+
+---
+
 ## 2026-12-21｜S02B 原取景台顯現・人物無法移動及轉向
 
 Antigravity 自報原 GUI 已啟動、另存 S02B-director-town-v002-v002.blend（SHA256 81a71cdbac0c118c4b81a6fe859ec8c1322cd1658c7eb18c10c639162f473e30）、保留 v001 與原灰模；viewfinder-gui-verified.png（SHA256 cce0ace7ad8542464d848da7199c31ff2e116d8b8d5a63ee12422e001efcd34c）、viewfinder-gui-check.json、last-launch.json（V0.1.1、58 proxies）。Antigravity 回報相機 50mm 試調及 38mm 復原誤差 3e-08、人物可選調；本機報告及檔案未獨立驗證。Elea 實際確認「取景工具出來了，但現在人物無法移動跟轉向」；因此 GUI 顯現已由 Elea 確認，人物控制仍不通過，灰模未核准，Drive 待授權。
