@@ -3405,13 +3405,13 @@
     "owner": "Elea / GPT",
     "path": "gheal/fog-valley-episode-1-v6-silent-preview.html",
     "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
-    "scope": "V6.0 silent playtest with 21 selected images, including approved S01–S05 v002; remaining 10 candidate formal release flags unchanged; H06 omitted.",
+    "scope": "V6.0 silent playtest with 22 selected images (S01 intro screen plus 21 narrative images incl. S01B opening); 12 approved, 10 preview-only candidates; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
     "next": "Elea complete V6.0 visual and branching playtest; audio separate and pending instruction",
     "latest_revision": {
       "date": "2026-12-21",
-      "scope": "S05 only; S01–S05 v002 now all active; unchanged story, UI, save and node switches",
-      "verification": "Local original, Drive metadata and Git blob match. Live Pages verification pending."
+      "scope": "S01 intro screen; S01B entire opening; 58 story nodes and all other mappings, save format, floating reading panel unchanged",
+      "verification": "S01B Drive metadata and Git blob verified; JS syntax and mapping checks passed; live Pages/visual test pending."
     }
   },
   "art03d_s01_retake": {
@@ -4628,10 +4628,10 @@
   "art03d_s01b": {
     "task_id": "ART-03D-S01B",
     "scene": "S01B｜醫師的請託",
-    "status": "awaiting_Elea_visual_review",
+    "status": "approved_final_archived_v6_integrated",
     "owner": "Elea director / Codex",
     "story_node": "opening",
-    "story_paragraph_zero_based": 2,
+    "story_paragraph_zero_based": 0,
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01B_20261221.md",
     "source_model": "TOWN-02 v002",
     "source_sha256": "555ac0bd80d4e065ce5d84eb3ad2819c377462a4cb48e74982300e8e62da4f81",
@@ -4663,8 +4663,8 @@
       "composition_authorization": "確認",
       "scope": "Elea confirmation of displayed exact S01B clay; first candidate only; final illustration approval pending"
     },
-    "cloud_status": "local candidate awaiting final approval",
-    "stop": "Await Elea visual review; no archive, game mapping, deployment or other changes.",
+    "cloud_status": "final original WebP archived and checksum verified",
+    "stop": "S01B 正式歸檔並整合於 V6 序章；S01 移至開場說明；Codex 原場景與候選保留。",
     "updated_date": "2026-12-21",
     "current_preview": {
       "local_folder": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001",
@@ -4687,8 +4687,43 @@
       "sha256": "e5974c06995b7e01808abd57416a8eb061fd9be42db568a60051156fe3ac85b5",
       "bytes": 2747143,
       "md5": "9ef8a262d0f82426b0f423ad1fbd6f52",
-      "status": "awaiting_Elea_visual_review",
+      "status": "historical_local_candidate_preserved",
       "notes": "B style tight over-shoulder; physician hand naturally open, upper-body crop artist interpretation; stethoscope unresolved and omitted."
+    },
+    "final_asset": {
+      "id": "S01B",
+      "title": "醫師的請託",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1zL5b_OzhqQajEdzCoDqpqPeSTHCkw13k",
+      "filename": "EP01-S01B-final-v001-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1zL5b_OzhqQajEdzCoDqpqPeSTHCkw13k/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex recorded S01B preview v001",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-director-town-v002-v001.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001/scene.json",
+        "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001/staging.blend",
+        "staging_sha256": "3c819ca80d58c71465b3f45dd8d2ea08908ec38df101be4a42f166512074b8f6",
+        "lens_mm": 47.63,
+        "status": "Codex reports exact selected camera and approved clay; WebP not independently compared against local PNG or Blender matrix."
+      },
+      "approval_basis": "Elea「歸檔存入。我覺得 S01 可以擺在『故事開始』那裡，11 分鐘換成這張」2026-12-21 after GPT visual review",
+      "game_integration": "V6.0 opening node from first paragraph; S01 retained in story intro screen",
+      "release_allowed": true,
+      "sha256": "613ccd6e414dcfa201974ebc174893669d84d1d48067da108af32ce4c2c6835c",
+      "md5": "1f801837ad7fd91226b69145a3f255f5",
+      "bytes": 193954,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local exact supplied WebP and Drive MD5/SHA256/size verified",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "story_section": "序章｜十一分鐘",
+      "node_mapping": [
+        "opening"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S01B-v001.webp"
     }
   }
 }

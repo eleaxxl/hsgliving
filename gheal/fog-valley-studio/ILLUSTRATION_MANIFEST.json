@@ -119,17 +119,15 @@
         "status": "Codex recorded; supplied WebP not independently compared with source camera or candidate PNG."
       },
       "approval_basis": "Elea「S01 存入歸檔，並且替換到 V6.0 版」2026-12-20 after GPT visual review",
-      "game_integration": "V6.0 preview mapped opening",
+      "game_integration": "V6.0 story intro screen (introScreen), not a narrative node",
       "release_allowed": true,
       "sha256": "0e9d30e393eeff335bf161914d6194500c5dca5fd6b917a51b757fbdd4f7ccb7",
       "md5": "a7d39e10c5ca29c0be3d04dd6616d644",
       "bytes": 296654,
       "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
       "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-20",
-      "story_section": "序章｜十一分鐘（火前）",
-      "node_mapping": [
-        "opening"
-      ],
+      "story_section": "故事開始之前（開場說明）",
+      "node_mapping": [],
       "game_asset": "gheal/fog-valley/assets/ep01-v6/S01-v002.webp",
       "previous_versions": [
         {
@@ -152,7 +150,8 @@
           "node_mapping": null,
           "disposition": "historical; original Drive file and V6 initial Git asset preserved"
         }
-      ]
+      ],
+      "intro_screen": "introScreen"
     },
     {
       "id": "S02",
@@ -588,6 +587,41 @@
           "disposition": "historical candidate; original Drive file and V6 initial Git asset preserved, not retroactively approved"
         }
       ]
+    },
+    {
+      "id": "S01B",
+      "title": "醫師的請託",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1zL5b_OzhqQajEdzCoDqpqPeSTHCkw13k",
+      "filename": "EP01-S01B-final-v001-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1zL5b_OzhqQajEdzCoDqpqPeSTHCkw13k/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex recorded S01B preview v001",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-director-town-v002-v001.blend",
+        "scene_json": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001/scene.json",
+        "staging": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001/staging.blend",
+        "staging_sha256": "3c819ca80d58c71465b3f45dd8d2ea08908ec38df101be4a42f166512074b8f6",
+        "lens_mm": 47.63,
+        "status": "Codex reports exact selected camera and approved clay; WebP not independently compared against local PNG or Blender matrix."
+      },
+      "approval_basis": "Elea「歸檔存入。我覺得 S01 可以擺在『故事開始』那裡，11 分鐘換成這張」2026-12-21 after GPT visual review",
+      "game_integration": "V6.0 opening node from first paragraph; S01 retained in story intro screen",
+      "release_allowed": true,
+      "sha256": "613ccd6e414dcfa201974ebc174893669d84d1d48067da108af32ce4c2c6835c",
+      "md5": "1f801837ad7fd91226b69145a3f255f5",
+      "bytes": 193954,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local exact supplied WebP and Drive MD5/SHA256/size verified",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "story_section": "序章｜十一分鐘",
+      "node_mapping": [
+        "opening"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S01B-v001.webp"
     }
   ],
   "pending": [
@@ -622,13 +656,13 @@
   ],
   "audit": {
     "date": "2026-12-21",
-    "archived_total": 21,
+    "archived_total": 22,
     "counts": {
-      "approved_final": 11,
+      "approved_final": 12,
       "archived_final_candidate": 10
     },
     "held_review_candidates": 0,
-    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata.",
+    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata. S01B original independently hashed and matched Drive metadata.",
     "inventory": "ASSET_INVENTORY_20261220.md"
   },
   "historical_reference_notes": [
@@ -642,14 +676,14 @@
   ],
   "production_milestone": {
     "date": "2026-12-21",
-    "status": "all_21_preview_illustrations_integrated_early_retakes_complete",
+    "status": "22_preview_illustrations_including_intro_and_S01B",
     "next": "Elea V6.0 silent playtest; 10 archived candidates remain pending formal approval; audio separate."
   },
   "preview_integration": {
     "date": "2026-12-21",
     "status": "preview_only_user_authorized",
     "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
-    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted."
+    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; total 22 including intro."
   },
   "retake_plan": {
     "date": "2026-12-20",

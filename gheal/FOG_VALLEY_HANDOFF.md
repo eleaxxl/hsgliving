@@ -1,3 +1,13 @@
+## 2026-12-21｜S01B 正式定稿並重新配置 V6 開場
+
+Elea 指示「歸檔存入。我覺得 S01 可以擺在『故事開始』那裡，11 分鐘換成這張」。[EP01-S01B-final-v001-20261221.webp](https://drive.google.com/file/d/1zL5b_OzhqQajEdzCoDqpqPeSTHCkw13k/view?usp=drivesdk) 原樣存入定稿圖；193954 bytes、1672×941、MD5 `1f801837ad7fd91226b69145a3f255f5`、SHA256 `613ccd6e414dcfa201974ebc174893669d84d1d48067da108af32ce4c2c6835c` 與 Drive metadata 一致。Codex 記錄 Elea 核准取景 47.63mm；未獨立比對本機灰模、PNG 或 Blender 矩陣與供圖 WebP，不宣稱完全同幀。S01B 視覺核准、原工作檔及候選保留。
+
+V6.0 使用 S01 v002 原雨夜城鎮全圖作「故事開始之前」開場說明背景（桌面卡片靠右、手機窄屏上圖下文），點「開始故事」後進入序章〈十一分鐘〉，從第一段直接展示 S01B v001。依 Elea 最新指示取代原擬第三段切圖；不更改正文、58 節分支、其他插畫映射、閱讀浮窗、存檔或音訊。現行 22 張圖含開場（12 定稿、10 試玩候選）；H06 暫無圖。S02B 仍由 Antigravity 獨立試行，不動。程式語法與映射已核對，Pages 部署及實際視覺待驗證。備份分支 backup/fog-valley-pre-s01b-opening-20261221。
+
+試玩 https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=s01b-opening-20261221
+
+---
+
 ## 2026-12-21｜Antigravity 首輪改為完整專案入職及 S02B 灰模試行（最新 Elea 指示）
 
 Elea 指示 S01B 已交 Codex，Antigravity 不再接手；現有 S01B 取景／候選紀錄保留，依原 Codex 流程繼續。原 S01B 試行安排被本條取代。Antigravity 首輪先閱讀完整計畫（總備忘錄、共用佇列、世界約束、凍結圖、全文及 V6 分支、人物圖集、插畫清冊及美術/導演規則），保存簡短理解摘要；再做一張 S02B（暫編）fire_rescue 分支「C｜先去救火」末段的初始構圖灰模。[完整 Antigravity 指令與逐字正文](fog-valley-studio/ANTIGRAVITY_ART03D_S02B_PILOT_20261221.md)。GEMINI.md 升至 v1.1。

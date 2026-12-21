@@ -3,7 +3,7 @@
   "date": "2026-12-20",
   "base": "c7e8a16104f1fa36e3cf0e000473850bebf93ce1",
   "html": "gheal/fog-valley-episode-1-v6-silent-preview.html",
-  "scope": "V6.0 silent playtest with 21 selected images, including approved S01–S05 v002; remaining 10 candidate formal release flags unchanged; H06 omitted.",
+  "scope": "V6.0 silent playtest with 22 selected images (S01 intro screen plus 21 narrative images incl. S01B opening); 12 approved, 10 preview-only candidates; H06 omitted.",
   "assets": [
     {
       "id": "H05",
@@ -154,13 +154,20 @@
           "git_blob": "52a05b78f776ead5b78a236f2937e8226c3666c9"
         }
       ]
+    },
+    {
+      "id": "S01B",
+      "path": "gheal/fog-valley/assets/ep01-v6/S01B-v001.webp",
+      "git_blob": "78977c316c36ad814bc6aadfb6a8cd1cb95cf33d",
+      "version": "v001",
+      "original_sha256": "613ccd6e414dcfa201974ebc174893669d84d1d48067da108af32ce4c2c6835c"
     }
   ],
   "node_art_stages": {
     "opening": [
       [
         0,
-        "S01"
+        "S01B"
       ]
     ],
     "fire": [
@@ -557,7 +564,13 @@
   "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas.",
   "latest_revision": {
     "date": "2026-12-21",
-    "scope": "S05 only; S01–S05 v002 now all active; unchanged story, UI, save and node switches",
-    "verification": "Local original, Drive metadata and Git blob match. Live Pages verification pending."
+    "scope": "S01 intro screen; S01B entire opening; 58 story nodes and all other mappings, save format, floating reading panel unchanged",
+    "verification": "S01B Drive metadata and Git blob verified; JS syntax and mapping checks passed; live Pages/visual test pending."
+  },
+  "intro_screen_art": {
+    "id": "S01",
+    "target": "introScreen",
+    "path": "gheal/fog-valley/assets/ep01-v6/S01-v002.webp",
+    "display": "contain; existing intro copy and start button preserved"
   }
 }

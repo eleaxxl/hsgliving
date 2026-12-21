@@ -1,3 +1,7 @@
+## 2026-12-21｜S01B 正式定稿、S01 改為開場背景
+
+[EP01-S01B-final-v001-20261221.webp](https://drive.google.com/file/d/1zL5b_OzhqQajEdzCoDqpqPeSTHCkw13k/view?usp=drivesdk)，193954 bytes、1672×941；原始 WebP 與 Drive MD5、SHA256 一致。S01 原圖保留並移至開場說明；S01B 對應序章〈十一分鐘〉全節；22 張（含開場，12 定稿、10 候選）。H06 暫無圖，S02B 未定稿。正文及其他資產不變。
+
 ## 2026-12-21｜S05 正式定稿，早期五張重製完成
 
 [EP01-S05-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1OKHN4jX9inUUUfq4kOTVRXMuwClbrk9a/view?usp=drivesdk)，276506 bytes，原檔與 Drive 雜湊一致；S05 舊候選移入歷史版本保留。現行正式清冊 21 張（11 張明確核准、10 張歸檔候選）；21 張全已納入 V6.0 無聲試玩，S01–S05 v002 全部替換，H06 省略。等待試玩及後續正式審定、音訊整合。
