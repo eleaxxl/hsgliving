@@ -1,3 +1,15 @@
+## 2026-12-21｜S01B 序章補圖：醫師進守衛室要求拿藥
+
+Elea 指示試玩後新增一張序章插圖。暫編 S01B，原 S01–S15 不重編，仍保留 S01 雨夜鎮景與 S04 火後守衛室。已備妥 [Codex 指令](fog-valley-studio/CODEX_ART03D_S01B_20261221.md)，附 V6 opening 全文。沿 TOWN-02 v002 及 S04 實際守衛室場景另存獨立工作檔，火災前、離崗紀錄未寫、缺角匙仍在守衛身上、左起第二鉤正常且暫空，不混入火後腳印與損壞；醫師沿 physician 核准肖像（側分波浪髮、圓框眼鏡、短鬍、米灰衫、深棕背心），冒雨剛進門、袖口有少量未乾血跡，對守衛催促拿藥。燈態未由正文規定，暫建議暖燈可切換。只準備導演環境後停待 Elea 取景，尚未建模、出圖、定稿或更改 V6／清冊；待核准再評估 opening 零起算第 2 段切換，現有 21 圖不變。
+
+## 2026-12-21｜V6.0 浮動閱讀窗修正
+
+Elea 試玩後要求固定圖面、浮動閱讀窗可拖曳／收合。commit 39d42fe5814fd5ed2aae1a5b551300578a93d160 令插畫在閱讀與收合狀態均 contain、構圖不跳動；閱讀窗標題列拖曳、觸控、方向鍵、Home 回位，收合恢復同位置／捲動、邊界限於視窗。保留正文、資產與存檔，桌面／手機尺寸模擬拖曳邊界與 JS 語法通過，實際操作手感待 Elea 驗收。Pages run 50734990447 成功部署。備份分支 backup/fog-valley-pre-floating-reading-20261221。
+
+試玩 https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=floating-panel-20261221
+
+---
+
 ## 2026-12-21｜S05 正式定稿、V6.0 五張重製完成，等待 Elea 試玩
 
 Elea 指示「存檔，並且替換。然後更新 V6.0，推上 GitHub，再讓我試玩。」S05.webp 原樣歸檔 [EP01-S05-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1OKHN4jX9inUUUfq4kOTVRXMuwClbrk9a/view?usp=drivesdk)，276506 bytes、MD5 `906c501a66f1f2151b9aecf7262bec58`、SHA256 `2466fe8b14a6848f13b82ef95031a638ea75eaeebd3cd1a7893deceecc4dc5fa` 與 Drive metadata 一致。視覺核准：艾倫右手泡桶、焦黑袖口、焦布、雙人蹲姿、井欄與雨夜；燈籠未入鏡可接受。Codex 已記錄 S05 導演環境，現有備忘錄尚無最終相機／候選 PNG 收據，未獨立核對，不宣稱鏡位完全一致。舊 ART-02 候選與舊 Git WebP 原位留存，不追認舊候選。
