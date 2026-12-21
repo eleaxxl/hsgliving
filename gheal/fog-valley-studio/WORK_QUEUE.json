@@ -4729,7 +4729,7 @@
   "art03d_s02b": {
     "task_id": "ART-03D-S02B",
     "owner": "Elea director / Antigravity technical pilot",
-    "status": "first_clay_reported_complete_gui_blocked_awaiting_elea",
+    "status": "viewfinder_visible_actor_controls_blocked_awaiting_fix",
     "updated_date": "2026-12-21",
     "story_node": "fire_rescue",
     "story_paragraph_zero_based": 6,
@@ -4758,15 +4758,28 @@
       "verification": "Antigravity self-report relayed by Elea; not independently verified"
     },
     "actual_gui": {
-      "status": "blocked",
-      "evidence": "Elea: 有建立場景，但沒有正確打開我們那個取景工具",
-      "next": "Activate existing CAM-01 V0.1.1 from actual GUI plus Chinese panel and real control test; attach screenshot; restore original camera; retain foreground."
+      "status": "visible_confirmed_by_elea_actor_movement_and_rotation_blocked",
+      "evidence": "Elea：取景工具出來了，但現在人物無法移動跟轉向",
+      "next": "Repair S02B root selection, XY translation and Z rotation, attached props and current-scene proxy registration; real GUI tests and restore; preserve live state."
     },
     "drive": {
       "status": "blocked_not_uploaded",
       "reason": "rclone gdrive invalid_grant; Drive ART_BIBLE not verified"
     },
     "director_approval": null,
-    "stop": "Only correct existing viewfinder launch and interactive acceptance; preserve S02B workfile and preview; no formal image, no V6 updates, S01B remains Codex."
+    "stop": "Only fix character manipulation and GUI acceptance; preserve current live arrangement and save new version; no approval, no lock, no formal image, no V6 changes, no S01B changes.",
+    "prior_actual_gui": {
+      "status": "blocked",
+      "evidence": "Elea: 有建立場景，但沒有正確打開我們那個取景工具",
+      "next": "Activate existing CAM-01 V0.1.1 from actual GUI plus Chinese panel and real control test; attach screenshot; restore original camera; retain foreground."
+    },
+    "viewfinder_launch_revision": {
+      "local_workfile": "ART-03D/S02B/S02B-director-town-v002-v002.blend",
+      "reported_sha256": "81a71cdbac0c118c4b81a6fe859ec8c1322cd1658c7eb18c10c639162f473e30",
+      "reported_gui_screenshot": "viewfinder-gui-verified.png",
+      "reported_gui_screenshot_sha256": "cce0ace7ad8542464d848da7199c31ff2e116d8b8d5a63ee12422e001efcd34c",
+      "reported_checks": "Existing startup script, V0.1.1, proxies=58, Chinese panel, camera 50mm trial / 38mm restore 3e-08, selection reported; self-report not independently verified."
+    },
+    "actor_controls_fix_instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_S02B_ACTOR_CONTROLS_FIX_20261221.md"
   }
 }
