@@ -4917,5 +4917,35 @@
     "instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_DIRECTOR_STUDIO_FEASIBILITY_20261221.md",
     "scope": "Read-only feasibility evaluation of local, AI-free full-town navigation, actor/pose/prop staging, deterministic scene capture and approved package export. Reuse existing model/Viewfinder/modules; compare architecture and propose end-to-end MVP.",
     "stop": "No implementation, no changes to model, existing tool, V6 or formal art until Elea explicitly approves development."
+  },
+  "art03d_s03b": {
+    "task_id": "ART-03D-S03B",
+    "owner": "Elea director / Director Studio V0.1 staging / Codex illustration",
+    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "story_node": "mayor_inquiry",
+    "title": "老倉丁跪拾濕麥",
+    "source_model": "TOWN-02 v002 via Director Studio",
+    "director_approval": {
+      "shot_id": "S03B-v001",
+      "approved_preview_sha256": "bdae8c23ae94901e7166fe00dc40d29e646417ae5f20ed88b6fd79b5bc109c7b",
+      "comment_verbatim": "老倉丁跪在糧倉前泥水裡，面前是破底濕麥袋與散落麥粒，想用手攏回袋口又停下來，神情哀怨",
+      "recorded_at": "2026-12-21T19:51:21.313927+00:00",
+      "final_composition_approved": true,
+      "final_illustration_approved": false,
+      "local_package": "DIRECTOR-STUDIO/shots/S03B/S03B-v001-approved-package/",
+      "verification": "10 manifest files independently checked against bytes, MD5 and SHA256"
+    },
+    "illustration_candidate": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S03B/illustration-candidate-v001/S03B-illustration-candidate-v001.png",
+      "bytes": 3361349,
+      "md5": "690293bb665b1b1fd1cb10eb447b932f",
+      "sha256": "167d60261660130dfbc04254559123935660b4ab5ef3feecd75a0346710f2f13",
+      "review_note": "麥袋比核准灰模稍大，左緣接近裁切；待 Elea 審核。",
+      "status": "illustration_candidate_awaiting_Elea_visual_review"
+    },
+    "drive": {
+      "status": "not_uploaded"
+    },
+    "stop": "Await Elea visual review; do not deploy."
   }
 }
