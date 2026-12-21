@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-20",
+  "updated_date": "2026-12-21",
   "drive_root": "https://drive.google.com/drive/folders/133Sd7t90RzuRVA3TZIpy9ZvwvVYvSztg",
   "constraints": {
     "version": "1.3.2",
@@ -2613,7 +2613,7 @@
     "source_unchanged_verified": true,
     "source_docs_main_commit": "aa3021f5c8286d5ca0e77c8b5e88f327cd18cf32",
     "S09": {
-      "status": "approved_final_by_GPT_under_Elea_authorization",
+      "status": "corrected_v002_approved_archived_v6_replaced",
       "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S09/S09-director-town-v002-v001.blend",
       "sha256": "f560b360633525486f8e5b028c32c4ae3d945b0ac41090ce3ac6d60edfff95e7",
       "scene": "S09｜晾衣竿巷・自由取景",
@@ -2625,9 +2625,60 @@
         "守衛"
       ],
       "initial_camera": "neutral exploration only; no new approved shot",
-      "final_image": "https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view",
-      "integration": "pending",
-      "reference": "latest handoff and illustration manifest"
+      "final_image": "https://drive.google.com/file/d/1qCh61Z4hc4GlTG4vR_AHLM1ZvyRneRBs/view?usp=drivesdk",
+      "integration": "V6 mill S09→S10 unchanged",
+      "reference": "latest handoff and illustration manifest",
+      "previous_final_image": "https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view",
+      "final_asset": {
+        "id": "S09",
+        "title": "晾衣竿巷",
+        "status": "approved_final",
+        "drive_id": "1qCh61Z4hc4GlTG4vR_AHLM1ZvyRneRBs",
+        "filename": "EP01-S09-corrected-final-v002-20261221.webp",
+        "drive_url": "https://drive.google.com/file/d/1qCh61Z4hc4GlTG4vR_AHLM1ZvyRneRBs/view?usp=drivesdk",
+        "model_version": "TOWN-02 v002 visual lineage; corrected user-supplied image not independently compared to Blender",
+        "camera_record": null,
+        "approval_basis": "Elea「S09 這張圖有問題，換成修正的這一張」2026-12-21",
+        "game_integration": "V6.0 preview S09 at mill paragraph 0, switches to S10 at paragraph 6 unchanged",
+        "release_allowed": true,
+        "sha256": "57c1e6522e8d8b8fe48914dc89319c84aa80c12285d1eeb4e33ff1b665e51c04",
+        "md5": "ee36654145b317a69ac50e02f9ca4292",
+        "bytes": 175334,
+        "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+        "checksum_source": "Original Library WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+        "node_mapping": [
+          "mill"
+        ],
+        "version": "v002",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "game_asset": "gheal/fog-valley/assets/ep01-v6/S09-v002.webp",
+        "previous_versions": [
+          {
+            "id": "S09",
+            "title": "晾衣竿巷",
+            "status": "approved_final",
+            "drive_id": "1hwHywUz89ed54tl5nrBThCu8shKIw2zs",
+            "filename": "ART-03D-S09-final-town-v002-20261219.webp",
+            "drive_url": "https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view",
+            "model_version": "TOWN-02 v002",
+            "camera_record": null,
+            "approval_basis": "Elea conditional authorization and GPT visual acceptance 2026-12-19",
+            "game_integration": "unverified",
+            "release_allowed": true,
+            "sha256": "a921fb952ace06ab2667ec49b6ea54f36bf151717d0b9bd4590bf79d54636a81",
+            "md5": "6136edd3b84a886e245c6e696a01e9df",
+            "bytes": 282728,
+            "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+            "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+            "node_mapping": null,
+            "disposition": "historical; replaced by Elea-supplied v002; original Drive and Git asset preserved",
+            "game_asset": "gheal/fog-valley/assets/ep01-v6/S09.webp"
+          }
+        ]
+      }
     },
     "S10": {
       "task_id": "ART-03D",
@@ -3410,8 +3461,8 @@
     "next": "Elea complete V6.0 visual and branching playtest; audio separate and pending instruction",
     "latest_revision": {
       "date": "2026-12-21",
-      "scope": "S01 intro screen; S01B entire opening; 58 story nodes and all other mappings, save format, floating reading panel unchanged",
-      "verification": "S01B Drive metadata and Git blob verified; JS syntax and mapping checks passed; live Pages/visual test pending."
+      "scope": "Elea supplied corrected S09 v002; only artURL target updated, mill 0→6 S10 stage unchanged; other images, story, floating panel, save unchanged",
+      "verification": "Original WebP SHA256/MD5 match Drive metadata; JS syntax passed; Git blob committed; Pages visual pending."
     }
   },
   "art03d_s01_retake": {

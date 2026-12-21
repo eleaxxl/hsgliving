@@ -362,20 +362,51 @@
       "id": "S09",
       "title": "晾衣竿巷",
       "status": "approved_final",
-      "drive_id": "1hwHywUz89ed54tl5nrBThCu8shKIw2zs",
-      "filename": "ART-03D-S09-final-town-v002-20261219.webp",
-      "drive_url": "https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view",
-      "model_version": "TOWN-02 v002",
+      "drive_id": "1qCh61Z4hc4GlTG4vR_AHLM1ZvyRneRBs",
+      "filename": "EP01-S09-corrected-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1qCh61Z4hc4GlTG4vR_AHLM1ZvyRneRBs/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 visual lineage; corrected user-supplied image not independently compared to Blender",
       "camera_record": null,
-      "approval_basis": "Elea conditional authorization and GPT visual acceptance 2026-12-19",
-      "game_integration": "unverified",
+      "approval_basis": "Elea「S09 這張圖有問題，換成修正的這一張」2026-12-21",
+      "game_integration": "V6.0 preview S09 at mill paragraph 0, switches to S10 at paragraph 6 unchanged",
       "release_allowed": true,
-      "sha256": "a921fb952ace06ab2667ec49b6ea54f36bf151717d0b9bd4590bf79d54636a81",
-      "md5": "6136edd3b84a886e245c6e696a01e9df",
-      "bytes": 282728,
+      "sha256": "57c1e6522e8d8b8fe48914dc89319c84aa80c12285d1eeb4e33ff1b665e51c04",
+      "md5": "ee36654145b317a69ac50e02f9ca4292",
+      "bytes": 175334,
       "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
-      "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
-      "node_mapping": null
+      "checksum_source": "Original Library WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "node_mapping": [
+        "mill"
+      ],
+      "version": "v002",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S09-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S09",
+          "title": "晾衣竿巷",
+          "status": "approved_final",
+          "drive_id": "1hwHywUz89ed54tl5nrBThCu8shKIw2zs",
+          "filename": "ART-03D-S09-final-town-v002-20261219.webp",
+          "drive_url": "https://drive.google.com/file/d/1hwHywUz89ed54tl5nrBThCu8shKIw2zs/view",
+          "model_version": "TOWN-02 v002",
+          "camera_record": null,
+          "approval_basis": "Elea conditional authorization and GPT visual acceptance 2026-12-19",
+          "game_integration": "unverified",
+          "release_allowed": true,
+          "sha256": "a921fb952ace06ab2667ec49b6ea54f36bf151717d0b9bd4590bf79d54636a81",
+          "md5": "6136edd3b84a886e245c6e696a01e9df",
+          "bytes": 282728,
+          "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+          "checksum_source": "Drive metadata read 2026-12-20; original bytes not independently rehashed",
+          "node_mapping": null,
+          "disposition": "historical; replaced by Elea-supplied v002; original Drive and Git asset preserved",
+          "game_asset": "gheal/fog-valley/assets/ep01-v6/S09.webp"
+        }
+      ]
     },
     {
       "id": "S10",
@@ -683,7 +714,7 @@
     "date": "2026-12-21",
     "status": "preview_only_user_authorized",
     "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
-    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; total 22 including intro."
+    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; total 22 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged."
   },
   "retake_plan": {
     "date": "2026-12-20",

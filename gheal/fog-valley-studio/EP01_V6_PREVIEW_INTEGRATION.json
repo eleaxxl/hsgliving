@@ -104,8 +104,15 @@
     },
     {
       "id": "S09",
-      "path": "gheal/fog-valley/assets/ep01-v6/S09.webp",
-      "git_blob": "b79aca5c21b9ffc87a0e63606a126606618d6b5b"
+      "path": "gheal/fog-valley/assets/ep01-v6/S09-v002.webp",
+      "git_blob": "bf49db52260fa767cd9fd7d78d86629475011227",
+      "previous_versions": [
+        {
+          "id": "S09",
+          "path": "gheal/fog-valley/assets/ep01-v6/S09.webp",
+          "git_blob": "b79aca5c21b9ffc87a0e63606a126606618d6b5b"
+        }
+      ]
     },
     {
       "id": "S12",
@@ -564,8 +571,8 @@
   "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas.",
   "latest_revision": {
     "date": "2026-12-21",
-    "scope": "S01 intro screen; S01B entire opening; 58 story nodes and all other mappings, save format, floating reading panel unchanged",
-    "verification": "S01B Drive metadata and Git blob verified; JS syntax and mapping checks passed; live Pages/visual test pending."
+    "scope": "Elea supplied corrected S09 v002; only artURL target updated, mill 0→6 S10 stage unchanged; other images, story, floating panel, save unchanged",
+    "verification": "Original WebP SHA256/MD5 match Drive metadata; JS syntax passed; Git blob committed; Pages visual pending."
   },
   "intro_screen_art": {
     "id": "S01",

@@ -1,3 +1,9 @@
+## 2026-12-21｜S09 晾衣竿巷修正版歸檔並更新 V6
+
+Elea 指示「S09 這張圖有問題，換成修正的這一張」。原樣存入定稿圖 [EP01-S09-corrected-final-v002-20261221.webp](https://drive.google.com/file/d/1qCh61Z4hc4GlTG4vR_AHLM1ZvyRneRBs/view?usp=drivesdk)；1672×941、175334 bytes、SHA256 `57c1e6522e8d8b8fe48914dc89319c84aa80c12285d1eeb4e33ff1b665e51c04`、MD5 `ee36654145b317a69ac50e02f9ca4292`，Library 原檔與 Drive metadata 相符。S09 v001 原圖與既有模型保留；修正版未獨立比對 Blender 鏡位。V6 新素材 `gheal/fog-valley/assets/ep01-v6/S09-v002.webp`；mill 段落 0 展示 S09 v002、第 6 段換 S10 不變，僅改 S09 artURL，其他地圖、正文、分支、浮窗、存檔不變。更新清冊、試玩整合清冊、工作佇列。JS 語法通過，Pages 與實際畫面待驗證。備份分支 backup/fog-valley-pre-s09-corrected-20261221。試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=s09-corrected-20261221
+
+---
+
 ## 2026-12-21｜V6 守衛室與糧倉巡查圖替換
 
 Elea 指出守衛室糧倉平面圖錯誤。舊 `fog-valley-granary-patrol-map.svg` 經開圖確認：正門向西、側門向東、倉前空地與守衛室在南側，與最新核准方位不符。改用 12/13 已核准、12/14 原樣歸檔的 [復古糧倉平面圖與正門標示.png](https://drive.google.com/file/d/18Udh39d9N6wyY_ZwsC0K8QSO9roalnj5/view)，1916×821、2707620 bytes、Drive SHA256 a00b8c7a380eecef0a14dcefa91720a479740d951c738f3f48a06917dd3ef732；北正門、東帳房、南側門通後巷，方位符合 world_constraints v1.3.2。圖屬非實際比例示意，仍保留舊母圖上的「防火門（損壞）」紅字（非新設定，實際為門閂損壞），此標記可能提前提示線索，後續導演可決定是否另製無劇透巡查圖。原檔不改；V6 的 guardroom 及 granary 兩處同步引用同一新圖，點擊放大保留。其他地圖、正文、分支、插畫、閱讀框、模型不變。備份分支 backup/fog-valley-pre-granary-map-fix-20261221。JS 語法通過，部署及實際視覺仍待驗證。
