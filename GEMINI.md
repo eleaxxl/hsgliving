@@ -1,4 +1,4 @@
-# 霧谷紀事｜Antigravity 專案協作規則 v1.3
+# 霧谷紀事｜Antigravity 專案協作規則 v1.4
 
 更新：2026-12-21（台北時間）｜Elea 核准試行 GPT × Antigravity 分工，目標：節省 GPT／Codex 用量，而不降低品質。
 
@@ -16,7 +16,7 @@
 | Elea | 導演、敘事及藝術決策、取景、構圖與人物安排、灰模及插畫最終核准、發布決策 |
 | GPT / ChatGPT | 世界觀、編劇、分支與心理設計、介面及聲音設計、美術指導、插畫生成／視覺審核、任務指令與交接、決策文件 |
 | Antigravity | Blender 本機場景配置、代理人物／道具、Python、Viewfinder、取景及灰模與核准資料包、網頁工程、插畫轉檔與整合、測試、備份及授權內 GitHub/Drive 交付與部署 |
-| Codex | 複雜工程或 Antigravity 受阻時的備援；依 Elea 指示才接手同一任務 |
+| Codex | 依 Elea 已確認的實際取景灰模製作插畫；本次技術移交與日後明確要求的技術指導。Antigravity 主責日常建模、取景台與資料包，不由 Codex 自動接手 |
 
 此分工取代舊文件中限定 Codex 或限定 ChatGPT 角色的互斥描述；其他保護、驗收與導演核准規則維持有效。Antigravity 不自行改編正文、創作正式插畫、批准美術、宣告正式發布或擴大任務範圍。GPT 的視覺評估不等同 Elea 核准。
 
@@ -78,3 +78,11 @@
 - 不能以代理存在、可選取或腳本直接改座標代替導演操作驗收。沿用 Codex H03 的獨立中文人物 root／腳下控制圈，左側俯視圖 G 平移、R Z 轉身；保留地面高度、姿勢、比例及隨身物件，其他人物不動。原生選取及右下代理面板分別測試，不假定兩者同步。
 - 必須在真正 GUI 中完成至少兩個主要人物及一個配角的選取、移動、轉向、即時攝影機更新，並獨立實測右下人物代理欄位；測後還原導演當下狀態、保留獨立新版本、開啟前景給 Elea。若任一管道未驗證，分開據實回報，不能宣稱全部通過。
 - S02B 最新任務：[人物控制修正與驗收](gheal/fog-valley-studio/ANTIGRAVITY_S02B_ACTOR_CONTROLS_FIX_20261221.md)。v002 與原灰模保留，僅修當前工作檔；Drive 待授權、灰模仍未核准。未取得 Elea 審定前不鎖鏡、不正式生圖、不改 V6。
+
+
+## 9. 已實測的 Codex 技術移交（2026-12-21）
+
+- 先讀 [ART-03D 技術移交指南](gheal/fog-valley-studio/antigravity/README.md)、[S02B 診斷測試](gheal/fog-valley-studio/antigravity/diagnostic-operator-tests.json)。直接沿用 [director_helpers.py](gheal/fog-valley-studio/antigravity/director_helpers.py)、[repair_s02b.py](gheal/fog-valley-studio/antigravity/repair_s02b.py)、[finalize_package.py](gheal/fog-valley-studio/antigravity/finalize_package.py) 及 [inspect_actor_controls.py](gheal/fog-valley-studio/antigravity/inspect_actor_controls.py)。同台 Mac 檔案在 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/antigravity-handoff-20261221`，無需 Elea 傳檔。
+- 確切原因為 S02B v002 原「霧谷取景台」左 ORTHO 的 extras、X-ray 關閉，腳下 Empty 不可正確點選；點守衛原本選到髮型。舊 proxy_pick 實際指向隱藏鑰匙孔，且原生選取不自動同步下拉。附著道具較大控制圈亦可能攔截選人。共用模組已在診斷副本修正並實測原生選取／G 類平移／Z 軸旋轉、地面鎖定、面板回呼、鎮長持匙跟隨，守衛、鎮長、老倉丁均通過。
+- Antigravity 在 Elea 當下的真正 GUI 執行 repair_s02b.py，建立現場備份／新版本，實際以滑鼠鍵盤和代理面板驗收，復原現場、重開、留在前景；不可把診斷副本當作正式工作檔。Codex 並未修改 S02B 原檔。技術測試不等同 Elea 操作驗收，S02B 依然等待 Antigravity 修正，禁止提前生圖。
+- 日後人物操作遵守本指南的可編輯根分組、extras/X-ray、XY/R Z 鎖、肢體編輯模式、面板顯式選擇；按目前真正工作相機擷取，不使用 V0.1.1 舊 ART-01 restorecard（會刪除代理重建）。使用完整 staging、模型雜湊、set_context、scene JSON 及校驗資料包。Drive 授權失敗保留本機，核對回讀後才寫 receipt。此節補強 §7–8，人物技術以已驗證共用模組優先。
