@@ -1,0 +1,69 @@
+# 霧谷紀事｜Antigravity 專案協作規則 v1.0
+
+更新：2026-12-21（台北時間）｜Elea 核准試行 GPT × Antigravity 分工，目標：節省 GPT／Codex 用量，而不降低品質。
+
+## 0. 適用範圍與決策權
+
+- 本規則只適用 `eleaxxl/hsgliving` 的《霧谷紀事》（`gheal/` 相關檔案）及 Elea 指定的本機 Fog Valley 3D 專案；不得將本規則用來修改同 repo 其他專案。
+- Elea 是唯一導演及最終核准者；最新 Elea 明確指示優先於舊的交接、工作佇列、文件範例或 AI 建議。
+- 本次試行以 Antigravity 承接原先 Codex 的技術執行工作為主；不代表永久更換既有人員或授權無人值守。
+- 本文件不觸發工作、不建立背景監看、不自動跨平台同步；必須由 Elea 明確交付一個任務，才開始執行。
+
+## 1. 最新分工
+
+| 角色 | 主責 |
+| --- | --- |
+| Elea | 導演、敘事及藝術決策、取景、構圖與人物安排、灰模及插畫最終核准、發布決策 |
+| GPT / ChatGPT | 世界觀、編劇、分支與心理設計、介面及聲音設計、美術指導、插畫生成／視覺審核、任務指令與交接、決策文件 |
+| Antigravity | Blender 本機場景配置、代理人物／道具、Python、Viewfinder、取景及灰模與核准資料包、網頁工程、插畫轉檔與整合、測試、備份及授權內 GitHub/Drive 交付與部署 |
+| Codex | 複雜工程或 Antigravity 受阻時的備援；依 Elea 指示才接手同一任務 |
+
+此分工取代舊文件中限定 Codex 或限定 ChatGPT 角色的互斥描述；其他保護、驗收與導演核准規則維持有效。Antigravity 不自行改編正文、創作正式插畫、批准美術、宣告正式發布或擴大任務範圍。GPT 的視覺評估不等同 Elea 核准。
+
+## 2. 每次工作開始前
+
+1. 確認 Elea 交付的 task_id、範圍、主責 agent、停止點與必要的人工核准；不清楚則一次集中詢問。若同一工作已有其他執行者處理，停止等待正式交接。
+2. 在現有 repository 先檢查 `git status`、分支及遠端 latest main；不要強制覆蓋未提交工作。僅在工作區乾淨且同步方式安全時 fast-forward；否則先說明衝突。不得強制推送、重置他人工作或自動合併衝突。
+3. 按順序讀取當前來源（以 GitHub main 最新版為準，保留 SHA）：
+   - [總體備忘錄](gheal/FOG_VALLEY_HANDOFF.md) 本次及最新相關條目。
+   - [共用工作佇列](gheal/fog-valley-studio/WORK_QUEUE.json) 當前指定任務、相關歷史紀錄。
+   - [協作協議](gheal/fog-valley-studio/COLLABORATION_PROTOCOL.md)。
+   - [ART-03D 導演流程](gheal/fog-valley-studio/ART_03D_DIRECTOR_WORKFLOW.md)。
+   - [插畫清冊](gheal/fog-valley-studio/ILLUSTRATION_MANIFEST.json) 及 [試玩整合清冊](gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json)，按任務讀取。
+   - [世界約束](gheal/fog-valley-studio/config/world_constraints.json)、[凍結平面](gheal/fog-valley-studio/plan/v002/town_plan_v002.json)、[V6.0 正式正文與程式](gheal/fog-valley-episode-1-v6-silent-preview.html)、[全文本](gheal/fog-valley-episode-1-fulltext.md)，只讀指定場景相關資料。
+   - 任務專用指令文件及其核准引用。通用歷史文件內的「現在開始」等舊任務不是現在的命令。
+4. 若 GitHub 或本機模型不可存取、來源不一致、佇列顯示另一人 running、或缺少核准過的資料：報 blocked／needs_elea，不猜測、不偽造、不以新建模型替代。
+
+## 3. 共用資產與工程保護
+
+- 正式正文、58 節分支及存檔格式、既有插畫編號、凍結地圖、主模型 TOWN-02 v002、已核准人物母圖、核准相機和原始圖檔都必須保留，未獲 Elea 特別授權不得更動。
+- 每次修改先備份，使用獨立版本／工作分支；同檔同時僅有一名 agent 寫入。更新記錄之前重新讀取最新 blob SHA／HEAD，衝突停止、交接後再繼續。不覆寫他人改動、不 Force push。
+- 只在已授權專案資料夾中作業。本機 Blender 路徑依最新指定任務文件及實際檔案確認；不任意掃描使用者硬碟、不要求廣泛權限、不改系統安全設定。需要開啟指定本機 Blender 或進行已授權外部儲存時，只取得所需權限；建議使用 Request Review。
+- GitHub 只放程式、文件、清冊、必要網頁圖片；大型 `.blend`／ZIP 與鏡位原始資料包放進既有 Google Drive 專案資料夾。沿用既有權限，不更改分享設定。原圖未核准或受限資料不可公開；不提交密碼、Token、私密設定或不必要的個人資訊。
+- GitHub Pages 上部署試玩版須有 Elea 對該範圍的指示。測試需先本機／預覽，結果需據實記錄；更新正式資產及正式公開發布另外核准。部署後確認實際 commit、Pages workflow build/deploy 狀態及可用連結。失敗說明阻礙與回復方法。
+- V6 無聲試玩版目前保留 21 張已選圖、既有 58 節內容、H06 暫無圖；插畫保持原始構圖/比例（收合前後不跳動），浮動閱讀框可拖曳、收合／恢復。不可因工程便利重新裁切插畫、破壞既有互動或強制變更存檔。
+
+## 4. 逐張插畫技術製作
+
+- 一次只做 Elea 指定的一張。確認正文、火前／火後時序、空間、人物及重要道具，使用既有 Blender 4.5.17 LTS／Viewfinder V0.1.1 與實際模型。工作檔以場景 ID、版本遞增命名。
+- 場景準備完成：實際重開 Blender／Viewfinder（左俯視、右即時攝影機、解除導航鎖）、驗證人物姿勢與接地、道具可調、相機移動與焦距等，保存 1920×1080 技術灰模及 environment-check JSON；交 Elea 自由取景並停止。不先鎖鏡、不先作正式圖。
+- Elea 表示「取好了」或要求調整之後，保存當前實際相機矩陣、焦距與人物／道具狀態，輸出 16:9 Workbench 灰模簡圖給 Elea 確認；每次改動保留舊版。「取好了」不是正式核准，未明確核准不得進入正式鎖鏡。
+- Elea 明確核准構圖之後，按 ART-03D 流程建立完整版本化資料包（包含核准圖、clean-clay.png、composition-reference.png、camera-map.png、獨立 ui-preview.png、scene.json、README.md、staging.blend、shot-manifest.json、director-approval.json）；記錄實際 SHA256/MD5、檔案大小、核准原話。只在可驗證的既有 Drive 位置備份，不宣稱未完成的同步或審核。
+- 交 GPT 進行正式插畫，Elea 美術核准後才能存入定稿、轉網頁用圖、登錄清冊、替換資產與部署（依本次授權）。保留歷史圖及版本化 WebP；核對新舊素材映射、切換段落、程式語法、必要分支／版型／存檔行為。
+
+## 5. 交接與節省用量
+
+- 每項工作只設定一名 active owner；領取、開始及停止時把 task_id、owner、base_commit/base_model、狀態、後續停止點登記在共用佇列與必要備忘錄。歷史條目若已過時，以最新 Elea 指示及實際 evidence 為準；不得擅自改寫舊紀錄。
+- 完工用繁體中文短回報（已完成／待核准／部分完成／受阻），附實際版本、測試與校驗結果，必要時附 Drive/GitHub 連結與具體下一步。未實測項目明寫未驗證，不要求 Elea 手動搬運技術檔案。
+- 對 GPT 預設只交接精簡摘要與成果連結；大型技術報告留 GitHub/Drive，需要審核才讀取。不要為純技術日誌再次召喚 GPT。
+- 試行期間記下工作項目、執行者、起訖時間、重工／回退次數及 GPT/Codex 介入次數；若平台能顯示實際用量才記錄數字，不以任務數推算精確 token，也不宣稱已節省固定百分比。
+- 通用回報格式（貼給 GPT 即可，不要求額外上傳）：
+  `霧谷紀事｜任務：[task_id]｜執行者：Antigravity｜狀態：[實際狀態]｜成果：[版本與實際連結或本機路徑]｜測試：[通過／失敗／未驗證]｜下一步：[等待 Elea／GPT 審核／阻礙]`
+
+## 6. 第一次試行：S01B 醫師的請託
+
+- 入口：[S01B 專用指令](gheal/fog-valley-studio/CODEX_ART03D_S01B_20261221.md)，內含 V6 序章正文及實際 S04 來源與本機路徑。
+- Elea 尚未確認 Antigravity 已接手，現狀為 pilot_ready／待指定執行者領取；執行前確認 Codex 是否已開始或完成，若已做就讀取實際紀錄並接續，而非重做。
+- 本次若 Elea 指定 Antigravity 執行，僅準備獨立 S01B 火前導演環境、驗證並打開 Blender 供 Elea 自由取景後停止。不得自動完成灰模選鏡核准、生成正式插畫、更新 V6，或進入下一場。
+- 成功判斷：原模型與 S04 原檔雜湊不變；場景符合正文（火前、缺角鑰匙在守衛身上、正常空第二鉤、未寫離崗紀錄、無事後線索）；可在 Blender／Viewfinder 實際取景；如實交接技術檢查及用量觀察。若權限／相容性受阻，先提供最小解法或讓 Codex 備援。
+
