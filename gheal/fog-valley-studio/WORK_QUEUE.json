@@ -2739,11 +2739,11 @@
     "policy": "gheal/fog-valley-studio/ILLUSTRATION_MANAGEMENT.md",
     "owner": "GPT archive; Elea approval; Codex implementation; Claude narrative mapping",
     "counts": {
-      "approved_final": 10,
+      "approved_final": 11,
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S05 井邊導演環境已備妥，等待 Elea 自由取景；不推進其他開發。",
+    "next": "S01–S05 重製完成。V6.0 試玩；其餘10候選的正式審定及音訊等另待指示。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -2806,13 +2806,13 @@
     },
     "inventory_audit": {
       "date": "2026-12-21",
-      "archived_total": 20,
+      "archived_total": 21,
       "counts": {
-        "approved_final": 10,
+        "approved_final": 11,
         "archived_final_candidate": 10
       },
-      "held_review_candidates": 1,
-      "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata.",
+      "held_review_candidates": 0,
+      "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata.",
       "inventory": "ASSET_INVENTORY_20261220.md"
     },
     "s15_final_art": {
@@ -2837,9 +2837,9 @@
       "checksum_source": "Local original SHA256/MD5 and Drive metadata matched 2026-12-20"
     },
     "production_milestone": {
-      "date": "2026-12-20",
-      "status": "main_new_illustrations_completed",
-      "next": "Pending candidate approvals, optional H06 decision, formal node/camera and game integration review; only upon Elea instruction."
+      "date": "2026-12-21",
+      "status": "all_21_preview_illustrations_integrated_early_retakes_complete",
+      "next": "Elea V6.0 silent playtest; 10 archived candidates remain pending formal approval; audio separate."
     }
   },
   "art03d_s13": {
@@ -3405,12 +3405,12 @@
     "owner": "Elea / GPT",
     "path": "gheal/fog-valley-episode-1-v6-silent-preview.html",
     "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
-    "scope": "Elea approved 21 selected illustrations for preview only; all formal status and release flags unchanged; H06 omitted.",
+    "scope": "V6.0 silent playtest with 21 selected images, including approved S01–S05 v002; remaining 10 candidate formal release flags unchanged; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
-    "next": "Elea playtest; review reading-panel placement, scene switches, player atlas update; audio integration separate",
+    "next": "Elea complete V6.0 visual and branching playtest; audio separate and pending instruction",
     "latest_revision": {
       "date": "2026-12-21",
-      "scope": "S04 only; versioned WebP URL; S01–S03 v002 retained; unchanged story, UI and save",
+      "scope": "S05 only; S01–S05 v002 now all active; unchanged story, UI, save and node switches",
       "verification": "Local original, Drive metadata and Git blob match. Live Pages verification pending."
     }
   },
@@ -3861,15 +3861,17 @@
       "S04",
       "S05"
     ],
-    "status": "S01_S02_S03_S04_replaced_S05_ready",
+    "status": "completed_S01_to_S05_replaced_v6",
     "preserve": "Original illustrations, historical camera records, current V6 and release classifications unchanged until replacement is approved.",
     "completed": [
       "S01",
       "S02",
       "S03",
-      "S04"
+      "S04",
+      "S05"
     ],
-    "next": "S05"
+    "next": "Elea V6.0 silent playtest",
+    "completed_date": "2026-12-21"
   },
   "art03d_s02_retake": {
     "task_id": "ART-03D-S02-RETAKE",
@@ -4509,7 +4511,7 @@
   "art03d_s05_retake": {
     "task_id": "ART-03D-S05-RETAKE",
     "scene": "S05｜井邊的艾倫・井邊的手",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "approved_final_archived_v6_replaced",
     "owner": "Elea director / Codex",
     "story_node": "well",
     "shared_nodes": [
@@ -4526,7 +4528,7 @@
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S05_RETAKE_20261221.md",
     "scope": "新版城鎮東角水井獨立取景；分支前共同情境，艾倫右手泡水、守衛蹲下，等待 Elea 自由取景",
     "director_approval": null,
-    "stop": "等待 Elea 自由取景；正式鏡位及插畫未核准，未開始其他工作",
+    "stop": "S05 已正式歸檔並替換 V6.0；早期五張重製完成。等待 Elea 試玩，不自行開始音訊或其他修改。",
     "updated_date": "2026-12-21",
     "local_workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S05/S05-director-town-v002-v001.blend",
     "workfile_sha256": "bfb71ed395bbf196078c5b4a9367fa231a50b56541afb6c13f96083f25a88dd5",
@@ -4554,6 +4556,60 @@
       "fire_stage": "S03 intact outline + existing charred east timber; smoke deferred; no postfire support or shelter",
       "viewfinder": "reopened actual Blender left ORTHO/right CAMERA, camera load/move/lens/align and 1920x1080 Workbench tested"
     },
-    "cloud_status": "local preparation, shot package and Drive pending director approval"
+    "cloud_status": "approved WebP archived; final camera package not documented in current handoff",
+    "final_asset": {
+      "id": "S05",
+      "title": "井邊的艾倫・井邊的手",
+      "status": "approved_final",
+      "version": "v002",
+      "drive_id": "1OKHN4jX9inUUUfq4kOTVRXMuwClbrk9a",
+      "filename": "EP01-S05-retake-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1OKHN4jX9inUUUfq4kOTVRXMuwClbrk9a/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex S05 director environment recorded, final camera not independently verified",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S05/S05-director-town-v002-v001.blend",
+        "environment_check": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S05/v001-environment-check/environment-check.json",
+        "status": "Final user-supplied WebP visually approved; no final camera/staging receipt in current handoff, not independently compared."
+      },
+      "approval_basis": "Elea「存檔，並且替換。然後更新 V6.0，推上 GitHub，再讓我試玩。」2026-12-21 following GPT visual review",
+      "game_integration": "V6.0 preview mapped well and all seven related nodes; existing S04→S05 switches and later shared art retained",
+      "release_allowed": true,
+      "sha256": "2466fe8b14a6848f13b82ef95031a638ea75eaeebd3cd1a7893deceecc4dc5fa",
+      "md5": "906c501a66f1f2151b9aecf7262bec58",
+      "bytes": 276506,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "story_section": "三｜井邊的手",
+      "node_mapping": [
+        "guard_eli",
+        "guard_help",
+        "well",
+        "eli_after",
+        "eli_hide",
+        "eli_together",
+        "eli_attack",
+        "eli_question"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S05-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S05",
+          "status": "candidate",
+          "title": "井邊",
+          "drive_id": "1Mkqx0JiGJucHJ6S7NS8SzO8dNnOEn8tW",
+          "filename": "ART-02-S05-illustration-v001.png",
+          "drive_url": "https://drive.google.com/file/d/1Mkqx0JiGJucHJ6S7NS8SzO8dNnOEn8tW/view?usp=drivesdk",
+          "drive_parent_id": "1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR",
+          "bytes": 3074008,
+          "md5": "6cbd8ead22c63e1a98bd5efe2e452ad6",
+          "sha256": "e9d9265f883adcf0c860406ed144ca5768da4f73ee98a3c9e2b0b7958183b7f3",
+          "approval_basis": "12/14 ART-02 暫保留，非正式核准；Drive 原候選已定位 2026-12-20",
+          "game_integration": "unverified",
+          "release_allowed": false,
+          "checksum_source": "Drive metadata; original bytes not independently rehashed",
+          "disposition": "historical candidate; original Drive file and V6 initial Git asset preserved, not retroactively approved"
+        }
+      ]
+    }
   }
 }

@@ -534,25 +534,63 @@
           "disposition": "historical candidate; original Drive file and V6 initial Git asset preserved, not retroactively approved"
         }
       ]
+    },
+    {
+      "id": "S05",
+      "title": "井邊的艾倫・井邊的手",
+      "status": "approved_final",
+      "version": "v002",
+      "drive_id": "1OKHN4jX9inUUUfq4kOTVRXMuwClbrk9a",
+      "filename": "EP01-S05-retake-final-v002-20261221.webp",
+      "drive_url": "https://drive.google.com/file/d/1OKHN4jX9inUUUfq4kOTVRXMuwClbrk9a/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002; Codex S05 director environment recorded, final camera not independently verified",
+      "camera_record": {
+        "workfile": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S05/S05-director-town-v002-v001.blend",
+        "environment_check": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S05/v001-environment-check/environment-check.json",
+        "status": "Final user-supplied WebP visually approved; no final camera/staging receipt in current handoff, not independently compared."
+      },
+      "approval_basis": "Elea「存檔，並且替換。然後更新 V6.0，推上 GitHub，再讓我試玩。」2026-12-21 following GPT visual review",
+      "game_integration": "V6.0 preview mapped well and all seven related nodes; existing S04→S05 switches and later shared art retained",
+      "release_allowed": true,
+      "sha256": "2466fe8b14a6848f13b82ef95031a638ea75eaeebd3cd1a7893deceecc4dc5fa",
+      "md5": "906c501a66f1f2151b9aecf7262bec58",
+      "bytes": 276506,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Local original WebP SHA256/MD5 and Drive metadata matched 2026-12-21",
+      "story_section": "三｜井邊的手",
+      "node_mapping": [
+        "guard_eli",
+        "guard_help",
+        "well",
+        "eli_after",
+        "eli_hide",
+        "eli_together",
+        "eli_attack",
+        "eli_question"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S05-v002.webp",
+      "previous_versions": [
+        {
+          "id": "S05",
+          "status": "candidate",
+          "title": "井邊",
+          "drive_id": "1Mkqx0JiGJucHJ6S7NS8SzO8dNnOEn8tW",
+          "filename": "ART-02-S05-illustration-v001.png",
+          "drive_url": "https://drive.google.com/file/d/1Mkqx0JiGJucHJ6S7NS8SzO8dNnOEn8tW/view?usp=drivesdk",
+          "drive_parent_id": "1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR",
+          "bytes": 3074008,
+          "md5": "6cbd8ead22c63e1a98bd5efe2e452ad6",
+          "sha256": "e9d9265f883adcf0c860406ed144ca5768da4f73ee98a3c9e2b0b7958183b7f3",
+          "approval_basis": "12/14 ART-02 暫保留，非正式核准；Drive 原候選已定位 2026-12-20",
+          "game_integration": "unverified",
+          "release_allowed": false,
+          "checksum_source": "Drive metadata; original bytes not independently rehashed",
+          "disposition": "historical candidate; original Drive file and V6 initial Git asset preserved, not retroactively approved"
+        }
+      ]
     }
   ],
   "pending": [
-    {
-      "id": "S05",
-      "status": "candidate",
-      "title": "井邊",
-      "drive_id": "1Mkqx0JiGJucHJ6S7NS8SzO8dNnOEn8tW",
-      "filename": "ART-02-S05-illustration-v001.png",
-      "drive_url": "https://drive.google.com/file/d/1Mkqx0JiGJucHJ6S7NS8SzO8dNnOEn8tW/view?usp=drivesdk",
-      "drive_parent_id": "1TGzFLJ9aJV_Uo8HE6low3rKpkwNeJXtR",
-      "bytes": 3074008,
-      "md5": "6cbd8ead22c63e1a98bd5efe2e452ad6",
-      "sha256": "e9d9265f883adcf0c860406ed144ca5768da4f73ee98a3c9e2b0b7958183b7f3",
-      "approval_basis": "12/14 ART-02 暫保留，非正式核准；Drive 原候選已定位 2026-12-20",
-      "game_integration": "unverified",
-      "release_allowed": false,
-      "checksum_source": "Drive metadata; original bytes not independently rehashed"
-    },
     {
       "id": "H06",
       "status": "optional_not_decided"
@@ -584,13 +622,13 @@
   ],
   "audit": {
     "date": "2026-12-21",
-    "archived_total": 20,
+    "archived_total": 21,
     "counts": {
-      "approved_final": 10,
+      "approved_final": 11,
       "archived_final_candidate": 10
     },
-    "held_review_candidates": 1,
-    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata.",
+    "held_review_candidates": 0,
+    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata.",
     "inventory": "ASSET_INVENTORY_20261220.md"
   },
   "historical_reference_notes": [
@@ -603,15 +641,15 @@
     }
   ],
   "production_milestone": {
-    "date": "2026-12-20",
-    "status": "main_new_illustrations_completed",
-    "next": "Pending candidate approvals, optional H06 decision, formal node/camera and game integration review; only upon Elea instruction."
+    "date": "2026-12-21",
+    "status": "all_21_preview_illustrations_integrated_early_retakes_complete",
+    "next": "Elea V6.0 silent playtest; 10 archived candidates remain pending formal approval; audio separate."
   },
   "preview_integration": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "status": "preview_only_user_authorized",
     "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
-    "note": "Elea explicitly authorized all 21 selected images for V6 silent playtest, H06 omitted; formal approval and release flags unchanged."
+    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted."
   },
   "retake_plan": {
     "date": "2026-12-20",
@@ -623,16 +661,18 @@
       "S05"
     ],
     "source_model": "TOWN-02 v002",
-    "status": "S01_S02_S03_S04_replaced_S05_ready",
+    "status": "completed_S01_to_S05_replaced_v6",
     "instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S01_RETAKE_20261220.md",
     "policy": "Old versions preserved. Replace each V6 image only on explicit approval.",
     "completed": [
       "S01",
       "S02",
       "S03",
-      "S04"
+      "S04",
+      "S05"
     ],
-    "next": "S05",
-    "next_instruction_path": "gheal/fog-valley-studio/CODEX_ART03D_S05_RETAKE_20261221.md"
+    "next": "Elea V6.0 silent playtest",
+    "next_instruction_path": null,
+    "completed_date": "2026-12-21"
   }
 }

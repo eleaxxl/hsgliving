@@ -1,3 +1,13 @@
+## 2026-12-21｜S05 正式定稿、V6.0 五張重製完成，等待 Elea 試玩
+
+Elea 指示「存檔，並且替換。然後更新 V6.0，推上 GitHub，再讓我試玩。」S05.webp 原樣歸檔 [EP01-S05-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1OKHN4jX9inUUUfq4kOTVRXMuwClbrk9a/view?usp=drivesdk)，276506 bytes、MD5 `906c501a66f1f2151b9aecf7262bec58`、SHA256 `2466fe8b14a6848f13b82ef95031a638ea75eaeebd3cd1a7893deceecc4dc5fa` 與 Drive metadata 一致。視覺核准：艾倫右手泡桶、焦黑袖口、焦布、雙人蹲姿、井欄與雨夜；燈籠未入鏡可接受。Codex 已記錄 S05 導演環境，現有備忘錄尚無最終相機／候選 PNG 收據，未獨立核對，不宣稱鏡位完全一致。舊 ART-02 候選與舊 Git WebP 原位留存，不追認舊候選。
+
+V6.0 已將 S01–S05 全部改用 v002 版本化 WebP。此次僅替換 S05，既有 21 圖映射、58 節正文與分支、段落切換、讀取介面與存檔保持不變；仍為無聲試玩、H06 暫不加圖。現行正式清冊 21 張（11 張 Elea 已明確核准定稿、10 張歸檔候選，候選仍僅試玩授權）；S01–S05 早期五張重製全部完成。等待 Elea 全流程試玩、確認閱讀框安全區及段落換圖，音樂音效、其餘候選正式審定、正式發布另待指示。備份分支 backup/fog-valley-pre-s05-v6-replace-20261221。Pages 上線驗證待查。
+
+試玩網址 https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=retake-complete-20261221
+
+---
+
 ## 2026-12-21｜ART-03D S05 井邊的手・導演環境已備妥
 
 依 Elea 指令讀取 S05 專用文件及 V6.0 well 主節、四分支、井邊轉圖及共同節點原文。以 TOWN-02 v002／S03 已核實完整城鎮為基底，另存獨立 S05。

@@ -1,3 +1,7 @@
+## 2026-12-21｜S05 正式定稿，早期五張重製完成
+
+[EP01-S05-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1OKHN4jX9inUUUfq4kOTVRXMuwClbrk9a/view?usp=drivesdk)，276506 bytes，原檔與 Drive 雜湊一致；S05 舊候選移入歷史版本保留。現行正式清冊 21 張（11 張明確核准、10 張歸檔候選）；21 張全已納入 V6.0 無聲試玩，S01–S05 v002 全部替換，H06 省略。等待試玩及後續正式審定、音訊整合。
+
 ## 2026-12-21｜S04 正式定稿及替換 V6.0
 
 [EP01-S04-retake-final-v002-20261221.webp](https://drive.google.com/file/d/1GXKRWQ-KtmAwzi-_wfeG3qG5ieKzntrH/view?usp=drivesdk)，181032 bytes，原檔與 Drive 雜湊一致；舊圖保留，清冊 20 張（10 定稿、10 候選；10 張定稿皆本階段明確核准）。S01–S04 已重製；S05 最後一張取景指令 ready。H06 省略試玩。

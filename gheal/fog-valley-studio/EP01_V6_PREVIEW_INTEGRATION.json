@@ -3,7 +3,7 @@
   "date": "2026-12-20",
   "base": "c7e8a16104f1fa36e3cf0e000473850bebf93ce1",
   "html": "gheal/fog-valley-episode-1-v6-silent-preview.html",
-  "scope": "Elea approved 21 selected illustrations for preview only; all formal status and release flags unchanged; H06 omitted.",
+  "scope": "V6.0 silent playtest with 21 selected images, including approved S01–S05 v002; remaining 10 candidate formal release flags unchanged; H06 omitted.",
   "assets": [
     {
       "id": "H05",
@@ -143,8 +143,17 @@
     },
     {
       "id": "S05",
-      "path": "gheal/fog-valley/assets/ep01-v6/S05.webp",
-      "git_blob": "52a05b78f776ead5b78a236f2937e8226c3666c9"
+      "path": "gheal/fog-valley/assets/ep01-v6/S05-v002.webp",
+      "git_blob": "101499ba4eac583b6e919e86b9bf3241c5ca33a9",
+      "version": "v002",
+      "original_sha256": "2466fe8b14a6848f13b82ef95031a638ea75eaeebd3cd1a7893deceecc4dc5fa",
+      "previous_versions": [
+        {
+          "id": "S05",
+          "path": "gheal/fog-valley/assets/ep01-v6/S05.webp",
+          "git_blob": "52a05b78f776ead5b78a236f2937e8226c3666c9"
+        }
+      ]
     }
   ],
   "node_art_stages": {
@@ -548,7 +557,7 @@
   "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas.",
   "latest_revision": {
     "date": "2026-12-21",
-    "scope": "S04 only; versioned WebP URL; S01–S03 v002 retained; unchanged story, UI and save",
+    "scope": "S05 only; S01–S05 v002 now all active; unchanged story, UI, save and node switches",
     "verification": "Local original, Drive metadata and Git blob match. Live Pages verification pending."
   }
 }
