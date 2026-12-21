@@ -1,3 +1,9 @@
+## 2026-12-22｜ART-03D S03B｜老倉丁跪拾濕麥候選待審
+
+Elea 指示 S03B 已取景，開始製圖。Codex 讀取導演工作室 `DIRECTOR-STUDIO/shots/S03B/S03B-v001-approved-package/`，實核十檔大小、MD5、SHA256 均相符，核准灰模 SHA256 `bdae8c23ae94901e7166fe00dc40d29e646417ae5f20ed88b6fd79b5bc109c7b`。依導演原句「老倉丁跪在糧倉前泥水裡，面前是破底濕麥袋與散落麥粒，想用手攏回袋口又停下來，神情哀怨」、固定老倉丁肖像及 S03 雨夜 B 風格繪製候選。檔案 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S03B/illustration-candidate-v001/S03B-illustration-candidate-v001.png`，3361349 bytes、SHA256 `167d60261660130dfbc04254559123935660b4ab5ef3feecd75a0346710f2f13`。麥袋比核准灰模稍大，左緣接近裁切；待 Elea 審核。 構圖已核准、插畫待審、Drive not_uploaded；原資料包、模型、正文及 V6 未修改。
+
+---
+
 ## 2026-12-21｜霧谷導演工作室（Photo Mode）可行性提案
 
 Elea 提出即使 Antigravity 分工，逐張讓 AI 操作 Blender 仍消耗用量。希望一次開發類遊戲攝影模式的應用程式，自己在完整城鎮自由移動、添加主要角色與鎮民、安排姿勢／道具、自由取景、確認後一鍵輸出 Codex 繪圖資料包，日常場景調度與包裝不需 AI。補記 S02B 選換圖原則：A/B/D 即使對話改變仍續用 S02；C 有奔跑等視覺動作則換圖；不為每個選項重複製圖。
