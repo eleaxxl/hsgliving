@@ -1,3 +1,11 @@
+## 2026-12-21｜Antigravity 首輪改為完整專案入職及 S02B 灰模試行（最新 Elea 指示）
+
+Elea 指示 S01B 已交 Codex，Antigravity 不再接手；現有 S01B 取景／候選紀錄保留，依原 Codex 流程繼續。原 S01B 試行安排被本條取代。Antigravity 首輪先閱讀完整計畫（總備忘錄、共用佇列、世界約束、凍結圖、全文及 V6 分支、人物圖集、插畫清冊及美術/導演規則），保存簡短理解摘要；再做一張 S02B（暫編）fire_rescue 分支「C｜先去救火」末段的初始構圖灰模。[完整 Antigravity 指令與逐字正文](fog-valley-studio/ANTIGRAVITY_ART03D_S02B_PILOT_20261221.md)。GEMINI.md 升至 v1.1。
+
+視覺重點「他回頭朝你招手，握著鑰匙的手指收得死緊。」沿 S02/S03 真實新版模型，雨夜火災、守衛已遞出水桶回頭、鎮長走向原西側屋簷並回望招手，另一手緊握缺角匙；不混入初次指控或已經屋簷私談，不修改原城鎮或臆造額外坍塌。此次特例允許 Antigravity 先自行選一個探索鏡位、輸出一張 1920×1080 未核准灰模給 Elea 看並打開 Blender；後續仍須 Elea 明確核准，禁止正式鎖鏡、生圖、改遊戲、推進其他場景。待 Elea 交付 Antigravity，不宣稱已執行或驗證。V6 仍維持原 21 張圖及正文不變；S02B 若將來核准，換圖點再審定。
+
+---
+
 ## 2026-12-21｜S01B 醫師的請託・Elea 確認取景及首張候選
 
 Elea 「取好了」後擷取實際 47.63mm 鏡位 (9.44,31.07,1.14)，守衛背／側面近景及門口醫師，燈點亮、火災前。保留完整相機矩陣及人物道具狀態。灰模、staging.blend、scene.json、校驗清單保存在 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001/`；staging SHA256 `3c819ca80d58c71465b3f45dd8d2ea08908ec38df101be4a42f166512074b8f6`，灰模 SHA256 `c57766e2348830b529c785a2f686253fae766d146624262b1d49bffcf5e25dc9`。
