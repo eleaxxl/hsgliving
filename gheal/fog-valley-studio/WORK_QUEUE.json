@@ -4779,8 +4779,8 @@
   },
   "art03d_s02b": {
     "task_id": "ART-03D-S02B",
-    "owner": "Elea director / Antigravity technical pilot",
-    "status": "codex_diagnosed_handoff_ready_awaiting_antigravity_real_gui_fix",
+    "owner": "Elea director / Antigravity technical staging / Codex illustration",
+    "status": "illustration_candidate_awaiting_Elea_visual_review",
     "updated_date": "2026-12-21",
     "story_node": "fire_rescue",
     "story_paragraph_zero_based": 6,
@@ -4817,8 +4817,17 @@
       "status": "blocked_not_uploaded",
       "reason": "rclone gdrive invalid_grant; Drive ART_BIBLE not verified"
     },
-    "director_approval": null,
-    "stop": "Antigravity to execute repair and real GUI acceptance; stop at Elea free exploration. No approved camera or illustration or V6 changes.",
+    "director_approval": {
+      "shot_id": "S02B-v002",
+      "approved_preview_sha256": "6ba45c1dabb8e4a0fca7c4bf380c32e166a7e7b260b20f83fe43a9472159fd56",
+      "comment_verbatim": "守衛要面向火災現場，呈奔跑姿態，鎮長在守衛背後看著他\n\n確認這個取景，加上上述註解即可",
+      "final_composition_approved": true,
+      "final_illustration_approved": false,
+      "recorded_at": "2026-12-21T13:19:57.801438+00:00",
+      "local_package": "ART-03D/S02B/ART-03D-S02B-v002-approved-package/",
+      "verification": "Codex independently checked all 10 manifest file names, bytes, MD5 and SHA256."
+    },
+    "stop": "Await Elea visual review of the S02B illustration candidate; Drive authorization remains pending. No deployment or next scene.",
     "prior_actual_gui": {
       "status": "blocked",
       "evidence": "Elea: 有建立場景，但沒有正確打開我們那個取景工具",
@@ -4851,6 +4860,16 @@
       "actual_s02b_gui_acceptance_pending": true,
       "next_owner": "Antigravity",
       "next": "Run repair_s02b.py in actual current S02B GUI, versioned live backup, actual keyboard/mouse and dropdown testing and restore, reopen leave for Elea."
+    },
+    "previous_status_before_director_handoff": "codex_diagnosed_handoff_ready_awaiting_antigravity_real_gui_fix",
+    "illustration_candidate": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02B/illustration-candidate-v001/S02B-illustration-candidate-v001.png",
+      "bytes": 3246850,
+      "sha256": "47c6d210df251b86617717e0042a9a9c6d94ce3a949b20df82ded5b594c8b8f4",
+      "md5": "a637991127f69b4efe180fb58b8d4e8b",
+      "review_note": "候選插畫鎮長披風下緣超出畫框，供 Elea 審核。",
+      "status": "illustration_candidate_awaiting_Elea_visual_review",
+      "cloud_status": "not_uploaded"
     }
   }
 }
