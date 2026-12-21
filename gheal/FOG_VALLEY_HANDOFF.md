@@ -1,3 +1,11 @@
+## 2026-12-21｜S02B 原取景台顯現・人物無法移動及轉向
+
+Antigravity 自報原 GUI 已啟動、另存 S02B-director-town-v002-v002.blend（SHA256 81a71cdbac0c118c4b81a6fe859ec8c1322cd1658c7eb18c10c639162f473e30）、保留 v001 與原灰模；viewfinder-gui-verified.png（SHA256 cce0ace7ad8542464d848da7199c31ff2e116d8b8d5a63ee12422e001efcd34c）、viewfinder-gui-check.json、last-launch.json（V0.1.1、58 proxies）。Antigravity 回報相機 50mm 試調及 38mm 復原誤差 3e-08、人物可選調；本機報告及檔案未獨立驗證。Elea 實際確認「取景工具出來了，但現在人物無法移動跟轉向」；因此 GUI 顯現已由 Elea 確認，人物控制仍不通過，灰模未核准，Drive 待授權。
+
+已更新 GEMINI.md v1.3、WORK_QUEUE.json，新增 [S02B 人物控制修正指令](fog-valley-studio/ANTIGRAVITY_S02B_ACTOR_CONTROLS_FIX_20261221.md)。沿用 H03 Codex 成功機制（中文人物清單／腳下整人控制圈、G 平移、R Z 轉向、接地與姿勢保持、隨身道具跟隨）；要求原生 GUI 及右下代理控制各自實測，不以 Python 直接改座標冒充使用者操作。保留 Elea 當前未存取景、另存新版本不覆蓋 v002，測後還原並保持前景。原工具與母模型不改。修正尚待 Antigravity 本機執行及 Elea 親自驗收，未核准不鎖鏡、不作正式圖、不改 V6、S01B。
+
+---
+
 ## 2026-12-21｜Antigravity S02B 首次試行回報・取景台未正確開啟
 
 Elea 轉述 Antigravity：ART-03D-S02B 已建立場景和首次未核准灰模，尚待導演審定；本機 `ART-03D/S02B/S02B-director-town-v002-v001.blend` SHA256 `7306d3a241d938efa4160dd48974631efbead9b034442de83301f34fc3d981c7`、`S02B-preview-v001/clean-clay.png` SHA256 `28d7a95826aab6e8db1d548dd96934bd60c37251323b6ba71ef83aa48c567372`，scene.json、environment-check.json、project-understanding.md、checksum-manifest.json 尚在本機，未獨立讀取或校驗。Antigravity 回報來源雜湊未變、36鞋接地、12舊場景/300舊相機保留、ORTHO+CAMERA 解除導航鎖；Drive token invalid_grant，未上傳，Drive ART_BIBLE 未驗證。
