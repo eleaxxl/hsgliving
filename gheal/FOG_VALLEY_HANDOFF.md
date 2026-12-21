@@ -1,3 +1,9 @@
+## 2026-12-21｜V6 閱讀浮窗透明度滑軌
+
+依 Elea 指示，閱讀浮窗標題列新增透明度滑軌 0–50%、逐 1% 即時更新，預設 22%。只變更紙面 alpha，文字與按鈕不使用整體 opacity；保留 3px 背景模糊。獨立 localStorage 記住透明度（不改遊戲存檔），滑軌與標籤排除拖曳事件，浮窗拖曳、收合和插畫固定版型保留。GitHub 重讀一致，內嵌 JS 語法及模擬初始讀取、即時更新、上下限、儲存皆通過；實際 GUI/手機操作及 Pages 部署尚待驗證。備份分支 backup/fog-valley-pre-opacity-slider-20261221。試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=opacity-slider-20261221
+
+---
+
 ## 2026-12-21｜Codex → Antigravity 技術移交；S02B 人物操作根因已重現
 
 Elea 指示 Antigravity 負責模型／技術，Codex 後續依 Elea 實際取景繪圖；本次 Codex 只作診斷及移交，Antigravity 仍為 S02B active owner。
