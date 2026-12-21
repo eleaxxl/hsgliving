@@ -1,3 +1,9 @@
+## 2026-12-21｜ART-03D S02B｜核准取景資料包通過校驗，插畫候選待審
+
+Elea 透過 Antigravity 交付 S02B-v002 核准取景包。Codex 實際讀取本機 `ART-03D/S02B/ART-03D-S02B-v002-approved-package/`，十個清冊檔案的大小、MD5、SHA256 均相符；核准灰模 SHA256 `6ba45c1dabb8e4a0fca7c4bf380c32e166a7e7b260b20f83fe43a9472159fd56`。Elea 註解「守衛要面向火災現場，呈奔跑姿態，鎮長在守衛背後看著他」。依實際灰模及固定人物／B 風格參考完成候選插畫，保留救火傳水、落梁、缺角鐵鑰匙、雨夜火光。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S02B/illustration-candidate-v001/S02B-illustration-candidate-v001.png`，3246850 bytes、SHA256 `47c6d210df251b86617717e0042a9a9c6d94ce3a949b20df82ded5b594c8b8f4`。鎮長披風下緣超出畫框，待 Elea 視覺審核。構圖已核准，插畫尚未核准。Drive 授權後續補齊（not_uploaded）。原取景包、模型及 V6.0 保留，停在美術審核。
+
+---
+
 ## 2026-12-21｜S09 晾衣竿巷修正版歸檔並更新 V6
 
 Elea 指示「S09 這張圖有問題，換成修正的這一張」。原樣存入定稿圖 [EP01-S09-corrected-final-v002-20261221.webp](https://drive.google.com/file/d/1qCh61Z4hc4GlTG4vR_AHLM1ZvyRneRBs/view?usp=drivesdk)；1672×941、175334 bytes、SHA256 `57c1e6522e8d8b8fe48914dc89319c84aa80c12285d1eeb4e33ff1b665e51c04`、MD5 `ee36654145b317a69ac50e02f9ca4292`，Library 原檔與 Drive metadata 相符。S09 v001 原圖與既有模型保留；修正版未獨立比對 Blender 鏡位。V6 新素材 `gheal/fog-valley/assets/ep01-v6/S09-v002.webp`；mill 段落 0 展示 S09 v002、第 6 段換 S10 不變，僅改 S09 artURL，其他地圖、正文、分支、浮窗、存檔不變。更新清冊、試玩整合清冊、工作佇列。JS 語法通過，Pages 與實際畫面待驗證。備份分支 backup/fog-valley-pre-s09-corrected-20261221。試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=s09-corrected-20261221
