@@ -4729,7 +4729,7 @@
   "art03d_s02b": {
     "task_id": "ART-03D-S02B",
     "owner": "Elea director / Antigravity technical pilot",
-    "status": "viewfinder_visible_actor_controls_blocked_awaiting_fix",
+    "status": "codex_diagnosed_handoff_ready_awaiting_antigravity_real_gui_fix",
     "updated_date": "2026-12-21",
     "story_node": "fire_rescue",
     "story_paragraph_zero_based": 6,
@@ -4767,7 +4767,7 @@
       "reason": "rclone gdrive invalid_grant; Drive ART_BIBLE not verified"
     },
     "director_approval": null,
-    "stop": "Only fix character manipulation and GUI acceptance; preserve current live arrangement and save new version; no approval, no lock, no formal image, no V6 changes, no S01B changes.",
+    "stop": "Antigravity to execute repair and real GUI acceptance; stop at Elea free exploration. No approved camera or illustration or V6 changes.",
     "prior_actual_gui": {
       "status": "blocked",
       "evidence": "Elea: 有建立場景，但沒有正確打開我們那個取景工具",
@@ -4780,6 +4780,26 @@
       "reported_gui_screenshot_sha256": "cce0ace7ad8542464d848da7199c31ff2e116d8b8d5a63ee12422e001efcd34c",
       "reported_checks": "Existing startup script, V0.1.1, proxies=58, Chinese panel, camera 50mm trial / 38mm restore 3e-08, selection reported; self-report not independently verified."
     },
-    "actor_controls_fix_instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_S02B_ACTOR_CONTROLS_FIX_20261221.md"
+    "actor_controls_fix_instruction_path": "gheal/fog-valley-studio/ANTIGRAVITY_S02B_ACTOR_CONTROLS_FIX_20261221.md",
+    "technical_handoff": {
+      "guide": "gheal/fog-valley-studio/antigravity/README.md",
+      "local_directory": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/antigravity-handoff-20261221",
+      "diagnostic_file": "gheal/fog-valley-studio/antigravity/diagnostic-operator-tests.json",
+      "verified_source_v002_sha256": "81a71cdbac0c118c4b81a6fe859ec8c1322cd1658c7eb18c10c639162f473e30",
+      "cause": [
+        "left ORTHO show_extras=False / xray=False, native click selected hair instead of empty actor root",
+        "dynamic proxy selection default hidden V2 side keyhole; native selection does not auto-sync panel",
+        "attached prop control occludes actor root if large/in-front"
+      ],
+      "validated_on_diagnostic_copy": [
+        "Three actor native click, XY move (+0.25m X; Z locked), 15deg Z rotation, children and mayor key follow, other actors unchanged; panel X+0.20m/yaw+0.17 passed, restored",
+        "repair entrypoint tested on second independent diagnostic copy; reopened v003 UI extras/Xray/selection persist, camera exact",
+        "full 1920x1080 capture and technical-only package with actual map, overlays and checksum passed"
+      ],
+      "source_original_unchanged": true,
+      "actual_s02b_gui_acceptance_pending": true,
+      "next_owner": "Antigravity",
+      "next": "Run repair_s02b.py in actual current S02B GUI, versioned live backup, actual keyboard/mouse and dropdown testing and restore, reopen leave for Elea."
+    }
   }
 }
