@@ -1,3 +1,11 @@
+## 2026-12-21｜S01B 醫師的請託・Elea 確認取景及首張候選
+
+Elea 「取好了」後擷取實際 47.63mm 鏡位 (9.44,31.07,1.14)，守衛背／側面近景及門口醫師，燈點亮、火災前。保留完整相機矩陣及人物道具狀態。灰模、staging.blend、scene.json、校驗清單保存在 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001/`；staging SHA256 `3c819ca80d58c71465b3f45dd8d2ea08908ec38df101be4a42f166512074b8f6`，灰模 SHA256 `c57766e2348830b529c785a2f686253fae766d146624262b1d49bffcf5e25dc9`。
+
+Elea 看到灰模後指示「確認」，依既有 B 風格、核准人物肖像製作首張候選。近距離肩後視角，醫師圓框眼鏡、側分濕髮、短鬍、米灰衫深棕背心、袖口少量血跡，門外冷雨、室內暖光；聽診器沿本輪未建灰模之決定暫不繪。手勢及人物輪廓是依實際灰模繪畫詮釋。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001/S01B-illustration-candidate-v001.png`，2747143 bytes，SHA256 `e5974c06995b7e01808abd57416a8eb061fd9be42db568a60051156fe3ac85b5`。等待 Elea 視覺審核；尚未正式歸檔、上傳、修改 V6 或安排換圖。
+
+---
+
 ## 2026-12-21｜ART-03D S01B 醫師的請託・導演環境已備妥
 
 依 Elea 指示，讀取 S01B 專用指令與 V6.0 opening 正文。從 S04 實際守衛室工作檔建立獨立火前場景，等待自由取景。
