@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "scope": "EP01 illustrations",
   "policy": "ILLUSTRATION_MANAGEMENT.md",
   "folders": {
@@ -600,6 +600,40 @@
       ]
     },
     {
+      "id": "S03B",
+      "title": "老倉丁跪拾濕麥",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1W_6SRKA0Ix-WatMjGAmQkqf135Z9YszD",
+      "filename": "EP01-S03B-final-v001-20261222.webp",
+      "drive_url": "https://drive.google.com/file/d/1W_6SRKA0Ix-WatMjGAmQkqf135Z9YszD/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 via Director Studio; Codex candidate v001",
+      "camera_record": {
+        "shot_id": "S03B-v001",
+        "local_package": "DIRECTOR-STUDIO/shots/S03B/S03B-v001-approved-package/",
+        "approved_preview_sha256": "bdae8c23ae94901e7166fe00dc40d29e646417ae5f20ed88b6fd79b5bc109c7b",
+        "comment_verbatim": "老倉丁跪在糧倉前泥水裡，面前是破底濕麥袋與散落麥粒，想用手攏回袋口又停下來，神情哀怨",
+        "status": "Codex verified 10 package file hashes; supplied WebP not independently compared with local PNG or Blender; technical package Drive not_uploaded."
+      },
+      "approval_basis": "Elea「歸檔存入，請在『要求調查鑰匙』節點加上這張插圖」2026-12-22",
+      "game_integration": "mayor_inquiry: retain S03 from paragraph 0, switch to S03B at paragraph 6 (zero-based), old keeper kneeling in spilled grain; other mayor branches unchanged.",
+      "release_allowed": true,
+      "sha256": "2826772c6a3f464d4177eda0debd5ffa51f6418ba7ace47c96e721361a0cbb7f",
+      "md5": "654e7a7b373b589556f81ab19c3bfd48",
+      "bytes": 342450,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP locally hashed; SHA256/MD5/size match Drive metadata.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "story_section": "二｜屋簷下的鎮長・要求調查鑰匙",
+      "node_mapping": [
+        "mayor_inquiry"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S03B-v001.webp"
+    },
+    {
       "id": "S05",
       "title": "井邊的艾倫・井邊的手",
       "status": "approved_final",
@@ -720,14 +754,14 @@
     "S12B"
   ],
   "audit": {
-    "date": "2026-12-21",
-    "archived_total": 22,
+    "date": "2026-12-22",
+    "archived_total": 24,
     "counts": {
-      "approved_final": 12,
+      "approved_final": 14,
       "archived_final_candidate": 10
     },
     "held_review_candidates": 0,
-    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata. S01B original independently hashed and matched Drive metadata.",
+    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata. S01B original independently hashed and matched Drive metadata. S02B and S03B final WebP exact hashes matched Drive metadata.",
     "inventory": "ASSET_INVENTORY_20261220.md"
   },
   "historical_reference_notes": [
@@ -740,15 +774,15 @@
     }
   ],
   "production_milestone": {
-    "date": "2026-12-21",
-    "status": "23_preview_illustrations_including_intro_S01B_S02B",
+    "date": "2026-12-22",
+    "status": "24_preview_illustrations_including_intro_S01B_S02B_S03B",
     "next": "Elea V6.0 silent playtest; 10 archived candidates remain pending formal approval; audio separate."
   },
   "preview_integration": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "status": "preview_only_user_authorized",
     "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
-    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; S02B approved and mapped to C immediately; total 23 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged."
+    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; S02B approved and mapped to C immediately; total 23 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged. S03B approved and appended at mayor_inquiry paragraph 6; total 24 including intro, 14 approved, 10 preview-only candidates."
   },
   "retake_plan": {
     "date": "2026-12-20",

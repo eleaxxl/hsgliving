@@ -1,3 +1,11 @@
+## 2026-12-22｜S03B 正式定稿及「要求調查鑰匙」插畫補充
+
+Elea 指示「歸檔存入，請在『要求調查鑰匙』節點加上這張插圖」。原樣歸檔 [EP01-S03B-final-v001-20261222.webp](https://drive.google.com/file/d/1W_6SRKA0Ix-WatMjGAmQkqf135Z9YszD/view?usp=drivesdk)，1672×941、342450 bytes，SHA256 `2826772c6a3f464d4177eda0debd5ffa51f6418ba7ace47c96e721361a0cbb7f`、MD5 `654e7a7b373b589556f81ab19c3bfd48`；Library 原圖與 Drive metadata 完全相符。保留 Codex 原候選 PNG 及已核准取景包（技術包 Drive 尚未上傳，WebP 未與本機 PNG 或 Blender 獨立比對）。
+
+V6 新增 `gheal/fog-valley/assets/ep01-v6/S03B-v001.webp`。`mayor_inquiry` 第 0 段仍為 S03，讀到零起算第 6 段「火場裡有人搬出一袋濕麥子……」時依既有捲動切圖機制顯示 S03B；其他分支保留 S03。不改正文、介面、透明度、存檔、其他插畫或地圖。現共 24 張（含開場，14 定稿、10 限試玩候選，H06 不加）。更新插畫清冊、V6 整合清冊及工作佇列。試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=s03b-inquiry-20261222
+
+---
+
 ## 2026-12-22｜ART-03D S03B｜老倉丁跪拾濕麥候選待審
 
 Elea 指示 S03B 已取景，開始製圖。Codex 讀取導演工作室 `DIRECTOR-STUDIO/shots/S03B/S03B-v001-approved-package/`，實核十檔大小、MD5、SHA256 均相符，核准灰模 SHA256 `bdae8c23ae94901e7166fe00dc40d29e646417ae5f20ed88b6fd79b5bc109c7b`。依導演原句「老倉丁跪在糧倉前泥水裡，面前是破底濕麥袋與散落麥粒，想用手攏回袋口又停下來，神情哀怨」、固定老倉丁肖像及 S03 雨夜 B 風格繪製候選。檔案 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S03B/illustration-candidate-v001/S03B-illustration-candidate-v001.png`，3361349 bytes、SHA256 `167d60261660130dfbc04254559123935660b4ab5ef3feecd75a0346710f2f13`。麥袋比核准灰模稍大，左緣接近裁切；待 Elea 審核。 構圖已核准、插畫待審、Drive not_uploaded；原資料包、模型、正文及 V6 未修改。

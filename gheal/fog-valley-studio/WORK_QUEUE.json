@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-21",
+  "updated_date": "2026-12-22",
   "drive_root": "https://drive.google.com/drive/folders/133Sd7t90RzuRVA3TZIpy9ZvwvVYvSztg",
   "constraints": {
     "version": "1.3.2",
@@ -3456,13 +3456,13 @@
     "owner": "Elea / GPT",
     "path": "gheal/fog-valley-episode-1-v6-silent-preview.html",
     "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
-    "scope": "V6.0 silent playtest with 23 selected images (S01 intro screen plus 22 narrative images incl. S01B opening and S02B C fire_rescue); 13 approved, 10 preview-only candidates; H06 omitted.",
+    "scope": "V6.0 silent playtest with 24 selected images (S01 intro plus 23 narrative images, including S03B during mayor_inquiry); 14 approved, 10 preview-only candidates; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
     "next": "Elea complete V6.0 visual and branching playtest; audio separate and pending instruction",
     "latest_revision": {
-      "date": "2026-12-21",
-      "scope": "S02B v001 on entry to C fire_rescue; S02 A/B/D unchanged; 58 nodes, other artwork, layout, save unchanged",
-      "verification": "Original WebP SHA256/MD5 match Drive metadata, JS syntax and exact scene map / URL checks passed; live Pages visual pending."
+      "date": "2026-12-22",
+      "scope": "S03B v001 on paragraph 6 of mayor_inquiry; S03 remains initial illustration; other nodes, 58 node text, UI and saves unchanged.",
+      "verification": "Original WebP SHA256/MD5/size match Drive metadata; JS syntax and mapping checks; live Pages visual pending."
     }
   },
   "art03d_s01_retake": {
@@ -4921,7 +4921,7 @@
   "art03d_s03b": {
     "task_id": "ART-03D-S03B",
     "owner": "Elea director / Director Studio V0.1 staging / Codex illustration",
-    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "status": "approved_final_archived_v6_integrated",
     "story_node": "mayor_inquiry",
     "title": "老倉丁跪拾濕麥",
     "source_model": "TOWN-02 v002 via Director Studio",
@@ -4931,9 +4931,10 @@
       "comment_verbatim": "老倉丁跪在糧倉前泥水裡，面前是破底濕麥袋與散落麥粒，想用手攏回袋口又停下來，神情哀怨",
       "recorded_at": "2026-12-21T19:51:21.313927+00:00",
       "final_composition_approved": true,
-      "final_illustration_approved": false,
+      "final_illustration_approved": true,
       "local_package": "DIRECTOR-STUDIO/shots/S03B/S03B-v001-approved-package/",
-      "verification": "10 manifest files independently checked against bytes, MD5 and SHA256"
+      "verification": "10 manifest files independently checked against bytes, MD5 and SHA256",
+      "final_illustration_approval": "Elea「歸檔存入，請在『要求調查鑰匙』節點加上這張插圖」2026-12-22"
     },
     "illustration_candidate": {
       "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S03B/illustration-candidate-v001/S03B-illustration-candidate-v001.png",
@@ -4941,11 +4942,47 @@
       "md5": "690293bb665b1b1fd1cb10eb447b932f",
       "sha256": "167d60261660130dfbc04254559123935660b4ab5ef3feecd75a0346710f2f13",
       "review_note": "麥袋比核准灰模稍大，左緣接近裁切；待 Elea 審核。",
-      "status": "illustration_candidate_awaiting_Elea_visual_review"
+      "status": "historical_local_candidate_preserved"
     },
     "drive": {
       "status": "not_uploaded"
     },
-    "stop": "Await Elea visual review; do not deploy."
+    "stop": "Final artwork archived and V6 integrated. Technical 10-file package remains local, Drive not_uploaded.",
+    "updated_date": "2026-12-22",
+    "story_paragraph_zero_based": 6,
+    "final_asset": {
+      "id": "S03B",
+      "title": "老倉丁跪拾濕麥",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1W_6SRKA0Ix-WatMjGAmQkqf135Z9YszD",
+      "filename": "EP01-S03B-final-v001-20261222.webp",
+      "drive_url": "https://drive.google.com/file/d/1W_6SRKA0Ix-WatMjGAmQkqf135Z9YszD/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 via Director Studio; Codex candidate v001",
+      "camera_record": {
+        "shot_id": "S03B-v001",
+        "local_package": "DIRECTOR-STUDIO/shots/S03B/S03B-v001-approved-package/",
+        "approved_preview_sha256": "bdae8c23ae94901e7166fe00dc40d29e646417ae5f20ed88b6fd79b5bc109c7b",
+        "comment_verbatim": "老倉丁跪在糧倉前泥水裡，面前是破底濕麥袋與散落麥粒，想用手攏回袋口又停下來，神情哀怨",
+        "status": "Codex verified 10 package file hashes; supplied WebP not independently compared with local PNG or Blender; technical package Drive not_uploaded."
+      },
+      "approval_basis": "Elea「歸檔存入，請在『要求調查鑰匙』節點加上這張插圖」2026-12-22",
+      "game_integration": "mayor_inquiry: retain S03 from paragraph 0, switch to S03B at paragraph 6 (zero-based), old keeper kneeling in spilled grain; other mayor branches unchanged.",
+      "release_allowed": true,
+      "sha256": "2826772c6a3f464d4177eda0debd5ffa51f6418ba7ace47c96e721361a0cbb7f",
+      "md5": "654e7a7b373b589556f81ab19c3bfd48",
+      "bytes": 342450,
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP locally hashed; SHA256/MD5/size match Drive metadata.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "story_section": "二｜屋簷下的鎮長・要求調查鑰匙",
+      "node_mapping": [
+        "mayor_inquiry"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S03B-v001.webp"
+    }
   }
 }
