@@ -2743,7 +2743,7 @@
       "archived_final_candidate": 10
     },
     "status": "active",
-    "next": "S01B 序章補圖的導演環境已備妥；待 Elea 自由取景。其餘工作與 V6 不改。",
+    "next": "S01B 序章補圖已依 Elea 確認鏡位試畫，等待視覺審核，現有 V6 映射不變。",
     "s13_final_art": {
       "id": "S13",
       "title": "倉前草棚｜你相信我嗎",
@@ -4628,7 +4628,7 @@
   "art03d_s01b": {
     "task_id": "ART-03D-S01B",
     "scene": "S01B｜醫師的請託",
-    "status": "awaiting_Elea_free_exploration",
+    "status": "awaiting_Elea_visual_review",
     "owner": "Elea director / Codex",
     "story_node": "opening",
     "story_paragraph_zero_based": 2,
@@ -4659,9 +4659,36 @@
       "guard": "seated default/standing hidden, footwear ground checked",
       "viewfinder": "reopened actual Blender left ORTHO/right CAMERA; walls/roof, camera load, movement, lens, align, door, props verified; 1920x1080 Workbench"
     },
-    "director_approval": null,
-    "cloud_status": "local staging; no approved shot yet",
-    "stop": "Elea 自由取景；待取好了再擷取，不先畫、不改遊戲或清冊",
-    "updated_date": "2026-12-21"
+    "director_approval": {
+      "composition_authorization": "確認",
+      "scope": "Elea confirmation of displayed exact S01B clay; first candidate only; final illustration approval pending"
+    },
+    "cloud_status": "local candidate awaiting final approval",
+    "stop": "Await Elea visual review; no archive, game mapping, deployment or other changes.",
+    "updated_date": "2026-12-21",
+    "current_preview": {
+      "local_folder": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001",
+      "staging_sha256": "3c819ca80d58c71465b3f45dd8d2ea08908ec38df101be4a42f166512074b8f6",
+      "clay_sha256": "c57766e2348830b529c785a2f686253fae766d146624262b1d49bffcf5e25dc9",
+      "camera_location": [
+        9.44,
+        31.07,
+        1.14
+      ],
+      "lens_mm": 47.63,
+      "visible_actors": [
+        "guard seated",
+        "physician standing"
+      ],
+      "lamp_lit": true
+    },
+    "illustration_candidate": {
+      "local_path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/ART-03D/S01B/S01B-preview-v001/S01B-illustration-candidate-v001.png",
+      "sha256": "e5974c06995b7e01808abd57416a8eb061fd9be42db568a60051156fe3ac85b5",
+      "bytes": 2747143,
+      "md5": "9ef8a262d0f82426b0f423ad1fbd6f52",
+      "status": "awaiting_Elea_visual_review",
+      "notes": "B style tight over-shoulder; physician hand naturally open, upper-body crop artist interpretation; stethoscope unresolved and omitted."
+    }
   }
 }
