@@ -1,4 +1,4 @@
-# 霧谷紀事｜Antigravity 專案協作規則 v1.1
+# 霧谷紀事｜Antigravity 專案協作規則 v1.2
 
 更新：2026-12-21（台北時間）｜Elea 核准試行 GPT × Antigravity 分工，目標：節省 GPT／Codex 用量，而不降低品質。
 
@@ -66,4 +66,8 @@
 - 第一項 Antigravity 任務：[S02B 首次試行完整指令](gheal/fog-valley-studio/ANTIGRAVITY_ART03D_S02B_PILOT_20261221.md)。先讀懂完整計畫及全文、世界約束、所有角色與場景、既有模型與取景工作流程、V6/資產清冊與歷史決策；保存短摘要及來源版本。以最新 Elea 指示為準，不執行歷史文件中的舊任務。
 - 本次唯一灰模試案為 fire_rescue（C｜先去救火）終段：守衛交出水桶後回頭，鎮長朝原西側屋簷走、回頭招手、另一手緊握缺角鑰匙；雨夜火場、焦黑落梁作背景，與 S02 當眾指控、S03 私談分開。
 - **本次 Elea 明確允許先自行選一個初始探索鏡位並輸出一張 16:9 灰模**，這是 §4 常規先導演取景的單次特例；不視為 Elea 正式核准。完成後展示圖、開啟 Blender／Viewfinder，等待 Elea 構圖意見；不提前正式生圖或改 V6。
-- 實際使用 S02／S03 既有模型、另存獨立 S02B 工作檔，禁止重建城鎮或改來源。保存真實相機、姿態、道具、校驗清單、專案理解摘要與未驗證項。如本機權限／相容性受阻，據實回報。現在狀態 pilot_ready，尚未執行，待 Elea 交付 Antigravity。
+- 實際使用 S02／S03 既有模型、另存獨立 S02B 工作檔，禁止重建城鎮或改來源。保存真實相機、姿態、道具、校驗清單、專案理解摘要與未驗證項。如本機權限／相容性受阻，據實回報。現在 Antigravity 已回報 S02B 場景與首次灰模完成，仍待 Elea 審定；Elea 指出原取景工具未正確開啟，GUI 和 Drive 均待修復。
+
+## 7. 既有取景台必須實際啟動（S02B 試行回饋）
+
+- 原工具 CAM-01 Viewfinder V0.1.1 非單純 ORTHO+CAMERA 兩格視窗。依 [中文快速使用指南](https://docs.google.com/document/d/11SjNT8x7FLMgkpbdhOZCwygzdp3yHD7I/edit) 與 [取景台修正及驗收](gheal/fog-valley-studio/ANTIGRAVITY_S02B_VIEWFINDER_FIX_20261221.md)，使用本機既有專案源碼與啟動器 `/Volumes/FLBR/FogValleyStudio/tools/viewfinder_startup.py`，開啟 S02B 的「霧谷取景台」workspace、右上「▶ 啟動霧谷取景台」Run Script、右下「霧谷取景」中文頁籤。確認已存鏡位／相機控制實際可操作並附 GUI 截圖，復原暫測相機，保留前景供 Elea 直接取景。不得用腳本測試代替 GUI 驗收。原工具不改造、不全域安裝、不降低安全設定。Drive invalid_grant 另記 blocked，不阻礙本機開啟工作；先保留資料，等待授權修復或 Codex 單獨備份。
