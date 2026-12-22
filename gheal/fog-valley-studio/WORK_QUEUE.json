@@ -5046,5 +5046,39 @@
       ],
       "game_asset": "gheal/fog-valley/assets/ep01-v6/S05B-v001.webp"
     }
+  },
+  "art03d_s07b": {
+    "task_id": "ART-03D-S07B",
+    "owner": "Elea director / Director Studio V0.1 staging / Codex illustration",
+    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "story_node": "granary_book",
+    "title": "防火門外｜爭奪登記簿",
+    "source_preview": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S07B/S07B-preview-v001/clean-clay.png",
+      "sha256": "021664a6ddc7b739f626f583cf1c1be37a66ea85c4a5446f4c3a2fa8f42d34df",
+      "manifest_verified_files": 4,
+      "capture": "live Director Studio camera after Elea instruction; no locked approval package found",
+      "director_notes": "中景，火後白天清晨微光。場景在糧倉主倉與帳房之間的「防火門」外：畫面中央後方透過敞開／歪斜的防火門洞，可直接看到凌亂的火後帳房（倒伏的帳桌、摔開的抽屜、浸在黑水裡的紙張與焦黑殘木）。防火門外，守衛與老倉丁面對面：守衛雙手抓緊封皮燒焦的攤開登記簿不放，老倉丁神情緊繃伸手向前正要抽走帳本（腰間鑰匙串可見）；旁邊一名搬運工從左側探頭往兩人手裡的帳本看了一眼。畫面須清楚呈現三人互動與後方凌亂帳房。"
+    },
+    "director_instruction": "我要畫出兩人搶賬本的那種畫面，老倉丁要有點慌張，守衛盯著老倉丁，搬運工莫名其妙的表情",
+    "illustration_candidate": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S07B/illustration-candidate-v002/S07B-illustration-candidate-v002.png",
+      "bytes": 2971885,
+      "sha256": "3c20f0c7a5ab6f288eccbfa082c8274a1f97cd4397e45c9f1b118bd3dee21eaf",
+      "md5": "7d8dada2a3ab2e02b69c9b6f4cfa5c9f",
+      "review_note": "依正文修正右側帳桌為翻倒、抽屜摔開、紙張散落黑水，保留原三人構圖；帳本仍較灰模大。",
+      "status": "illustration_candidate_awaiting_Elea_visual_review",
+      "final_illustration_approved": false
+    },
+    "previous_candidate": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S07B/illustration-candidate-v001/S07B-illustration-candidate-v001.png",
+      "bytes": 3135414,
+      "sha256": "a144e2163c10a6318c16fad0325b0a411dc2522de048b01b97ff176fea4f42c8",
+      "md5": "d9938e564f91ae496c86838f39e4ff88"
+    },
+    "drive": {
+      "status": "not_uploaded"
+    },
+    "stop": "Await Elea visual review and separate archive authorization."
   }
 }
