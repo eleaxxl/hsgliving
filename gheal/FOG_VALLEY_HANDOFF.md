@@ -1,3 +1,9 @@
+## 2026-12-22｜ART-03D S05B｜艾倫扛木柱候選待審
+
+Elea 指示「S05B 製圖」。未找到正式鎖定包，Codex 直接擷取在開啟的 S05B 導演工作室實際相機（27.42mm），保留灰模及 staging，四個清冊項目大小、MD5、SHA256 均相符。灰模 SHA256 `b7306284571b12becdb212f128f61b198c5d279d6b95366652a0140be2133c2e`。依導演註解及固定艾倫肖像、S05 雨夜 B 風格繪製候選。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S05B/illustration-candidate-v001/S05B-illustration-candidate-v001.png`，3111936 bytes，SHA256 `b0748e73a72b66503e05b33ee81fdd4bcf55e82f011aab097b0b7eca45ecd6d7`。側門上方屋簷塌陷在實際近鏡裁切範圍外；兩根木柱與人物依現有鏡位繪製。 插畫待 Elea 審定，Drive not_uploaded；未改原城鎮、導演相機、正文或 V6。
+
+---
+
 ## 2026-12-22｜S03B 正式定稿及「要求調查鑰匙」插畫補充
 
 Elea 指示「歸檔存入，請在『要求調查鑰匙』節點加上這張插圖」。原樣歸檔 [EP01-S03B-final-v001-20261222.webp](https://drive.google.com/file/d/1W_6SRKA0Ix-WatMjGAmQkqf135Z9YszD/view?usp=drivesdk)，1672×941、342450 bytes，SHA256 `2826772c6a3f464d4177eda0debd5ffa51f6418ba7ace47c96e721361a0cbb7f`、MD5 `654e7a7b373b589556f81ab19c3bfd48`；Library 原圖與 Drive metadata 完全相符。保留 Codex 原候選 PNG 及已核准取景包（技術包 Drive 尚未上傳，WebP 未與本機 PNG 或 Blender 獨立比對）。
