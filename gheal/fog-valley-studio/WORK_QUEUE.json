@@ -4984,5 +4984,32 @@
       ],
       "game_asset": "gheal/fog-valley/assets/ep01-v6/S03B-v001.webp"
     }
+  },
+  "art03d_s05b": {
+    "task_id": "ART-03D-S05B",
+    "owner": "Elea director / Director Studio V0.1 staging / Codex illustration",
+    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "story_node": "eli_after",
+    "title": "艾倫扛木柱（側門倉牆下）",
+    "source_preview": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S05B/S05B-preview-v001/clean-clay.png",
+      "sha256": "b7306284571b12becdb212f128f61b198c5d279d6b95366652a0140be2133c2e",
+      "manifest_verified_files": 4,
+      "capture": "live Director Studio camera after Elea instruction S05B 製圖; no independently locked approval package at capture",
+      "director_notes": "中景。艾倫單膝跪在泥水裡，用左肩頂著長木柱正要起身，右手燙傷垂在身側、袖口滴水；低頭、表情漠然、帶著贖罪感。旁邊有兩名搬運工合力抬著一根長木柱走往側門，另有一名剛想過去幫忙卻被推開的搬運工站在一旁看著艾倫獨自抬起木柱。雨夜火已壓下、側門屋簷塌陷背景。"
+    },
+    "illustration_candidate": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S05B/illustration-candidate-v001/S05B-illustration-candidate-v001.png",
+      "bytes": 3111936,
+      "sha256": "b0748e73a72b66503e05b33ee81fdd4bcf55e82f011aab097b0b7eca45ecd6d7",
+      "md5": "448fac6b15988fcea5272052564d16b4",
+      "review_note": "側門上方屋簷塌陷在實際近鏡裁切範圍外；兩根木柱與人物依現有鏡位繪製。",
+      "status": "illustration_candidate_awaiting_Elea_visual_review",
+      "final_illustration_approved": false
+    },
+    "drive": {
+      "status": "not_uploaded"
+    },
+    "stop": "Await Elea visual review and separate archive authorization."
   }
 }
