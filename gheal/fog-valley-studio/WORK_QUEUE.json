@@ -3456,12 +3456,12 @@
     "owner": "Elea / GPT",
     "path": "gheal/fog-valley-episode-1-v6-silent-preview.html",
     "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
-    "scope": "V6.0 silent playtest with 25 selected images (S01 intro plus 24 narrative images including S05B at eli_after); 15 approved, 10 preview-only candidates; H06 omitted.",
+    "scope": "V6.0 silent playtest with 26 selected images (S01 intro plus 25 narrative images including S07B at granary_book); 16 approved, 10 preview-only candidates; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
     "next": "Elea complete V6.0 visual and branching playtest; audio separate and pending instruction",
     "latest_revision": {
       "date": "2026-12-22",
-      "scope": "S05B immediately at eli_after (艾倫扛木頭); other nodes, text, UI and saves unchanged.",
+      "scope": "S07B immediately at granary_book (檢查登記簿); other nodes, text, UI and saves unchanged.",
       "verification": "Original WebP SHA256/MD5/size match Drive metadata and local Git blob; JS syntax and map checks passed; live Pages visual pending."
     }
   },
@@ -5050,7 +5050,7 @@
   "art03d_s07b": {
     "task_id": "ART-03D-S07B",
     "owner": "Elea director / Director Studio V0.1 staging / Codex illustration",
-    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "status": "approved_final_archived_v6_integrated",
     "story_node": "granary_book",
     "title": "防火門外｜爭奪登記簿",
     "source_preview": {
@@ -5067,8 +5067,8 @@
       "sha256": "3c20f0c7a5ab6f288eccbfa082c8274a1f97cd4397e45c9f1b118bd3dee21eaf",
       "md5": "7d8dada2a3ab2e02b69c9b6f4cfa5c9f",
       "review_note": "依正文修正右側帳桌為翻倒、抽屜摔開、紙張散落黑水，保留原三人構圖；帳本仍較灰模大。",
-      "status": "illustration_candidate_awaiting_Elea_visual_review",
-      "final_illustration_approved": false
+      "status": "historical_local_candidate_preserved",
+      "final_illustration_approved": true
     },
     "previous_candidate": {
       "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S07B/illustration-candidate-v001/S07B-illustration-candidate-v001.png",
@@ -5079,6 +5079,41 @@
     "drive": {
       "status": "not_uploaded"
     },
-    "stop": "Await Elea visual review and separate archive authorization."
+    "stop": "Final artwork archived and V6 integrated; source preview and candidate local not_uploaded; no independently locked approval package.",
+    "updated_date": "2026-12-22",
+    "story_paragraph_zero_based": 0,
+    "final_asset": {
+      "id": "S07B",
+      "title": "防火門外｜爭奪登記簿",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1fTnEkynmChEfpyiXGbTHxfG_jpkSsJsb",
+      "filename": "EP01-S07B-final-v001-20261222.webp",
+      "drive_url": "https://drive.google.com/file/d/1fTnEkynmChEfpyiXGbTHxfG_jpkSsJsb/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 via Director Studio; Codex candidate v002 reported",
+      "camera_record": {
+        "source_preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S07B/S07B-preview-v001/clean-clay.png",
+        "preview_sha256": "021664a6ddc7b739f626f583cf1c1be37a66ea85c4a5446f4c3a2fa8f42d34df",
+        "director_notes": "中景，火後白天清晨微光。場景在糧倉主倉與帳房之間的「防火門」外：畫面中央後方透過敞開／歪斜的防火門洞，可直接看到凌亂的火後帳房（倒伏的帳桌、摔開的抽屜、浸在黑水裡的紙張與焦黑殘木）。防火門外，守衛與老倉丁面對面：守衛雙手抓緊封皮燒焦的攤開登記簿不放，老倉丁神情緊繃伸手向前正要抽走帳本（腰間鑰匙串可見）；旁邊一名搬運工從左側探頭往兩人手裡的帳本看了一眼。畫面須清楚呈現三人互動與後方凌亂帳房。",
+        "status": "Codex verified 4 manifest files, live camera 40.56mm; no independently locked approval package, supplied WebP not independently compared with source PNG or Blender; technical preview Drive not_uploaded."
+      },
+      "approval_basis": "Elea「歸檔存入，替換節點插畫，更新備忘錄」2026-12-22 after S07B visual review",
+      "game_integration": "V6.0 granary_book (檢查登記簿), paragraph 0; other S07 nodes unchanged.",
+      "release_allowed": true,
+      "sha256": "00f88ab88e2e72bade4d44df9c4a374a307476357765218f29093fa84fc7ba43",
+      "md5": "7bcb4ad580b27175e17f96aba6f46ace",
+      "bytes": 256274,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP independently hashed; SHA256/MD5/size match Drive metadata and local Git blob.",
+      "story_section": "四｜不該有的油味・檢查登記簿",
+      "node_mapping": [
+        "granary_book"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S07B-v001.webp"
+    }
   }
 }

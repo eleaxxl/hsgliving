@@ -336,6 +336,39 @@
       "node_mapping": null
     },
     {
+      "id": "S07B",
+      "title": "防火門外｜爭奪登記簿",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1fTnEkynmChEfpyiXGbTHxfG_jpkSsJsb",
+      "filename": "EP01-S07B-final-v001-20261222.webp",
+      "drive_url": "https://drive.google.com/file/d/1fTnEkynmChEfpyiXGbTHxfG_jpkSsJsb/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 via Director Studio; Codex candidate v002 reported",
+      "camera_record": {
+        "source_preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S07B/S07B-preview-v001/clean-clay.png",
+        "preview_sha256": "021664a6ddc7b739f626f583cf1c1be37a66ea85c4a5446f4c3a2fa8f42d34df",
+        "director_notes": "中景，火後白天清晨微光。場景在糧倉主倉與帳房之間的「防火門」外：畫面中央後方透過敞開／歪斜的防火門洞，可直接看到凌亂的火後帳房（倒伏的帳桌、摔開的抽屜、浸在黑水裡的紙張與焦黑殘木）。防火門外，守衛與老倉丁面對面：守衛雙手抓緊封皮燒焦的攤開登記簿不放，老倉丁神情緊繃伸手向前正要抽走帳本（腰間鑰匙串可見）；旁邊一名搬運工從左側探頭往兩人手裡的帳本看了一眼。畫面須清楚呈現三人互動與後方凌亂帳房。",
+        "status": "Codex verified 4 manifest files, live camera 40.56mm; no independently locked approval package, supplied WebP not independently compared with source PNG or Blender; technical preview Drive not_uploaded."
+      },
+      "approval_basis": "Elea「歸檔存入，替換節點插畫，更新備忘錄」2026-12-22 after S07B visual review",
+      "game_integration": "V6.0 granary_book (檢查登記簿), paragraph 0; other S07 nodes unchanged.",
+      "release_allowed": true,
+      "sha256": "00f88ab88e2e72bade4d44df9c4a374a307476357765218f29093fa84fc7ba43",
+      "md5": "7bcb4ad580b27175e17f96aba6f46ace",
+      "bytes": 256274,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP independently hashed; SHA256/MD5/size match Drive metadata and local Git blob.",
+      "story_section": "四｜不該有的油味・檢查登記簿",
+      "node_mapping": [
+        "granary_book"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S07B-v001.webp"
+    },
+    {
       "id": "S08A",
       "title": "老倉丁 A",
       "status": "archived_final_candidate",
@@ -787,13 +820,13 @@
   ],
   "audit": {
     "date": "2026-12-22",
-    "archived_total": 25,
+    "archived_total": 26,
     "counts": {
-      "approved_final": 15,
+      "approved_final": 16,
       "archived_final_candidate": 10
     },
     "held_review_candidates": 0,
-    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata. S01B original independently hashed and matched Drive metadata. S02B and S03B final WebP exact hashes matched Drive metadata. S05B final WebP exact hashes matched Drive metadata and Git blob.",
+    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata. S01B original independently hashed and matched Drive metadata. S02B and S03B final WebP exact hashes matched Drive metadata. S05B final WebP exact hashes matched Drive metadata and Git blob. S07B final WebP exact hashes matched Drive metadata and Git blob.",
     "inventory": "ASSET_INVENTORY_20261220.md"
   },
   "historical_reference_notes": [
@@ -807,14 +840,14 @@
   ],
   "production_milestone": {
     "date": "2026-12-22",
-    "status": "25_preview_illustrations_including_intro_S01B_S02B_S03B_S05B",
+    "status": "26_preview_illustrations_including_intro_S01B_S02B_S03B_S05B_S07B",
     "next": "Elea V6.0 silent playtest; 10 archived candidates remain pending formal approval; audio separate."
   },
   "preview_integration": {
     "date": "2026-12-22",
     "status": "preview_only_user_authorized",
     "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
-    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; S02B approved and mapped to C immediately; total 23 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged. S03B approved and appended at mayor_inquiry paragraph 6; total 24 including intro, 14 approved, 10 preview-only candidates. S05B approved and mapped eli_after immediately, S05 retained in all other nodes; total 25 including intro (15 approved, 10 preview-only candidates)."
+    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; S02B approved and mapped to C immediately; total 23 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged. S03B approved and appended at mayor_inquiry paragraph 6; total 24 including intro, 14 approved, 10 preview-only candidates. S05B approved and mapped eli_after immediately, S05 retained in all other nodes; total 25 including intro (15 approved, 10 preview-only candidates). S07B approved and mapped granary_book immediately, S07 retained in its other nodes; total 26 including intro (16 approved, 10 preview-only candidates)."
   },
   "retake_plan": {
     "date": "2026-12-20",

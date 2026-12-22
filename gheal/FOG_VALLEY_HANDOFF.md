@@ -1,3 +1,11 @@
+## 2026-12-22｜S07B 正式定稿及「檢查登記簿」節點換圖
+
+Elea 指示「歸檔存入，替換節點插畫，更新備忘錄」。原樣歸檔 [EP01-S07B-final-v001-20261222.webp](https://drive.google.com/file/d/1fTnEkynmChEfpyiXGbTHxfG_jpkSsJsb/view?usp=drivesdk)，1672×941、256274 bytes、SHA256 `00f88ab88e2e72bade4d44df9c4a374a307476357765218f29093fa84fc7ba43`、MD5 `7bcb4ad580b27175e17f96aba6f46ace`；Library 原圖與 Drive metadata 及 Git blob 校驗一致。保留 Codex 原候選與取景資料；本次未有正式鎖鏡包，原本機技術資料仍 not_uploaded，WebP 未與本機 PNG 或 Blender 獨立比對。
+
+V6 新增 `gheal/fog-valley/assets/ep01-v6/S07B-v001.webp`，「檢查登記簿」（搶賑本／爭奪帳本，`granary_book`）進入即顯示 S07B，其他帳房分支仍沿用原圖。正文、閱讀介面及存檔均不變。現有 26 張（含開場，16 定稿，10 限試玩候選，H06 不加）。更新插畫清冊、V6 整合清冊及工作佇列。試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=s07b-20261222
+
+---
+
 ## 2026-12-22｜ART-03D S07B｜防火門外爭奪登記簿候選待審
 
 Elea 指示「我要畫出兩人搶賬本的那種畫面，老倉丁要有點慌張，守衛盯著老倉丁，搬運工莫名其妙的表情」。由導演工作室實際 S07B 相機（40.56mm）擷取灰模，四檔校驗相符，SHA256 `021664a6ddc7b739f626f583cf1c1be37a66ea85c4a5446f4c3a2fa8f42d34df`，正式鎖定包尚未建立。依正文及固定人物 B 風格完成候選 v001，另存 v002 局部修正倒伏帳桌、抽屜及泡水紙張。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S07B/illustration-candidate-v002/S07B-illustration-candidate-v002.png`，2971885 bytes，SHA256 `3c20f0c7a5ab6f288eccbfa082c8274a1f97cd4397e45c9f1b118bd3dee21eaf`；依正文修正右側帳桌為翻倒、抽屜摔開、紙張散落黑水，保留原三人構圖；帳本仍較灰模大。 等待 Elea 美術審核，Drive not_uploaded；原模型、小說及 V6 保留。
