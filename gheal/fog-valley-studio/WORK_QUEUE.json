@@ -3456,13 +3456,13 @@
     "owner": "Elea / GPT",
     "path": "gheal/fog-valley-episode-1-v6-silent-preview.html",
     "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
-    "scope": "V6.0 silent playtest with 24 selected images (S01 intro plus 23 narrative images, including S03B during mayor_inquiry); 14 approved, 10 preview-only candidates; H06 omitted.",
+    "scope": "V6.0 silent playtest with 25 selected images (S01 intro plus 24 narrative images including S05B at eli_after); 15 approved, 10 preview-only candidates; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
     "next": "Elea complete V6.0 visual and branching playtest; audio separate and pending instruction",
     "latest_revision": {
       "date": "2026-12-22",
-      "scope": "S03B v001 on paragraph 6 of mayor_inquiry; S03 remains initial illustration; other nodes, 58 node text, UI and saves unchanged.",
-      "verification": "Original WebP SHA256/MD5/size match Drive metadata; JS syntax and mapping checks; live Pages visual pending."
+      "scope": "S05B immediately at eli_after (艾倫扛木頭); other nodes, text, UI and saves unchanged.",
+      "verification": "Original WebP SHA256/MD5/size match Drive metadata and local Git blob; JS syntax and map checks passed; live Pages visual pending."
     }
   },
   "art03d_s01_retake": {
@@ -4988,7 +4988,7 @@
   "art03d_s05b": {
     "task_id": "ART-03D-S05B",
     "owner": "Elea director / Director Studio V0.1 staging / Codex illustration",
-    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "status": "approved_final_archived_v6_integrated",
     "story_node": "eli_after",
     "title": "艾倫扛木柱（側門倉牆下）",
     "source_preview": {
@@ -5004,12 +5004,47 @@
       "sha256": "b0748e73a72b66503e05b33ee81fdd4bcf55e82f011aab097b0b7eca45ecd6d7",
       "md5": "448fac6b15988fcea5272052564d16b4",
       "review_note": "側門上方屋簷塌陷在實際近鏡裁切範圍外；兩根木柱與人物依現有鏡位繪製。",
-      "status": "illustration_candidate_awaiting_Elea_visual_review",
-      "final_illustration_approved": false
+      "status": "historical_local_candidate_preserved",
+      "final_illustration_approved": true
     },
     "drive": {
       "status": "not_uploaded"
     },
-    "stop": "Await Elea visual review and separate archive authorization."
+    "stop": "Final artwork archived and V6 integrated; source preview and candidate local not_uploaded; no independently locked approval package.",
+    "updated_date": "2026-12-22",
+    "story_paragraph_zero_based": 0,
+    "final_asset": {
+      "id": "S05B",
+      "title": "艾倫扛木頭",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1kuipoHz6F75sldPs-JvYMToTrBkiCtmZ",
+      "filename": "EP01-S05B-final-v001-20261222.webp",
+      "drive_url": "https://drive.google.com/file/d/1kuipoHz6F75sldPs-JvYMToTrBkiCtmZ/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 via Director Studio; Codex candidate v001",
+      "camera_record": {
+        "source_preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S05B/S05B-preview-v001/clean-clay.png",
+        "preview_sha256": "b7306284571b12becdb212f128f61b198c5d279d6b95366652a0140be2133c2e",
+        "director_notes": "中景。艾倫單膝跪在泥水裡，用左肩頂著長木柱正要起身，右手燙傷垂在身側、袖口滴水；低頭、表情漠然、帶著贖罪感。旁邊有兩名搬運工合力抬著一根長木柱走往側門，另有一名剛想過去幫忙卻被推開的搬運工站在一旁看著艾倫獨自抬起木柱。雨夜火已壓下、側門屋簷塌陷背景。",
+        "status": "Codex verified 4 manifest files, live camera 27.42mm; no independently locked approval package, supplied WebP not independently compared with source PNG or Blender; technical preview Drive not_uploaded."
+      },
+      "approval_basis": "Elea「存入歸檔，在那個節點放上這張圖」2026-12-22 after S05B visual review",
+      "game_integration": "V6.0 eli_after (共同節點｜艾倫扛木頭), paragraph 0; well and other S05 nodes unchanged.",
+      "release_allowed": true,
+      "sha256": "ede88727f4c6ecb698890043d57c0ae6a317acff8a9d53cb621a1299f054a650",
+      "md5": "a35b92de1e9b3d5651df2d436274f7ef",
+      "bytes": 283010,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP independently hashed; SHA256/MD5/size match Drive metadata and local Git blob.",
+      "story_section": "三｜井邊的手・艾倫扛木頭",
+      "node_mapping": [
+        "eli_after"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S05B-v001.webp"
+    }
   }
 }

@@ -1,3 +1,11 @@
+## 2026-12-22｜S05B 正式定稿及「艾倫扛木頭」插畫
+
+Elea 指示「存入歸檔，在那個節點放上這張圖」。原樣歸檔 [EP01-S05B-final-v001-20261222.webp](https://drive.google.com/file/d/1kuipoHz6F75sldPs-JvYMToTrBkiCtmZ/view?usp=drivesdk)，1672×941、283010 bytes、SHA256 `ede88727f4c6ecb698890043d57c0ae6a317acff8a9d53cb621a1299f054a650`、MD5 `a35b92de1e9b3d5651df2d436274f7ef`；Library 原圖與 Drive metadata 及 Git blob 校驗一致。保留 Codex 原候選與取景資料；本次未有正式鎖鏡包，原本機技術資料仍 not_uploaded，WebP 未與本機 PNG 或 Blender 獨立比對。
+
+V6 新增 `gheal/fog-valley/assets/ep01-v6/S05B-v001.webp`，共同節點「艾倫扛木頭」(`eli_after`) 進入即顯示 S05B，井邊的 S05 及其他分支不變。正文、閱讀介面及存檔均不變。現有 25 張（含開場，15 定稿，10 限試玩候選，H06 不加）。更新插畫清冊、V6 整合清冊及工作佇列。試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=s05b-20261222
+
+---
+
 ## 2026-12-22｜ART-03D S05B｜艾倫扛木柱候選待審
 
 Elea 指示「S05B 製圖」。未找到正式鎖定包，Codex 直接擷取在開啟的 S05B 導演工作室實際相機（27.42mm），保留灰模及 staging，四個清冊項目大小、MD5、SHA256 均相符。灰模 SHA256 `b7306284571b12becdb212f128f61b198c5d279d6b95366652a0140be2133c2e`。依導演註解及固定艾倫肖像、S05 雨夜 B 風格繪製候選。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S05B/illustration-candidate-v001/S05B-illustration-candidate-v001.png`，3111936 bytes，SHA256 `b0748e73a72b66503e05b33ee81fdd4bcf55e82f011aab097b0b7eca45ecd6d7`。側門上方屋簷塌陷在實際近鏡裁切範圍外；兩根木柱與人物依現有鏡位繪製。 插畫待 Elea 審定，Drive not_uploaded；未改原城鎮、導演相機、正文或 V6。

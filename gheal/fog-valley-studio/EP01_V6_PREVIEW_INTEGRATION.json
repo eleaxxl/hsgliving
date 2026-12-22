@@ -3,7 +3,7 @@
   "date": "2026-12-20",
   "base": "c7e8a16104f1fa36e3cf0e000473850bebf93ce1",
   "html": "gheal/fog-valley-episode-1-v6-silent-preview.html",
-  "scope": "V6.0 silent playtest with 24 selected images (S01 intro plus 23 narrative images, including S03B during mayor_inquiry); 14 approved, 10 preview-only candidates; H06 omitted.",
+  "scope": "V6.0 silent playtest with 25 selected images (S01 intro plus 24 narrative images including S05B at eli_after); 15 approved, 10 preview-only candidates; H06 omitted.",
   "assets": [
     {
       "id": "H05",
@@ -182,6 +182,13 @@
       "git_blob": "64f36b852748442b11975e37f9f752be4c43f385",
       "version": "v001",
       "original_sha256": "2826772c6a3f464d4177eda0debd5ffa51f6418ba7ace47c96e721361a0cbb7f"
+    },
+    {
+      "id": "S05B",
+      "path": "gheal/fog-valley/assets/ep01-v6/S05B-v001.webp",
+      "git_blob": "fa1fb79a21b3720c5e2f828117c95c20c7bd696c",
+      "version": "v001",
+      "original_sha256": "ede88727f4c6ecb698890043d57c0ae6a317acff8a9d53cb621a1299f054a650"
     }
   ],
   "node_art_stages": {
@@ -238,7 +245,7 @@
     "eli_after": [
       [
         0,
-        "S05"
+        "S05B"
       ]
     ],
     "granary": [
@@ -589,8 +596,8 @@
   "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas.",
   "latest_revision": {
     "date": "2026-12-22",
-    "scope": "S03B v001 on paragraph 6 of mayor_inquiry; S03 remains initial illustration; other nodes, 58 node text, UI and saves unchanged.",
-    "verification": "Original WebP SHA256/MD5/size match Drive metadata; JS syntax and mapping checks; live Pages visual pending."
+    "scope": "S05B immediately at eli_after (艾倫扛木頭); other nodes, text, UI and saves unchanged.",
+    "verification": "Original WebP SHA256/MD5/size match Drive metadata and local Git blob; JS syntax and map checks passed; live Pages visual pending."
   },
   "intro_screen_art": {
     "id": "S01",

@@ -648,7 +648,7 @@
         "status": "Final user-supplied WebP visually approved; no final camera/staging receipt in current handoff, not independently compared."
       },
       "approval_basis": "Elea「存檔，並且替換。然後更新 V6.0，推上 GitHub，再讓我試玩。」2026-12-21 following GPT visual review",
-      "game_integration": "V6.0 preview mapped well and all seven related nodes; existing S04→S05 switches and later shared art retained",
+      "game_integration": "V6.0 preview mapped well and related nodes; existing S04→S05 switches retained; eli_after uses S05B from 2026-12-22.",
       "release_allowed": true,
       "sha256": "2466fe8b14a6848f13b82ef95031a638ea75eaeebd3cd1a7893deceecc4dc5fa",
       "md5": "906c501a66f1f2151b9aecf7262bec58",
@@ -660,7 +660,6 @@
         "guard_eli",
         "guard_help",
         "well",
-        "eli_after",
         "eli_hide",
         "eli_together",
         "eli_attack",
@@ -686,6 +685,39 @@
           "disposition": "historical candidate; original Drive file and V6 initial Git asset preserved, not retroactively approved"
         }
       ]
+    },
+    {
+      "id": "S05B",
+      "title": "艾倫扛木頭",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1kuipoHz6F75sldPs-JvYMToTrBkiCtmZ",
+      "filename": "EP01-S05B-final-v001-20261222.webp",
+      "drive_url": "https://drive.google.com/file/d/1kuipoHz6F75sldPs-JvYMToTrBkiCtmZ/view?usp=drivesdk",
+      "model_version": "TOWN-02 v002 via Director Studio; Codex candidate v001",
+      "camera_record": {
+        "source_preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S05B/S05B-preview-v001/clean-clay.png",
+        "preview_sha256": "b7306284571b12becdb212f128f61b198c5d279d6b95366652a0140be2133c2e",
+        "director_notes": "中景。艾倫單膝跪在泥水裡，用左肩頂著長木柱正要起身，右手燙傷垂在身側、袖口滴水；低頭、表情漠然、帶著贖罪感。旁邊有兩名搬運工合力抬著一根長木柱走往側門，另有一名剛想過去幫忙卻被推開的搬運工站在一旁看著艾倫獨自抬起木柱。雨夜火已壓下、側門屋簷塌陷背景。",
+        "status": "Codex verified 4 manifest files, live camera 27.42mm; no independently locked approval package, supplied WebP not independently compared with source PNG or Blender; technical preview Drive not_uploaded."
+      },
+      "approval_basis": "Elea「存入歸檔，在那個節點放上這張圖」2026-12-22 after S05B visual review",
+      "game_integration": "V6.0 eli_after (共同節點｜艾倫扛木頭), paragraph 0; well and other S05 nodes unchanged.",
+      "release_allowed": true,
+      "sha256": "ede88727f4c6ecb698890043d57c0ae6a317acff8a9d53cb621a1299f054a650",
+      "md5": "a35b92de1e9b3d5651df2d436274f7ef",
+      "bytes": 283010,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP independently hashed; SHA256/MD5/size match Drive metadata and local Git blob.",
+      "story_section": "三｜井邊的手・艾倫扛木頭",
+      "node_mapping": [
+        "eli_after"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S05B-v001.webp"
     },
     {
       "id": "S01B",
@@ -755,13 +787,13 @@
   ],
   "audit": {
     "date": "2026-12-22",
-    "archived_total": 24,
+    "archived_total": 25,
     "counts": {
-      "approved_final": 14,
+      "approved_final": 15,
       "archived_final_candidate": 10
     },
     "held_review_candidates": 0,
-    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata. S01B original independently hashed and matched Drive metadata. S02B and S03B final WebP exact hashes matched Drive metadata.",
+    "verification": "18 existing archived entries verified by Drive ID, filename, parent, bytes, MD5 and SHA256 metadata in S14 audit; S15 added with matching locally calculated hashes and Drive metadata. S14/S15 local inputs independently hashed; other existing images not downloaded/rehashed or reapproved. S01/S02/S03 retakes: supplied originals independently hashed and matched Drive metadata; historical versions retained. S04 retake: supplied original independently hashed and matched Drive metadata. S05 retake: supplied original independently hashed and matched Drive metadata. S01B original independently hashed and matched Drive metadata. S02B and S03B final WebP exact hashes matched Drive metadata. S05B final WebP exact hashes matched Drive metadata and Git blob.",
     "inventory": "ASSET_INVENTORY_20261220.md"
   },
   "historical_reference_notes": [
@@ -775,14 +807,14 @@
   ],
   "production_milestone": {
     "date": "2026-12-22",
-    "status": "24_preview_illustrations_including_intro_S01B_S02B_S03B",
+    "status": "25_preview_illustrations_including_intro_S01B_S02B_S03B_S05B",
     "next": "Elea V6.0 silent playtest; 10 archived candidates remain pending formal approval; audio separate."
   },
   "preview_integration": {
     "date": "2026-12-22",
     "status": "preview_only_user_authorized",
     "manifest": "EP01_V6_PREVIEW_INTEGRATION.json",
-    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; S02B approved and mapped to C immediately; total 23 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged. S03B approved and appended at mayor_inquiry paragraph 6; total 24 including intro, 14 approved, 10 preview-only candidates."
+    "note": "Elea approved all selected assets for silent preview; S01–S05 v002 explicitly approved and replaced; remaining 10 candidate release flags unchanged; H06 omitted. S01 moved to introScreen; S01B approved and mapped opening; S02B approved and mapped to C immediately; total 23 including intro. S09 v002 corrected by Elea 2026-12-21; mapping unchanged. S03B approved and appended at mayor_inquiry paragraph 6; total 24 including intro, 14 approved, 10 preview-only candidates. S05B approved and mapped eli_after immediately, S05 retained in all other nodes; total 25 including intro (15 approved, 10 preview-only candidates)."
   },
   "retake_plan": {
     "date": "2026-12-20",
