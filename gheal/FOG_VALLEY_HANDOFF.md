@@ -1,3 +1,9 @@
+## 2026-12-23｜V6 閱讀視窗操作提示
+
+Elea 指示在閱讀視窗上新增「閱讀視窗可以浮動也可以調整透明度」。已於透明度滑軌下方加入常駐小字提示，保留既有拖曳、透明度、收合、插畫版型與全部正文／存檔行為；無聲試玩版其餘功能不變。JS 語法檢查通過；Pages 實際畫面待驗收。
+
+---
+
 ## 2026-12-22｜S07B 正式定稿及「檢查登記簿」節點換圖
 
 Elea 指示「歸檔存入，替換節點插畫，更新備忘錄」。原樣歸檔 [EP01-S07B-final-v001-20261222.webp](https://drive.google.com/file/d/1fTnEkynmChEfpyiXGbTHxfG_jpkSsJsb/view?usp=drivesdk)，1672×941、256274 bytes、SHA256 `00f88ab88e2e72bade4d44df9c4a374a307476357765218f29093fa84fc7ba43`、MD5 `7bcb4ad580b27175e17f96aba6f46ace`；Library 原圖與 Drive metadata 及 Git blob 校驗一致。保留 Codex 原候選與取景資料；本次未有正式鎖鏡包，原本機技術資料仍 not_uploaded，WebP 未與本機 PNG 或 Blender 獨立比對。
