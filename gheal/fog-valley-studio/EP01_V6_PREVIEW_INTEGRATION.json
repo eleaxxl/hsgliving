@@ -3,7 +3,7 @@
   "date": "2026-12-20",
   "base": "c7e8a16104f1fa36e3cf0e000473850bebf93ce1",
   "html": "gheal/fog-valley-episode-1-v6-silent-preview.html",
-  "scope": "V6.0 silent playtest with 26 selected images (S01 intro plus 25 narrative images including S07B at granary_book); 16 approved, 10 preview-only candidates; H06 omitted.",
+  "scope": "V6.0 silent playtest with 27 selected images (S01 intro plus 26 narrative images including S10C); 17 approved, 10 preview-only candidates; H06 omitted.",
   "assets": [
     {
       "id": "H05",
@@ -196,6 +196,13 @@
       "git_blob": "15879f5a81a6542c4725bcc092045ad1607a8b00",
       "version": "v001",
       "original_sha256": "00f88ab88e2e72bade4d44df9c4a374a307476357765218f29093fa84fc7ba43"
+    },
+    {
+      "id": "S10C",
+      "path": "gheal/fog-valley/assets/ep01-v6/S10C-v001.webp",
+      "git_blob": "e2430b26c0c9c952ff65765b1e4146e19584ec6a",
+      "version": "v001",
+      "original_sha256": "0ff5217a4a9a10641fd608b283956da9f785eca91892f3c96257a4985e980f0a"
     }
   ],
   "node_art_stages": {
@@ -305,8 +312,8 @@
         "S09"
       ],
       [
-        6,
-        "S10"
+        5,
+        "S10C"
       ]
     ],
     "mira_after": [
@@ -602,9 +609,9 @@
   "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
   "maps": "prior V5.1 player atlas preserved, prior classical patrol map restored inline guardroom/granary. Frozen PLAN-01 v002 engineering map remains unchanged, not synced to atlas.",
   "latest_revision": {
-    "date": "2026-12-22",
-    "scope": "S07B immediately at granary_book (檢查登記簿); other nodes, text, UI and saves unchanged.",
-    "verification": "Original WebP SHA256/MD5/size match Drive metadata and local Git blob; JS syntax and map checks passed; live Pages visual pending."
+    "date": "2026-12-26",
+    "scope": "V6.0 mill（五｜七行）：段落 0 S09；婦人議論結束後段落 5（零起算）切 S10C，保持至選項；A/B/C/D 任一選項進入對話節點時切 S10。",
+    "verification": "Exact WebP SHA256/MD5/size match Drive metadata; Git blob SHA verified; JS syntax, unchanged story and four branch mappings passed; live Pages visual pending."
   },
   "intro_screen_art": {
     "id": "S01",

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_date": "2026-12-22",
+  "updated_date": "2026-12-26",
   "drive_root": "https://drive.google.com/drive/folders/133Sd7t90RzuRVA3TZIpy9ZvwvVYvSztg",
   "constraints": {
     "version": "1.3.2",
@@ -3456,13 +3456,13 @@
     "owner": "Elea / GPT",
     "path": "gheal/fog-valley-episode-1-v6-silent-preview.html",
     "preview_manifest": "gheal/fog-valley-studio/EP01_V6_PREVIEW_INTEGRATION.json",
-    "scope": "V6.0 silent playtest with 26 selected images (S01 intro plus 25 narrative images including S07B at granary_book); 16 approved, 10 preview-only candidates; H06 omitted.",
+    "scope": "V6.0 silent playtest with 27 selected images (S01 intro plus 26 narrative images including S10C); 17 approved, 10 preview-only candidates; H06 omitted.",
     "verification": "21 original SHA256 verified; Node mock DOM tested 58 reachable nodes, all code imports/exports, mapped assets and stage transitions, back; no browser visual test yet",
     "next": "Elea complete V6.0 visual and branching playtest; audio separate and pending instruction",
     "latest_revision": {
-      "date": "2026-12-22",
-      "scope": "S07B immediately at granary_book (檢查登記簿); other nodes, text, UI and saves unchanged.",
-      "verification": "Original WebP SHA256/MD5/size match Drive metadata and local Git blob; JS syntax and map checks passed; live Pages visual pending."
+      "date": "2026-12-26",
+      "scope": "V6.0 mill（五｜七行）：段落 0 S09；婦人議論結束後段落 5（零起算）切 S10C，保持至選項；A/B/C/D 任一選項進入對話節點時切 S10。",
+      "verification": "Exact WebP SHA256/MD5/size match Drive metadata; Git blob SHA verified; JS syntax, unchanged story and four branch mappings passed; live Pages visual pending."
     }
   },
   "art03d_s01_retake": {
@@ -5120,7 +5120,7 @@
     "task_id": "ART-03D-S10C",
     "title": "米拉火災回憶",
     "story_node": "mill",
-    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "status": "approved_final_integrated_v6",
     "source_preview": {
       "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S10C/S10C-preview-v001/clean-clay.png",
       "sha256": "e14b53f98a0a7420aaa95e8dc20faa88f0c7ad41a4c0d81d2dd1f0041cac75e7",
@@ -5132,10 +5132,48 @@
       "sha256": "a72d221acd3a45d6ee571b2de110f8a146fdba53b256287df6244197efe31be0",
       "md5": "1d220a77e8a27a5dd01c3b0781659e5a",
       "review_note": "米拉前伸的右手比灰模伸得更遠；燃燒落梁在畫中斜搭於帳房後方。",
-      "final_illustration_approved": false
+      "final_illustration_approved": true,
+      "approval_note": "Elea approved supplied WebP for final; original PNG retained; exact equivalence not independently verified."
     },
     "drive": {
-      "status": "not_uploaded"
+      "status": "final_webp_uploaded_verified",
+      "technical_package_status": "not_uploaded",
+      "final_webp_id": "1-U5h_2wTio5NKD-cwuuH_QZ1vNzU_g8U"
+    },
+    "updated_date": "2026-12-26",
+    "story_paragraph_zero_based": 5,
+    "final_asset": {
+      "id": "S10C",
+      "title": "米拉火災回憶",
+      "status": "approved_final",
+      "version": "v001",
+      "drive_id": "1-U5h_2wTio5NKD-cwuuH_QZ1vNzU_g8U",
+      "filename": "EP01-S10C-final-v001-20261226.webp",
+      "drive_url": "https://drive.google.com/file/d/1-U5h_2wTio5NKD-cwuuH_QZ1vNzU_g8U/view?usp=drivesdk",
+      "model_version": "Director Studio S10C; Codex candidate v001 reported",
+      "camera_record": {
+        "source_preview": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S10C/S10C-preview-v001/clean-clay.png",
+        "preview_sha256": "e14b53f98a0a7420aaa95e8dc20faa88f0c7ad41a4c0d81d2dd1f0041cac75e7",
+        "lens_mm": 41.96,
+        "status": "Codex reported 4 manifest files verified; user WebP not independently compared to local PNG or Blender; technical packages not_uploaded."
+      },
+      "approval_basis": "Elea 2026-12-26「推進吧，歸檔存入，寫備忘錄，然後更新遊戲」；此前審定議論後切火災回憶，四選項共用 S10。",
+      "game_integration": "V6.0 mill（五｜七行）：段落 0 S09；婦人議論結束後段落 5（零起算）切 S10C，保持至選項；A/B/C/D 任一選項進入對話節點時切 S10。",
+      "release_allowed": true,
+      "sha256": "0ff5217a4a9a10641fd608b283956da9f785eca91892f3c96257a4985e980f0a",
+      "md5": "db7483c4de215a062d18820fa66f9ca2",
+      "bytes": 236172,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "drive_parent_id": "1tJMtf1NBwxNZ_BtGB8mZA2Ir4GiCuzTy",
+      "checksum_source": "Exact Library WebP independently hashed; SHA256/MD5/size match Drive metadata and Git blob SHA.",
+      "story_section": "五｜七行",
+      "node_mapping": [
+        "mill"
+      ],
+      "game_asset": "gheal/fog-valley/assets/ep01-v6/S10C-v001.webp"
     }
   }
 }

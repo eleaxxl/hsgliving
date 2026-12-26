@@ -1,3 +1,13 @@
+## 2026-12-26｜S10C 正式定稿及〈七行〉回憶轉場
+
+Elea 審定：長篇對話不必為每個選項另作插畫；應以敘事節奏安排鏡頭，穿插事件回憶，玩家作出選擇時返回現實。S10C 米拉於著火帳房奔逃正式歸檔 [EP01-S10C-final-v001-20261226.webp](https://drive.google.com/file/d/1-U5h_2wTio5NKD-cwuuH_QZ1vNzU_g8U/view?usp=drivesdk)，1672×941、236172 bytes、SHA256 `0ff5217a4a9a10641fd608b283956da9f785eca91892f3c96257a4985e980f0a`、MD5 `db7483c4de215a062d18820fa66f9ca2`；Library 原圖、Drive metadata、Git blob 校驗一致。原 Codex 候選、灰模及鏡位不覆蓋；本機技術資料仍未上傳 Drive，WebP 未與本機 PNG 或 Blender 獨立比對。
+
+V6 新增 `gheal/fog-valley/assets/ep01-v6/S10C-v001.webp`。〈五｜七行〉（`mill`）起始 S09；「她們看見你走過來，就不說了。」之後，從「上個月，老倉丁當著搬運工的面罵米拉」開始（零起算段落 5）切 S10C 並維持到選項。A/B/C/D 選擇後對話節點（mira_listen / mira_press / mira_care / mira_seven）統一切回 S10；後續石階談話沿用 S10。沒有新增劇情、改動正文、分支、閱讀介面、地圖、音效或 FV3 存檔。現有 27 張（含開場，17 定稿、10 限試玩候選，H06 不加）。同步插畫清冊、V6 整合清冊、工作佇列。JS 語法、HTML 反向差異比對、四條分支映射與清冊一致性通過；Pages 實際畫面待驗收。
+
+試玩：https://eleaxxl.github.io/hsgliving/gheal/fog-valley-episode-1-v6-silent-preview.html?v=s10c-20261226
+
+---
+
 ## 2026-12-26｜ART-03D S10C｜米拉火災回憶插畫待審
 
 Elea 指定將米拉在著火帳房奔逃的回憶命名為 S10C，對應 `mill`。沿用導演工作室的 41.96 mm 實際鏡位，另存 S10C 灰模，四個清冊檔案校驗相符。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S10C/illustration-candidate-v001/S10C-illustration-candidate-v001.png`，SHA256 `a72d221acd3a45d6ee571b2de110f8a146fdba53b256287df6244197efe31be0`。米拉前伸的右手比灰模伸得更遠；燃燒落梁在畫中斜搭於帳房後方。 等待 Elea 審核，Drive 尚未上傳。原草稿保留。
