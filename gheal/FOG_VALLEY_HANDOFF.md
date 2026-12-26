@@ -1,3 +1,9 @@
+## 2026-12-26｜ART-03D S10C｜米拉火災回憶插畫待審
+
+Elea 指定將米拉在著火帳房奔逃的回憶命名為 S10C，對應 `mill`。沿用導演工作室的 41.96 mm 實際鏡位，另存 S10C 灰模，四個清冊檔案校驗相符。候選 `/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S10C/illustration-candidate-v001/S10C-illustration-candidate-v001.png`，SHA256 `a72d221acd3a45d6ee571b2de110f8a146fdba53b256287df6244197efe31be0`。米拉前伸的右手比灰模伸得更遠；燃燒落梁在畫中斜搭於帳房後方。 等待 Elea 審核，Drive 尚未上傳。原草稿保留。
+
+---
+
 ## 2026-12-26｜V6 無聲試玩版：Claude 實機意見修正（GPT，文本已由 Elea 審定）
 
 依 Elea 指示先同步 GitHub main `29346806086154b50a26231b47218d435d237574`（Claude 實機回饋 commit 2934680），讀取此備忘錄下方原始報告；本次僅修改 V6 無聲試玩 HTML 及本備忘錄，原小說其他版本、路由、插畫、地圖、音效、存檔格式均不變。
