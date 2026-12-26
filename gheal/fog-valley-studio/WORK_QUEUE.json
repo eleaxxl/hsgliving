@@ -5115,5 +5115,27 @@
       ],
       "game_asset": "gheal/fog-valley/assets/ep01-v6/S07B-v001.webp"
     }
+  },
+  "art03d_s10c": {
+    "task_id": "ART-03D-S10C",
+    "title": "米拉火災回憶",
+    "story_node": "mill",
+    "status": "illustration_candidate_awaiting_Elea_visual_review",
+    "source_preview": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S10C/S10C-preview-v001/clean-clay.png",
+      "sha256": "e14b53f98a0a7420aaa95e8dc20faa88f0c7ad41a4c0d81d2dd1f0041cac75e7",
+      "verified_files": 4
+    },
+    "illustration_candidate": {
+      "path": "/Users/elealai/Documents/Codex/2026-12-14/files-mentioned-by-the-user-fog/DIRECTOR-STUDIO/shots/S10C/illustration-candidate-v001/S10C-illustration-candidate-v001.png",
+      "bytes": 2944276,
+      "sha256": "a72d221acd3a45d6ee571b2de110f8a146fdba53b256287df6244197efe31be0",
+      "md5": "1d220a77e8a27a5dd01c3b0781659e5a",
+      "review_note": "米拉前伸的右手比灰模伸得更遠；燃燒落梁在畫中斜搭於帳房後方。",
+      "final_illustration_approved": false
+    },
+    "drive": {
+      "status": "not_uploaded"
+    }
   }
 }
